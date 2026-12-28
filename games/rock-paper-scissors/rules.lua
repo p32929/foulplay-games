@@ -542,7 +542,15 @@ function view(s, ctx)
     end
     local color = seat == 0 and C.back or ghost and PALE[seat] or SEAT[seat]
     o.sleeve = ghost and C.dim or C.white
-    draw_hand(items, (big and "h" or "s") .. (seat == 0 and "r" .. (d == my_duel and "" or d.a) or seat), hand, x, y + dy, k, color, o)
+    local id = seat
+    if seat == 0 then
+      -- A robot: more than one may play at the same time, also against each other.
+      id = "r"
+      for i, o in ipairs(s.duels) do
+        if o == d and d ~= my_duel then id = "r" .. i .. (up < 0 and "a" or "b") end
+      end
+    end
+    draw_hand(items, (big and "h" or "s") .. id, hand, x, y + dy, k, color, o)
     return x, y, big, k
   end
 

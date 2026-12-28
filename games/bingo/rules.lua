@@ -305,17 +305,20 @@ end
 function cheat_rig(s, a, ctx)
   local seat, why = playing(s, ctx)
   if not seat then return nil, why end
-  -- Of the lines with the most stamps, one whose next number is still in the bag.
-  local most, want = -1, nil
+  -- Of the lines with the most stamps, one whose next number is still in the bag. Not one I rigged already.
+  local most, want, mine = -1, nil, {}
+  for _, w in ipairs(s.rig) do
+    if w.seat == seat then mine[w.n] = true end
+  end
   for _, l in ipairs(LINES) do
     local n, can = 0, nil
     for _, i in ipairs(l) do
       if s.mark[seat][i] > 0 then n = n + 1
-      elseif index_of(s.bag, s.card[seat][i]) then can = s.card[seat][i] end
+      elseif not mine[s.card[seat][i]] and index_of(s.bag, s.card[seat][i]) then can = s.card[seat][i] end
     end
     if can and n > most then most, want = n, can end
   end
-  if not want then return nil, "all your numbers are out" end
+  if not want then return nil, "none of your numbers is left to rig" end
   s.rig[#s.rig + 1] = { n = want, seat = seat }
   private(s, "rig", seat)
   return s

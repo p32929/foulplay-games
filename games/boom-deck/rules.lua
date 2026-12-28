@@ -1172,13 +1172,15 @@ function view(s, ctx)
   end
 
   -- ── cards on their way between players ──
-  local coming, lifted = {}, {}
+  -- One that was passed on at once has two flights: only the newest is drawn.
+  local coming, lifted, newest = {}, {}, {}
+  for i, f in ipairs(s.fly) do newest[f.c] = i end
   for i, f in ipairs(s.fly) do
     local x, y = DECK.x, DECK.y
     if f.from ~= 0 then x, y = cards_at(s, me, f.from) end
     local wait = s.time - f.at < 2 and (i % 5) * 50 or nil
     coming[f.c] = { x = x, y = y, wait = phase ~= "deal" and wait or nil, later = phase == "deal" and s.time - f.at < (i - 1) * 5 // #s.fly }
-    if f.to ~= me and index_of(s.hands[f.to], f.c) then
+    if newest[f.c] == i and f.to ~= me and index_of(s.hands[f.to], f.c) then
       local u, v = cards_at(s, me, f.to)
       draw_back(items, "c" .. s.tag[f.c], u, v, 0.03, 0.04, 58, { from = { x = x, y = y }, ms = 480, arc = 0.8, delay = phase == "deal" and i * 55 or wait, opacity = s.time - f.at >= 5 and 0 or 1 })
     end

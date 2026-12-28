@@ -716,7 +716,8 @@ function view(s, ctx)
   elseif last and s.step > 0 and open and last.seat ~= me and s.show == 0 then
     -- It goes into the hand of who picked it, face down for all.
     local px, py = plate(s, last.seat)
-    hidden(last.from == me and "c" .. last.card or "held" .. s.turns, px, py, 0.03, 0.04, 70)
+    -- (A swap may have brought it back to me: then it is drawn in my hand.)
+    hidden(last.from == me and not has(s.hands[me], last.card) and "c" .. last.card or "held" .. s.turns, px, py, 0.03, 0.04, 70)
   end
   -- The pairs: the newest one big in the middle for a moment, then on the pile.
   local many = s.deal > 0 and 6 or 3

@@ -644,6 +644,7 @@ function view(s, ctx)
     for _, q in ipairs(s.cushions) do
       if q.chair == c and q.by == me then
         add({ id = "pfft" .. c, x = x, y = y + 0.18 * big, w = 1.25, h = 0.55, shape = "circle", color = C.violet, edge = C.ink, border = 0.09, z = z + 3 })
+        break                            -- two of mine on one chair look like one
       end
     end
     if open then add({ id = "tap" .. c, x = x + 0.15, y = y - 0.35 * big, size = 1.15 * big, icon = "touch_app_rounded", color = C.ink, z = z + 4, pulse = true }) end

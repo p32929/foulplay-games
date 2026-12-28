@@ -816,7 +816,7 @@ function view(s, ctx)
   local b = s.bid
   local wide = 11
   local function line(id, y, h, child, w) put({ id = id, x = MID, y = y, w = w or wide, h = h, z = 6, enter = "fade", leave = "none", child = { type = "center", child = fit(child) } }) end
-  if b and s.phase ~= "over" then
+  if b and s.phase ~= "over" and not result then
     line("who", showing and 4.45 or 4.1, 0.9, text(showing and (s.res.caller == eyes and "You call LIAR on" or name_of(s, ctx, s.res.caller) .. " calls LIAR on")
       or (b.seat == eyes and "You say" or name_of(s, ctx, b.seat) .. " says"), 18, C.white))
     local fx, fy = place(s, me, b.seat)
