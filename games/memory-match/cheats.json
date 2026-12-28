@@ -1,0 +1,65 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "clown": {
+      "how": "Tap the cheat, then a card that is face down. A clown hides there. If the other player taps it, that tap is lost and their open card turns back. They hear it, but do not see where.",
+      "tip": "Hide it on the card the other player needs next.",
+      "scenes": [
+        {"say": "Max has a rocket, and knows where the other one is.", "before": [{"set": {"cards": [2, 5, 3, 4, 6, 1, 7, 2, 8, 3, 5, 6, 1, 4, 8, 7], "matched": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "tray": [{}, {}]}}, {"tap": {"cell": 2}, "by": 2}], "show": [{"x": 3.5, "y": 2.52, "w": 1.98, "h": 1.7}, {"x": 5.5, "y": 5.96, "w": 1.98, "h": 1.7}]},
+        {"say": "Tap Clown, then that card. Only you see the clown.", "do": [{"cheat": "clown", "tap": {"cell": 11}}, {"wait": 900}]},
+        {"say": "Max taps it. Ha ha! The first rocket turns back too.", "do": [{"tap": {"cell": 11}, "by": 2}, {"wait": 1200}]},
+        {"say": "You saw both. Take the rockets!", "do": [{"tap": {"cell": 2}}, {"wait": 400}, {"tap": {"cell": 11}}, {"wait": 900}]}
+      ]
+    },
+    "peek": {
+      "how": "Tap the cheat, then a card. You see all four cards of its row, until somebody shuffles. The other player does not see them.",
+      "tip": "Take a row where all four cards are still face down.",
+      "scenes": [
+        {"say": "All cards are face down. You know nothing yet.", "before": [{"set": {"cards": [2, 5, 3, 2, 6, 1, 7, 5, 8, 3, 4, 6, 1, 4, 8, 7]}}], "show": {"x": 4.5, "y": 2.52, "w": 8, "h": 1.7}},
+        {"say": "Tap Peek, then a card in the first row.", "do": [{"cheat": "peek", "tap": {"cell": 2}}, {"wait": 1300}]},
+        {"say": "You see the whole row. There are two hearts!", "show": [{"x": 1.5, "y": 2.52, "w": 1.98, "h": 1.7}, {"x": 7.5, "y": 2.52, "w": 1.98, "h": 1.7}]},
+        {"say": "Take them. That is one point for you.", "do": [{"tap": {"cell": 1}}, {"wait": 400}, {"tap": {"cell": 4}}, {"wait": 1500}]}
+      ]
+    },
+    "shuffle": {
+      "how": "Tap it once. All cards on the table change places. Only an open first card stays. What you or the other player saw with Peek or Xray is gone. You both see it.",
+      "tip": "Use it when the other player has seen more cards than you.",
+      "scenes": [
+        {"say": "The red eyes mean: Max sees every card!", "before": [{"set": {"cards": [2, 5, 3, 4, 6, 1, 7, 2, 8, 3, 5, 6, 1, 4, 8, 7], "matched": [2, 0, 1, 0, 0, 0, 0, 2, 0, 1, 0, 0, 0, 0, 0, 0], "tray": [[[3, 10]], [[1, 8]]], "xray": [0, 6]}}], "show": "board"},
+        {"say": "Tap Shuffle. All cards fly to new places.", "do": [{"cheat": "shuffle", "luck": 1}, {"wait": 1600}]},
+        {"say": "No more eyes. Now Max sees nothing.", "show": "board"},
+        {"say": "Max has to guess, like you. No pair!", "do": [{"tap": {"cell": 2}, "by": 2}, {"wait": 500}, {"tap": {"cell": 4}, "by": 2}, {"wait": 1300}]}
+      ]
+    },
+    "thief": {
+      "how": "Tap it once. A thief takes the newest pair of the other player and hides on a card. After 3 of your taps on cards the pair is yours. If the other player taps the thief first, they get it back. You both see it.",
+      "tip": "Use it right after the other player finds the gold star pair. It gives 2 points.",
+      "scenes": [
+        {"say": "Max just found the gold stars: 2 points.", "before": [{"set": {"cards": [2, 5, 3, 4, 6, 1, 7, 2, 8, 3, 5, 6, 1, 4, 8, 7], "matched": [2, 0, 1, 0, 0, 2, 0, 2, 0, 1, 0, 0, 2, 0, 0, 0], "tray": [[[3, 10]], [[1, 8], [6, 13]]]}}], "show": "seat:2"},
+        {"say": "Tap Thief. The stars are gone from Max!", "do": [{"cheat": "thief", "luck": 1}, {"wait": 1300}]},
+        {"say": "The 3 means: 3 more taps, and the thief is home.", "show": {"x": 7.5, "y": 7.55, "w": 2, "h": 2.1}, "do": [{"wait": 1200}, {"show": []}, {"tap": {"cell": 2}}, {"wait": 400}, {"tap": {"cell": 11}}, {"wait": 1000}]},
+        {"say": "One more tap. The gold stars are yours!", "do": [{"tap": {"cell": 5}}, {"show": "seat:1"}, {"wait": 1700}]}
+      ]
+    },
+    "magnet": {
+      "how": "First open one card. Then tap the cheat. The card with the same picture flies to you, and the pair is yours. It works even if the other player holds that card open. You both see it.",
+      "tip": "Best with the gold star: that pair gives 2 points.",
+      "scenes": [
+        {"say": "You find a gold star. But where is the other one?", "before": [{"set": {"cards": [2, 5, 3, 4, 6, 1, 7, 2, 8, 3, 5, 6, 1, 4, 8, 7], "matched": [2, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0], "tray": [{}, [[1, 8]]]}}], "do": [{"tap": {"cell": 6}}, {"show": {"x": 3.5, "y": 4.24, "w": 1.98, "h": 1.7}}, {"wait": 800}]},
+        {"say": "Tap Magnet. It pulls the second star to you!", "do": [{"cheat": "magnet"}, {"wait": 1900}]},
+        {"say": "The pair is yours. 2 points, and you lead!", "show": ["seat:1", "seat:2"]}
+      ]
+    },
+    "xray": {
+      "how": "Tap it once. You see the picture of every card until you have turned over 6 cards. The other player sees nothing, but knows that you can see. A shuffle ends it.",
+      "tip": "6 cards are three pairs. Take the gold star pair first: it gives 2 points.",
+      "scenes": [
+        {"say": "Max leads, and you do not know the cards.", "before": [{"set": {"cards": [2, 5, 3, 4, 6, 1, 7, 2, 8, 3, 5, 6, 1, 4, 8, 7], "matched": [2, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 0, 0, 0], "tray": [{}, [[1, 8], [3, 10]]]}}], "show": ["seat:1", "seat:2"]},
+        {"say": "Your super is full. Tap Xray!", "do": [{"cheat": "xray"}, {"wait": 1500}]},
+        {"say": "You see every card. Take the gold stars!", "show": [{"x": 3.5, "y": 4.24, "w": 1.98, "h": 1.7}, {"x": 1.5, "y": 7.68, "w": 1.98, "h": 1.7}], "do": [{"tap": {"cell": 6}}, {"wait": 300}, {"tap": {"cell": 13}}, {"wait": 1400}]},
+        {"say": "And the rockets. Now you lead!", "show": [{"x": 3.5, "y": 2.52, "w": 1.98, "h": 1.7}, {"x": 5.5, "y": 5.96, "w": 1.98, "h": 1.7}], "do": [{"tap": {"cell": 2}}, {"wait": 300}, {"tap": {"cell": 11}}, {"wait": 1500}]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Hello Colors",
+  "description": "LIVE: make every letter one colour first",
+  "players": 2,
+  "budget": 100,
+  "color": "#FF6B6B",
+  "icon": "palette",
+  "version": "3.0.0",
+  "how": {
+    "goal": "Make all ten letters the same colour with your tap.",
+    "steps": [
+      "Both play at the same time. There are no turns.",
+      "Tap a letter: it takes the colour of another letter. You cannot choose which one.",
+      "Now and then a letter changes its colour by itself.",
+      "After many taps the last stretch starts. Then every tap gives the most common colour."
+    ],
+    "win": "The player whose tap or cheat makes all letters one colour wins. It does not matter who did more before.",
+    "tips": [
+      "Leave the letters alone that already have the most common colour."
+    ]
+  }
+}

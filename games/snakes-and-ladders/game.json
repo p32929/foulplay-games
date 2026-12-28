@@ -1,0 +1,25 @@
+{
+  "name": "Snakes and Ladders",
+  "description": "Roll, pick a die, climb and dodge the snakes. First to the top wins",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#7ED957",
+  "icon": "ladder",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Be the first to reach the top.",
+    "steps": [
+      "On your turn, tap to roll two dice. Then pick one of them to walk.",
+      "Alone in last place? You get three dice to pick from.",
+      "A ladder takes you up. A snake takes you down.",
+      "Two of the same number, or you land on a star: you roll again.",
+      "Pick up an apple. It saves you from the next snake."
+    ],
+    "win": "The first at the top, cell 49, wins. If the match takes too long, the highest player wins.",
+    "tips": [
+      "You need the exact number to stop at the top. If it is too much, you walk back.",
+      "Later in the match every die counts double. Then you need no exact number."
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    { "say": "Be the first to get rid of all your cards.", "show": { "x": 6.5, "y": 11, "w": 8, "h": 5 },
+      "before": [{ "tick": 14 }, { "set": { "turn": 1, "rank": 4, "hands": [[1, 5, 9, 13, 14, 25, 26, 27], [2, 7, 10, 11, 18, 19, 21, 22]], "pile": [3, 6, 15, 17], "rest": [4, 8, 12, 16, 20, 23, 24, 28] } }, { "tick": 10 }] },
+    { "say": "You must say jacks now. Put two real jacks down.", "do": [{ "tap": { "pick": 13 } }, { "tap": { "pick": 14 } }, { "tap": { "play": 1 } }, { "tick": 3 }] },
+    { "say": "Max says queen, so you say king. No king? Lie!",
+      "before": [{ "tick": 10 }, { "tap": { "pick": 18 }, "by": 2 }, { "tap": { "play": 2 }, "by": 2 }, { "tick": 13 }],
+      "do": [{ "tap": { "pick": 1 } }, { "tap": { "play": 3 } }, { "tick": 4 }] },
+    { "say": "Max believes you, and says two aces.",
+      "before": [{ "tick": 8 }],
+      "do": [{ "tap": { "pick": 7 }, "by": 2 }, { "tap": { "pick": 10 }, "by": 2 }, { "tap": { "play": 4 }, "by": 2 }, { "tick": 4 }] },
+    { "say": "You have three of the four aces. Max lies! Tap BLUFF.", "show": { "x": 8.9, "y": 11, "w": 6.8, "h": 3.6 },
+      "do": [{ "tap": { "call": 6 } }, { "tick": 6 }] },
+    { "say": "Max lied and takes the pile. Wrong call? You take it.", "do": [{ "tick": 24 }] },
+    { "say": "Later: one card left. It is no king, so lie.",
+      "before": [{ "set": { "rank": 6, "turn": 1, "hands": [[5], [2, 7, 10, 11, 18, 19]], "pile": [3, 6, 15, 17, 9], "rest": [1, 4, 8, 12, 13, 14, 16, 20, 21, 22, 23, 24, 25, 26, 27, 28] } }, { "tick": 9 }],
+      "do": [{ "tap": { "pick": 5 } }, { "tap": { "play": 5 } }, { "tick": 3 }] },
+    { "say": "Max calls BLUFF! Cheat: SWITCH makes it true.",
+      "do": [{ "tap": { "call": 12 }, "by": 2 }, { "tick": 3 }, { "cheat": "switch" }, { "tick": 5 }] },
+    { "say": "A real king! Max was wrong. No cards left: you win!", "do": [{ "tick": 12 }, { "wait": 1500 }] }
+  ]
+}

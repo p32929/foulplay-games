@@ -1,0 +1,18 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    { "say": "Find pairs: two cards with the same picture.", "show": "board",
+      "before": [{ "set": { "cards": [2, 5, 3, 4, 6, 1, 7, 2, 8, 3, 5, 6, 1, 4, 8, 7] } }] },
+    { "say": "Tap one card, then a second one.", "do": [{ "tap": { "cell": 1 } }, { "tap": { "cell": 7 } }, { "wait": 700 }] },
+    { "say": "Not the same? They turn back at your next tap.", "do": [{ "tap": { "cell": 2 } }, { "wait": 500 }] },
+    { "say": "There are no turns: Max plays at the same time!", "do": [{ "tap": { "cell": 8 }, "by": 2 }, { "wait": 400 }, { "tap": { "cell": 11 }, "by": 2 }, { "wait": 800 }] },
+    { "say": "Trick: watch Max. There is your rocket. Take it!", "show": { "tap": { "cell": 11 } }, "do": [{ "tap": { "cell": 11 } }, { "wait": 1200 }] },
+    { "say": "You saw both hearts before. Your second pair!", "do": [{ "tap": { "cell": 1 } }, { "tap": { "cell": 8 } }, { "wait": 1200 }] },
+    { "say": "Cheat: hide a clown under a card.", "do": [{ "cheat": "clown", "tap": { "cell": 6 } }, { "wait": 600 }] },
+    { "say": "Max taps it. HA HA! That tap is wasted.", "do": [{ "tap": { "cell": 6 }, "by": 2 }, { "wait": 1200 }] },
+    { "say": "The last pair. The most points win: you win!",
+      "before": [{ "set": { "log": [], "matched": [1, 1, 1, 2, 2, 1, 2, 1, 0, 1, 1, 2, 1, 2, 0, 2], "tray": [[[2, 11], [1, 8], [6, 13], [3, 10]], [[5, 12], [7, 16], [4, 14]]] } }],
+      "do": [{ "tap": { "cell": 9 } }, { "tap": { "cell": 15 } }, { "wait": 2200 }] }
+  ]
+}

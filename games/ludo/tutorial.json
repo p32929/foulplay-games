@@ -1,0 +1,14 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    {"say": "Be the first to bring both pieces home.", "show": {"x": 8, "y": 10, "w": 3, "h": 3.8}, "before": [{"set": {"turn": 1, "roller": 1, "pos": [[9, 0], [37, 0]]}}]},
+    {"say": "Tap the die. Your piece walks that many cells.", "do": [{"tap": {"roll": true}, "luck": 5}, {"wait": 2000}]},
+    {"say": "Only a 6 brings a piece out. Then you roll again.", "before": [{"tap": {"roll": true}, "luck": 2, "by": 2}, {"wait": 2500}], "do": [{"tap": {"roll": true}, "luck": 2}, {"wait": 900}, {"tap": {"piece": 2}}, {"wait": 900}]},
+    {"say": "Land on Max, and Max goes back to the start!", "do": [{"tap": {"roll": true}, "luck": 4}, {"wait": 900}, {"tap": {"piece": 1}}, {"wait": 1900}]},
+    {"say": "Trick: a star, or two pieces together, is safe.", "do": [{"tap": {"roll": true}, "luck": 4}, {"wait": 900}, {"tap": {"piece": 1}}, {"wait": 900}, {"show": {"sprite": "p1.1"}}, {"wait": 600}]},
+    {"say": "Later: one is home. The other needs a 5.", "show": {"sprite": "p1.2"}, "before": [{"set": {"turn": 2, "roller": 2, "die": 6, "phase": "roll", "again": true, "sixes": 1, "pos": [[57, 52], [57, 44]]}}, {"wait": 1500}]},
+    {"say": "Cheat: LOAD the die. Pick your next number!", "do": [{"cheat": "load", "tap": {"number": 5}}, {"wait": 800}]},
+    {"say": "Max rolls. Then your 5: both home, you win!", "do": [{"tap": {"roll": true}, "luck": 2, "by": 2}, {"wait": 2000}, {"show": {"sprite": "p1.2"}}, {"tap": {"roll": true}}, {"wait": 3000}]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "players": 3,
+  "names": ["Max", "Zoe"],
+  "scenes": [
+    { "say": "When the music stops, get a chair. There is one too few!", "show": { "x": 6.5, "y": 8, "w": 5.8, "h": 3.2 },
+      "before": [{ "tick": 26 }, { "set": { "left": 40 } }], "do": [{ "tick": 14 }] },
+    { "say": "While the music plays, choose a chair, but do not tap.", "show": { "x": 5.05, "y": 8, "w": 2.8, "h": 3 }, "do": [{ "tick": 10 }] },
+    { "say": "Max taps too early and has to wait.", "do": [{ "tap": { "chair": 2, "k": 50 }, "by": 2 }, { "tick": 8 }] },
+    { "say": "STOP! Now tap a free chair, quick!", "do": [{ "tick": 9 }, { "tap": { "chair": 1, "k": 67 } }, { "tick": 3 }] },
+    { "say": "Zoe takes the last chair. Max has none: a heart less!", "do": [{ "tap": { "chair": 2, "k": 70 }, "by": 3 }, { "tick": 16 }, { "show": "seat:2" }] },
+    { "say": "Later: only you and Zoe, with one heart each.",
+      "before": [{ "tick": 4 }, { "set": { "hearts": [1, 0, 1], "out": [false, true, false], "ko": [[2]] } }, { "tick": 14 }, { "set": { "left": 12 } }],
+      "do": [{ "tick": 10 }] },
+    { "say": "Zoe is faster! You have 2 seconds to cheat.", "do": [{ "tick": 4 }, { "tap": { "chair": 1, "k": 118 }, "by": 3 }, { "tick": 3 }] },
+    { "say": "Cheat: YANK pulls the chair away from Zoe. Quick, sit!", "do": [{ "cheat": "yank", "tap": { "chair": 1 } }, { "tick": 2 }, { "tap": { "chair": 1, "k": 123 } }, { "tick": 3 }] },
+    { "say": "Time is up: Zoe loses the last heart. You win!", "do": [{ "tick": 25 }, { "wait": 1000 }] }
+  ]
+}

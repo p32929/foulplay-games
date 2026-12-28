@@ -1,0 +1,61 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "bombs": {
+      "how": "Tap it once. Up to 3 bombs fall, most near the other snake. You see them red. The other player sees food that blinks red. Whoever eats one loses half of the snake and stands still for a second. They last 10 seconds.",
+      "tip": "They hit you too, so keep away. Food that blinks red is a bomb: do not eat it!",
+      "scenes": [
+        {"say": "You are blue. Max is long and looks for food.", "before": [{"tick": 20}, {"set": {"age": 10, "q": [[], []], "grow": [0, 0], "held": [false, false], "bombs": [], "body": [[34, 33, 32, 31], [148, 149, 150, 135, 120, 105, 90, 75, 60, 45]], "dir": [2, 4], "turn": [0, 2], "warp": 5, "food": [{"c": 168, "id": 100}, {"c": 179, "id": 101}, {"c": 17, "id": 102}]}}], "show": {"sprite": "s2.1"}, "do": [{"tick": 2}]},
+        {"say": "Tap Bombs. They look like food to Max!", "do": [{"cheat": "bombs", "luck": 11}, {"tick": 1}]},
+        {"say": "Max wants to eat one...", "do": [{"tick": 3}]},
+        {"say": "Boom! Half of the snake is gone.", "show": {"sprite": "s2.1"}, "do": [{"tick": 3}]}
+      ]
+    },
+    "ghost": {
+      "how": "Tap it once. For 3 seconds your snake is a ghost: it goes through every snake, and out of the other side when it hits a wall. Bombs do nothing to you. You both see it.",
+      "tip": "Use it when you cannot turn away any more. Be in a free place when it ends.",
+      "scenes": [
+        {"say": "Max's snake is in your way. No time to turn!", "before": [{"tick": 20}, {"set": {"age": 10, "q": [[], []], "grow": [0, 0], "held": [false, false], "bombs": [], "body": [[98, 97, 96, 95, 94], [41, 42, 57, 72, 87, 102, 117, 132, 147, 162, 177, 192]], "dir": [2, 4], "turn": [0, 2], "warp": 5, "food": [{"c": 168, "id": 100}, {"c": 179, "id": 101}, {"c": 17, "id": 102}]}}], "show": {"x": 12, "y": 7, "w": 1, "h": 3}, "do": [{"tick": 1}]},
+        {"say": "Tap Ghost and go right through it.", "do": [{"cheat": "ghost"}, {"tick": 5}]},
+        {"say": "Even the wall lets you out of the other side!", "show": {"sprite": "s1.1"}, "do": [{"tick": 5}]}
+      ]
+    },
+    "snatch": {
+      "how": "Tap it once. The end of the other snake, up to half of it, is cut off. Your own snake grows by as many pieces. You both see it.",
+      "tip": "The longer the other snake, the more you get. Head to head, the longer snake wins.",
+      "scenes": [
+        {"say": "Max's snake is 12 long. Yours is only 4.", "before": [{"tick": 20}, {"set": {"age": 10, "q": [[], []], "grow": [0, 0], "held": [false, false], "bombs": [], "body": [[49, 48, 47, 46], [146, 147, 148, 149, 134, 119, 104, 89, 74, 59, 44, 43]], "dir": [2, 4], "turn": [0, 2], "warp": 5, "food": [{"c": 168, "id": 100}, {"c": 179, "id": 101}, {"c": 17, "id": 102}]}}], "show": ["seat:1", "seat:2"], "do": [{"tick": 2}]},
+        {"say": "Tap Snatch!", "do": [{"cheat": "snatch"}, {"tick": 3}]},
+        {"say": "5 pieces less for Max, 5 more for you.", "show": ["seat:1", "seat:2"], "do": [{"tick": 4}]}
+      ]
+    },
+    "reverse": {
+      "how": "Tap it once. For 3 seconds the arrows of the other player are turned around: up is down, and left is right. A tap on the board is turned around too. They see that it was you.",
+      "tip": "Use it when the other snake is close to a wall. It happens to you? Look at the arrows first.",
+      "scenes": [
+        {"say": "Max is close to the wall and wants to go up.", "before": [{"tick": 20}, {"set": {"age": 10, "q": [[], []], "grow": [0, 0], "held": [false, false], "bombs": [], "body": [[49, 48, 47, 46], [158, 157, 156, 155, 154, 153, 152]], "dir": [2, 2], "turn": [0, 0], "warp": 5, "food": [{"c": 93, "id": 100}, {"c": 119, "id": 101}, {"c": 23, "id": 102}]}}], "show": {"sprite": "s2.1"}, "do": [{"tick": 2}]},
+        {"say": "Tap Reverse. Max's arrows are turned around!", "do": [{"cheat": "reverse"}, {"tick": 1}]},
+        {"say": "Max taps up, but goes down. Crash!", "do": [{"tap": {"dir": 3}, "by": 2}, {"tick": 5}, {"wait": 900}]}
+      ]
+    },
+    "swap": {
+      "how": "Tap it once. You get the snake of the other player with its place and its length, and they get yours. Both stand still for a moment. Then for one second nobody can crash. You both see it.",
+      "tip": "Use it when the other snake is longer, or when yours is about to crash.",
+      "scenes": [
+        {"say": "You are blue and short. Max is pink and long.", "before": [{"tick": 20}, {"set": {"age": 10, "q": [[], []], "grow": [0, 0], "held": [false, false], "bombs": [], "body": [[50, 49, 48, 47], [146, 147, 148, 149, 134, 119, 104, 89, 74, 59, 44, 43]], "dir": [2, 4], "turn": [0, 2], "warp": 5, "food": [{"c": 168, "id": 100}, {"c": 179, "id": 101}, {"c": 17, "id": 102}]}}], "show": [{"sprite": "s1.1"}, {"sprite": "s2.1"}], "do": [{"tick": 2}]},
+        {"say": "Tap Swap!", "do": [{"cheat": "swap"}, {"tick": 4}]},
+        {"say": "Blue is long now, and blue is you!", "show": {"sprite": "s1.1"}, "do": [{"tick": 5}]}
+      ]
+    },
+    "giant": {
+      "how": "Tap it once. For 4 seconds you are a giant: you bite through the other snake and win every head to head. What you bite off makes you longer. Walls still stop you. You both see it.",
+      "tip": "Aim for a place close to the head: you bite off more. A bite in the neck wins the round.",
+      "scenes": [
+        {"say": "Max's snake blocks your way.", "before": [{"tick": 20}, {"set": {"age": 10, "q": [[], []], "grow": [0, 0], "held": [false, false], "bombs": [], "body": [[66, 65, 64, 63, 62], [40, 41, 56, 71, 86, 101, 116, 131, 146, 161, 176, 191]], "dir": [2, 4], "turn": [0, 2], "warp": 5, "food": [{"c": 168, "id": 100}, {"c": 179, "id": 101}, {"c": 17, "id": 102}]}}], "show": {"x": 11, "y": 5, "w": 1, "h": 3}, "do": [{"tick": 1}]},
+        {"say": "Your super is full. Tap Giant!", "do": [{"cheat": "giant"}, {"tick": 2}]},
+        {"say": "You bite right through Max and grow.", "do": [{"tick": 4}]}
+      ]
+    }
+  }
+}

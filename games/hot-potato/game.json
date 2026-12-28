@@ -1,0 +1,25 @@
+{
+  "name": "Hot Potato",
+  "description": "LIVE: throw the bomb on before it blows up",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#FF7043",
+  "icon": "bomb",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Do not hold the bomb when it blows up.",
+    "steps": [
+      "A bomb goes round the table. Nobody knows when it blows up.",
+      "You have it? Tap the button with the sign you see. Do it 2 times. Then tap the player who gets the bomb.",
+      "A wrong button locks your buttons for a moment.",
+      "No bomb? Match 3 signs to get gloves. With gloves you can throw the next bomb at once.",
+      "If it blows up in your hands, you lose a life."
+    ],
+    "win": "No lives left and you are out. The last one in wins.",
+    "tips": [
+      "With gloves on, tap the coins that jump up. Coins buy cheats.",
+      "Out of the game? You can still cheat."
+    ]
+  }
+}

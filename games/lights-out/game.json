@@ -1,0 +1,22 @@
+{
+  "name": "Lights Out",
+  "description": "Put three houses to sleep before sunrise",
+  "players": 1,
+  "budget": 100,
+  "color": "#FFD93D",
+  "icon": "bulb",
+  "version": "2.0.0",
+  "how": {
+    "goal": "Turn off all lights in three houses before the sun comes up.",
+    "steps": [
+      "You play alone. Tap a window: its light goes off, or on if it was off.",
+      "The windows above, below, left and right of it change too.",
+      "When a house is dark, the next and bigger house comes.",
+      "You have 60 taps for all three houses. There is no clock, so take your time."
+    ],
+    "win": "All three houses dark: you win. No taps left: the sun comes up and you lose. Up to 26 taps give 3 stars, up to 42 give 2.",
+    "tips": [
+      "Tapping the same window twice changes nothing. It only costs you 2 taps."
+    ]
+  }
+}

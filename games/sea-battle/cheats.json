@@ -1,0 +1,1073 @@
+{
+ "players": 2,
+ "names": [
+  "Max"
+ ],
+ "cheats": {
+  "spy": {
+   "how": "Tap the cheat, then a square of the big sea. You see what is under it and the squares around it, 9 in all: a gold boat or water. Only you see it. You still have your turn.",
+   "tip": "Best where 9 squares are still closed. Bomb the boats soon: a ship can sail away.",
+   "scenes": [
+    {
+     "say": "One ship is left, only 2 squares long. Where is it?",
+     "before": [
+      {
+       "set": {
+        "first": 1,
+        "ships": {
+         "1": [
+          {
+           "r": 1,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 3,
+           "c": 6,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 3,
+           "n": 2,
+           "down": false
+          }
+         ],
+         "2": [
+          {
+           "r": 2,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 4,
+           "c": 7,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 4,
+           "n": 2,
+           "down": false
+          }
+         ]
+        }
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       },
+       "by": 2
+      },
+      {
+       "tick": 12
+      },
+      {
+       "set": {
+        "turn": 1,
+        "log": [],
+        "sea": {
+         "1": {
+          "3": 2,
+          "4": 2,
+          "19": 1,
+          "44": 1
+         },
+         "2": {
+          "9": 2,
+          "10": 2,
+          "11": 2,
+          "12": 2,
+          "28": 2,
+          "35": 2,
+          "42": 2,
+          "23": 2,
+          "24": 2,
+          "25": 2,
+          "5": 1,
+          "20": 1,
+          "30": 1
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "say": "Tap Spy, then a square. You see 9 squares!",
+     "do": [
+      {
+       "cheat": "spy",
+       "tap": {
+        "cell": 39
+       }
+      },
+      {
+       "tick": 3
+      },
+      {
+       "show": {
+        "x": 7.5,
+        "y": 11.31,
+        "w": 5.76,
+        "h": 5.76
+       }
+      }
+     ]
+    },
+    {
+     "say": "Two gold boats: there is the ship.",
+     "show": {
+      "x": 8.46,
+      "y": 11.31,
+      "w": 3.84,
+      "h": 1.92
+     }
+    },
+    {
+     "say": "Bomb both. The last ship sinks: you win!",
+     "do": [
+      {
+       "tap": {
+        "cell": 39
+       }
+      },
+      {
+       "tick": 3
+      },
+      {
+       "tap": {
+        "cell": 40
+       }
+      },
+      {
+       "wait": 2200
+      }
+     ]
+    }
+   ]
+  },
+  "sneak": {
+   "how": "Tap the cheat, then one of your ships that has no hit. It sails to another place, picked by chance. The other player is not told.",
+   "tip": "Use it when their bombs come close to a ship, or when you think they spied on it.",
+   "scenes": [
+    {
+     "say": "Max's bombs come closer and closer to this ship.",
+     "before": [
+      {
+       "set": {
+        "first": 2,
+        "ships": {
+         "1": [
+          {
+           "r": 1,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 3,
+           "c": 6,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 3,
+           "n": 2,
+           "down": false
+          }
+         ],
+         "2": [
+          {
+           "r": 2,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 4,
+           "c": 7,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 4,
+           "n": 2,
+           "down": false
+          }
+         ]
+        }
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       },
+       "by": 2
+      },
+      {
+       "tick": 12
+      },
+      {
+       "set": {
+        "turn": 2,
+        "log": [],
+        "sea": {
+         "1": {
+          "17": 1,
+          "30": 1,
+          "31": 1,
+          "22": 1,
+          "16": 1
+         },
+         "2": {
+          "9": 2,
+          "5": 1,
+          "20": 1,
+          "30": 1
+         }
+        }
+       }
+      }
+     ],
+     "show": {
+      "x": 2.43,
+      "y": 16.42,
+      "w": 1.9,
+      "h": 0.95
+     }
+    },
+    {
+     "say": "Tap Sneak, then the ship. It sails away!",
+     "do": [
+      {
+       "cheat": "sneak",
+       "tap": {
+        "ship": 3
+       },
+       "luck": 1
+      },
+      {
+       "tick": 4
+      }
+     ]
+    },
+    {
+     "say": "Now it is here, and Max does not know.",
+     "show": {
+      "x": 2.7,
+      "y": 16.4,
+      "w": 4.2,
+      "h": 4.2
+     }
+    },
+    {
+     "say": "Max bombs the old place and hits only water.",
+     "do": [
+      {
+       "tap": {
+        "cell": 24
+       },
+       "by": 2
+      },
+      {
+       "tick": 5
+      }
+     ]
+    }
+   ]
+  },
+  "splash": {
+   "how": "Tap it once. The next time they hit you, they see only a splash and lose their turn. A drop shows that it waits. They see the truth after 2 of your turns.",
+   "tip": "Use it while they are hunting one of your ships. They will look in the wrong place.",
+   "scenes": [
+    {
+     "say": "Max's turn. After every hit, Max goes again.",
+     "before": [
+      {
+       "set": {
+        "first": 2,
+        "ships": {
+         "1": [
+          {
+           "r": 1,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 3,
+           "c": 6,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 3,
+           "n": 2,
+           "down": false
+          }
+         ],
+         "2": [
+          {
+           "r": 2,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 4,
+           "c": 7,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 4,
+           "n": 2,
+           "down": false
+          }
+         ]
+        }
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       },
+       "by": 2
+      },
+      {
+       "tick": 12
+      },
+      {
+       "set": {
+        "turn": 2,
+        "log": [],
+        "sea": {
+         "1": {
+          "17": 1,
+          "45": 1
+         },
+         "2": {
+          "9": 2,
+          "5": 1,
+          "20": 1
+         }
+        }
+       }
+      }
+     ],
+     "show": {
+      "x": 2.7,
+      "y": 16.4,
+      "w": 4.2,
+      "h": 4.2
+     }
+    },
+    {
+     "say": "Tap Splash. The purple drop shows that it waits.",
+     "do": [
+      {
+       "cheat": "splash"
+      },
+      {
+       "tick": 3
+      },
+      {
+       "show": {
+        "x": 13.4,
+        "y": 17.7,
+        "w": 1.7,
+        "h": 1.7
+       }
+      }
+     ]
+    },
+    {
+     "say": "Max hits your ship, but sees only a splash!",
+     "do": [
+      {
+       "tap": {
+        "cell": 24
+       },
+       "by": 2
+      },
+      {
+       "show": {
+        "x": 2.16,
+        "y": 16.43,
+        "w": 1.1,
+        "h": 1.1
+       }
+      },
+      {
+       "tick": 5
+      }
+     ]
+    },
+    {
+     "say": "So Max's turn is over, and you can bomb.",
+     "show": "banner",
+     "do": [
+      {
+       "tap": {
+        "cell": 10
+       }
+      },
+      {
+       "tick": 4
+      }
+     ]
+    }
+   ]
+  },
+  "duck": {
+   "how": "Tap it once. When their next bomb hits only water, a rubber duck is there. They see a hit and go again. They see the truth after 3 of your turns.",
+   "tip": "Use it before they find a ship. They waste bombs around the duck.",
+   "scenes": [
+    {
+     "say": "Max looks for your ships. Give Max a fake one!",
+     "before": [
+      {
+       "set": {
+        "first": 2,
+        "ships": {
+         "1": [
+          {
+           "r": 1,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 3,
+           "c": 6,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 7,
+           "c": 1,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 7,
+           "c": 5,
+           "n": 2,
+           "down": false
+          }
+         ],
+         "2": [
+          {
+           "r": 2,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 4,
+           "c": 7,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 4,
+           "n": 2,
+           "down": false
+          }
+         ]
+        }
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       },
+       "by": 2
+      },
+      {
+       "tick": 12
+      },
+      {
+       "set": {
+        "turn": 2,
+        "log": [],
+        "sea": {
+         "1": {
+          "5": 2,
+          "15": 1
+         },
+         "2": {
+          "9": 2,
+          "5": 1,
+          "20": 1
+         }
+        }
+       }
+      }
+     ],
+     "show": {
+      "x": 2.7,
+      "y": 16.4,
+      "w": 4.2,
+      "h": 4.2
+     }
+    },
+    {
+     "say": "Tap Duck. The purple sign shows that it waits.",
+     "do": [
+      {
+       "cheat": "duck"
+      },
+      {
+       "tick": 3
+      },
+      {
+       "show": {
+        "x": 13.4,
+        "y": 17.7,
+        "w": 1.7,
+        "h": 1.7
+       }
+      }
+     ]
+    },
+    {
+     "say": "Max bombs water. You see a duck, Max sees a hit!",
+     "do": [
+      {
+       "tap": {
+        "cell": 24
+       },
+       "by": 2
+      },
+      {
+       "show": {
+        "x": 2.43,
+        "y": 16.42,
+        "w": 1.8,
+        "h": 1.3
+       }
+      },
+      {
+       "tick": 5
+      }
+     ]
+    },
+    {
+     "say": "Max bombs beside it: only water. Your turn!",
+     "do": [
+      {
+       "tap": {
+        "cell": 25
+       },
+       "by": 2
+      },
+      {
+       "show": {
+        "x": 2.43,
+        "y": 16.42,
+        "w": 1.8,
+        "h": 1.3
+       }
+      },
+      {
+       "tick": 5
+      }
+     ]
+    }
+   ]
+  },
+  "wind": {
+   "how": "Tap it once. The next bomb of the other player lands one square beside the one they tap. They see that it is windy. It waits until they throw.",
+   "tip": "Best when they need one more hit to sink your ship.",
+   "scenes": [
+    {
+     "say": "One more hit, and Max sinks this ship.",
+     "before": [
+      {
+       "set": {
+        "first": 2,
+        "ships": {
+         "1": [
+          {
+           "r": 1,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 3,
+           "c": 6,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 3,
+           "n": 2,
+           "down": false
+          }
+         ],
+         "2": [
+          {
+           "r": 2,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 4,
+           "c": 7,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 4,
+           "n": 2,
+           "down": false
+          }
+         ]
+        }
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       },
+       "by": 2
+      },
+      {
+       "tick": 12
+      },
+      {
+       "set": {
+        "turn": 2,
+        "log": [],
+        "sea": {
+         "1": {
+          "17": 1,
+          "20": 2,
+          "27": 2
+         },
+         "2": {
+          "9": 2,
+          "5": 1,
+          "20": 1
+         }
+        }
+       }
+      }
+     ],
+     "show": {
+      "x": 3.8,
+      "y": 16.42,
+      "w": 1.1,
+      "h": 2.2
+     }
+    },
+    {
+     "say": "Tap Wind. The sign shows that it blows.",
+     "do": [
+      {
+       "cheat": "wind"
+      },
+      {
+       "tick": 3
+      },
+      {
+       "show": {
+        "x": 13.4,
+        "y": 17.7,
+        "w": 1.7,
+        "h": 1.7
+       }
+      }
+     ]
+    },
+    {
+     "say": "Max taps the last square, but the bomb flies past!",
+     "do": [
+      {
+       "tap": {
+        "cell": 34
+       },
+       "by": 2,
+       "luck": 1
+      },
+      {
+       "tick": 6
+      }
+     ]
+    },
+    {
+     "say": "Your ship is safe, and it is your turn.",
+     "show": [
+      {
+       "x": 3.8,
+       "y": 16.42,
+       "w": 1.1,
+       "h": 2.2
+      },
+      "banner"
+     ]
+    }
+   ]
+  },
+  "boom": {
+   "how": "Tap the cheat, then a square of the big sea. It bombs that square, the one to the right and the two below. It works on their turn too, and never ends yours. They see that it was you.",
+   "tip": "Use it beside a hit, or in the middle of a big empty place.",
+   "scenes": [
+    {
+     "say": "You hit a ship here, but now it is Max's turn.",
+     "before": [
+      {
+       "set": {
+        "first": 2,
+        "ships": {
+         "1": [
+          {
+           "r": 1,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 3,
+           "c": 6,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 3,
+           "n": 2,
+           "down": false
+          }
+         ],
+         "2": [
+          {
+           "r": 2,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 4,
+           "c": 7,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 4,
+           "n": 2,
+           "down": false
+          }
+         ]
+        }
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       },
+       "by": 2
+      },
+      {
+       "tick": 12
+      },
+      {
+       "set": {
+        "turn": 2,
+        "log": [],
+        "sea": {
+         "1": {
+          "17": 1,
+          "45": 1
+         },
+         "2": {
+          "23": 2,
+          "9": 2,
+          "30": 1,
+          "16": 1
+         }
+        }
+       }
+      }
+     ],
+     "show": {
+      "x": 3.66,
+      "y": 7.47,
+      "w": 1.92,
+      "h": 1.92
+     }
+    },
+    {
+     "say": "Boom works any time. Tap it, then the square beside.",
+     "do": [
+      {
+       "cheat": "boom",
+       "tap": {
+        "cell": 24
+       }
+      },
+      {
+       "tick": 5
+      }
+     ]
+    },
+    {
+     "say": "4 squares at once: 2 hits, and the ship is sunk!",
+     "show": {
+      "x": 6.54,
+      "y": 8.43,
+      "w": 3.84,
+      "h": 3.84
+     }
+    },
+    {
+     "say": "Max has only 3 ships left.",
+     "show": "seat:2"
+    }
+   ]
+  },
+  "kraken": {
+   "how": "Tap it once. A sea monster pulls down one of their ships, picked by chance, and it is sunk. Of their very last ship it leaves one square for you. They see that it was you.",
+   "tip": "Use it early, when it can take a long ship you have not found yet.",
+   "scenes": [
+    {
+     "say": "Max has 4 ships, and you found none of them.",
+     "before": [
+      {
+       "set": {
+        "first": 1,
+        "ships": {
+         "1": [
+          {
+           "r": 1,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 3,
+           "c": 6,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 3,
+           "n": 2,
+           "down": false
+          }
+         ],
+         "2": [
+          {
+           "r": 2,
+           "c": 2,
+           "n": 4,
+           "down": false
+          },
+          {
+           "r": 4,
+           "c": 7,
+           "n": 3,
+           "down": true
+          },
+          {
+           "r": 4,
+           "c": 2,
+           "n": 3,
+           "down": false
+          },
+          {
+           "r": 6,
+           "c": 4,
+           "n": 2,
+           "down": false
+          }
+         ]
+        }
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       }
+      },
+      {
+       "tap": {
+        "ready": true
+       },
+       "by": 2
+      },
+      {
+       "tick": 12
+      },
+      {
+       "set": {
+        "turn": 1,
+        "log": [],
+        "sea": {
+         "1": {
+          "24": 2,
+          "17": 1,
+          "4": 2,
+          "3": 2
+         },
+         "2": {
+          "30": 1,
+          "16": 1,
+          "20": 1
+         }
+        }
+       }
+      }
+     ],
+     "show": "seat:2"
+    },
+    {
+     "say": "Your super is full. Tap Kraken!",
+     "do": [
+      {
+       "cheat": "kraken",
+       "luck": 1
+      },
+      {
+       "tick": 4
+      },
+      {
+       "wait": 900
+      }
+     ]
+    },
+    {
+     "say": "It pulled a whole ship down. 3 are left!",
+     "do": [
+      {
+       "tick": 8
+      },
+      {
+       "show": "seat:2"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

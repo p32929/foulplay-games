@@ -1,0 +1,56 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "trap": {
+      "how": "Tap the cheat, then an empty cell. A bomb hides there until the other player puts a mark on it. That mark is blown away and the turn is lost. They hear that you set a trap, but not where.",
+      "tip": "Hide it where the other player has to go next, like the cell that wins.",
+      "scenes": [
+        {"say": "Max wins with the marked cell.", "before": [{"set": {"board": [2, 2, 0, 0, 1, 0, 0, 0, 1], "ids": [3, 4, 0, 0, 1, 0, 0, 0, 2], "n": 4, "turn": 1}}], "show": {"x": 3, "y": 1}},
+        {"say": "Tap Trap, then that cell. Only you see the bomb.", "do": [{"cheat": "trap", "tap": {"cell": 3}}, {"wait": 500}]},
+        {"say": "You play somewhere else. Max goes for it: boom!", "do": [{"tap": {"cell": 6}}, {"tap": {"cell": 3}, "by": 2}, {"wait": 900}]},
+        {"say": "No mark, no turn for Max. The cell is yours!", "do": [{"tap": {"cell": 3}}, {"wait": 1800}]}
+      ]
+    },
+    "virus": {
+      "how": "Tap the cheat, then a mark of the other player. It turns green and sick. Right after their next move it changes sides and is yours. You both see it.",
+      "tip": "Best on a mark that blocks your row. Somebody infected yours? Win before it turns.",
+      "scenes": [
+        {"say": "Max's mark blocks your row.", "before": [{"set": {"board": [1, 1, 2, 0, 2, 0, 0, 0, 0], "ids": [1, 2, 3, 0, 4, 0, 0, 0, 0], "n": 4, "turn": 1}}], "show": {"x": 3, "y": 1}},
+        {"say": "Tap Virus, then that mark. Now it is sick.", "do": [{"cheat": "virus", "tap": {"cell": 3}}, {"wait": 600}]},
+        {"say": "You play on. Here you also stop Max.", "do": [{"tap": {"cell": 7}}, {"wait": 300}]},
+        {"say": "Max moves, and the green mark is yours. You win!", "do": [{"tap": {"cell": 4}, "by": 2}, {"wait": 2300}]}
+      ]
+    },
+    "shove": {
+      "how": "Tap the cheat, then a row. All its marks move one step to the right. The mark that falls off comes back on the left. It works at once, and you still have your turn. You both see it.",
+      "tip": "Look for a row where one step to the right puts your mark in line.",
+      "scenes": [
+        {"say": "Max sits in the middle and blocks you.", "before": [{"set": {"board": [2, 1, 0, 1, 2, 2, 1, 0, 0], "ids": [6, 1, 0, 2, 4, 5, 3, 0, 0], "n": 6, "turn": 1}}], "show": {"x": 2, "y": 2}},
+        {"say": "Tap Shove, then the row. All marks move right.", "do": [{"cheat": "shove", "tap": {"row": 2}}, {"wait": 900}]},
+        {"say": "The last one came back on the left.", "show": {"x": 1, "y": 2}},
+        {"say": "Now the middle is yours. One more: you win!", "do": [{"tap": {"cell": 8}}, {"wait": 1800}]}
+      ]
+    },
+    "quake": {
+      "how": "Tap it once. The table shakes and every mark on the board, yours too, jumps to a random cell. You still have your turn. You both see it.",
+      "tip": "Use it when you are about to lose. Never when you are about to win!",
+      "scenes": [
+        {"say": "Max can win in two places. You can stop only one.", "before": [{"set": {"board": [2, 1, 2, 1, 0, 0, 1, 0, 2], "ids": [4, 1, 5, 2, 0, 0, 3, 0, 6], "n": 6, "turn": 1}}], "show": [{"x": 2, "y": 2}, {"x": 3, "y": 2}]},
+        {"say": "Tap Quake. Every mark jumps to a random cell!", "do": [{"cheat": "quake", "luck": 7}, {"wait": 1300}]},
+        {"say": "Max's plan is broken. This time you are lucky:", "show": {"x": 2, "y": 2}},
+        {"say": "The quake put you ahead. You win!", "do": [{"tap": {"cell": 5}}, {"wait": 1800}]}
+      ]
+    },
+    "switch": {
+      "how": "Tap it once. All marks change sides: every mark of the other player is yours, and yours are theirs. You still have your turn. You both see it.",
+      "tip": "Wait until the other player has two in a row and it is your turn.",
+      "scenes": [
+        {"say": "Max has two in a row. You have nothing.", "before": [{"set": {"board": [2, 2, 0, 1, 0, 0, 0, 0, 1], "ids": [3, 4, 0, 1, 0, 0, 0, 0, 2], "n": 4, "turn": 1}}], "show": {"x": 1.5, "y": 1, "w": 2, "h": 1}},
+        {"say": "Your super is full. Tap Switch!", "do": [{"cheat": "switch"}, {"wait": 900}]},
+        {"say": "All marks changed sides. The two are yours now!", "show": {"x": 1.5, "y": 1, "w": 2, "h": 1}},
+        {"say": "Fill the third cell and you win.", "do": [{"tap": {"cell": 3}}, {"wait": 1800}]}
+      ]
+    }
+  }
+}

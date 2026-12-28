@@ -1,0 +1,21 @@
+{
+  "name": "Last Stick",
+  "description": "Take 1 to 3 matches. The last one wins",
+  "players": 2,
+  "budget": 100,
+  "color": "#FFA07A",
+  "icon": "columns",
+  "version": "2.0.0",
+  "how": {
+    "goal": "Take the very last stick.",
+    "steps": [
+      "You take turns. There are three piles with 4, 6 and 8 sticks.",
+      "Tap a stick to take it and all sticks to the right of it.",
+      "Take 1, 2 or 3 sticks from one pile. You must take at least one."
+    ],
+    "win": "The player who takes the last stick wins. There is no draw.",
+    "tips": [
+      "Leave 4 sticks in the last pile. Whatever they take, you get the last one."
+    ]
+  }
+}

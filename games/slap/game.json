@@ -1,0 +1,24 @@
+{
+  "name": "Slap",
+  "description": "LIVE: slap the pile first when two cards match",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#FF4D5E",
+  "icon": "hand",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Slap first when the cards match, and win the most cards.",
+    "steps": [
+      "Cards flip onto one pile by themselves, faster and faster. Everybody plays at the same time.",
+      "Slap when you see the same picture twice in a row, or with one card in between.",
+      "Slap when you see a star, always.",
+      "The first hand takes the whole pile. Every other right slap gets 1 card.",
+      "A wrong slap costs you 3 cards, and your hand hurts for a moment."
+    ],
+    "win": "When the deck of 90 cards is empty, the most cards win. With a tie for first place, a few more cards come.",
+    "tips": [
+      "Look twice. A cheat can show you a match that is not there."
+    ]
+  }
+}

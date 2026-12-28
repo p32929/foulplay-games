@@ -1,0 +1,28 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    { "say": "Own more of the floor than Max. You are blue.", "show": {"sprite": "p1"},
+      "before": [{"tick": 20}, {"tap": {"floor": true, "x": 13, "y": 5}, "by": 2}],
+      "do": [{"tick": 1}, {"show": [{"sprite": "n1"}, {"sprite": "n2"}]}, {"tick": 1}] },
+    { "say": "Tap a far tile. You run sideways first, then down.",
+      "before": [{"tap": {"floor": true, "x": 14, "y": 15}, "by": 2}],
+      "do": [{"tap": {"floor": true, "x": 9, "y": 11}}, {"tick": 8}] },
+    { "say": "Now tap back on your own paint: the loop fills up!",
+      "do": [{"tap": {"floor": true, "x": 3, "y": 7}}, {"tick": 11}] },
+    { "say": "Max is inside this loop: it does not fill!",
+      "before": [{"set": {"glue": [0, 0], "to": [0, 0], "wet": [], "log": [], "floor": "000000000000000000000000000000001111111110000000000000010000000000000010000000222200010000001000000010000001000000010000001000000010000001111111110000000000222222222000000222222222000000222222222000000222222222000000000000000", "count": [27, 40], "pos": [93, 82], "dir": [1, 2], "turn": [-1, 0], "tank": [60, 60], "hush": 0}}, {"tap": {"floor": true, "x": 9, "y": 10}, "by": 2}],
+      "do": [{"tap": {"floor": true, "x": 3, "y": 5}}, {"tick": 5}] },
+    { "say": "Every new tile costs paint. Soon your tank is empty!", "show": "seat:1",
+      "before": [{"set": {"glue": [0, 0], "to": [0, 0], "wet": [], "log": [], "floor": "111111100000000111111100000000111111100000000111111110000000111111100000000111111100000000111111100000000111111100000000000000000000000000000222222222000000222222222000000222222222000000222222222000000222222222000000000000000", "count": [57, 45], "pos": [53, 159], "dir": [2, 2], "turn": [0, 0], "tank": [16, 70], "dry": [false, false]}}, {"tap": {"floor": true, "x": 14, "y": 14}, "by": 2}],
+      "do": [{"tap": {"floor": true, "x": 14, "y": 6}}, {"tick": 6}] },
+    { "say": "Run over your own colour: the tank fills up.", "show": "seat:1",
+      "do": [{"tap": {"floor": true, "x": 2, "y": 6}}, {"tick": 11}] },
+    { "say": "Cheat: throw a paint bomb on Max's floor. Splat!",
+      "before": [{"set": {"glue": [0, 0], "to": [0, 0], "wet": [], "log": [], "floor": "111111110000000111111110000000111111110000000111111111111110111111110000000111111110000000111111110000000111111110000000000022222222222000022222222222000022222222222000022222222222000022222222222000022222222222000022222222222", "count": [70, 77], "pos": [50, 201], "dir": [4, 2], "turn": [2, 0], "tank": [96, 70], "dry": [false, false]}}, {"tap": {"floor": true, "x": 14, "y": 16}, "by": 2}],
+      "do": [{"cheat": "bomb", "tap": {"floor": true, "x": 11, "y": 13}}, {"tick": 14}] },
+    { "say": "Double speed at the end. Then the most paint wins!",
+      "before": [{"set": {"glue": [0, 0], "to": [0, 0], "wet": [], "log": [], "floor": "111111110000000111111110000000111111110000000111111111111110111111111100000111111111100000111111111100000111111111100000111110022222222111110022222222111110022222222000022222222222000022222222222000022222222222000022222222222", "count": [93, 68], "bombs": [], "pos": [83, 188], "dir": [2, 2], "turn": [0, 0], "t": 12, "roll": [0, 0]}}, {"tap": {"floor": true, "x": 14, "y": 16}, "by": 2}],
+      "do": [{"tap": {"floor": true, "x": 14, "y": 10}}, {"tick": 27}, {"wait": 800}] }
+  ]
+}

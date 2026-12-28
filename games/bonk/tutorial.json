@@ -1,0 +1,31 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    { "say": "Moles pop up. Bonk more of them than Max!",
+      "before": [{"tick": 12}, {"set": {"moles": [{"id": 11, "hole": 2, "kind": "mole", "st": 2, "k": 12, "stay": 12, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 12, "hole": 7, "kind": "mole", "st": 2, "k": 12, "stay": 12, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 13, "hole": 12, "kind": "mole", "st": 2, "k": 12, "stay": 12, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}], "made": 13, "wait": 99}}],
+      "do": [{"tick": 3}] },
+    { "say": "Tap a mole: one point.",
+      "do": [{"tap": {"id": 12, "hp": 1}}, {"tick": 4}] },
+    { "say": "Only the first tap counts. Max was faster!",
+      "do": [{"tap": {"id": 13, "hp": 1}, "by": 2}, {"show": "seat:2"}, {"tick": 4}] },
+    { "say": "A helmet needs two taps. One point, then two.",
+      "before": [{"set": {"moles": [{"id": 14, "hole": 5, "kind": "helmet", "st": 2, "k": 20, "stay": 12, "age": 3, "hp": 2, "by": 0, "off": -9, "bomb": 0}], "made": 14}}],
+      "do": [{"tap": {"id": 14, "hp": 2}}, {"tick": 1}, {"tap": {"id": 14, "hp": 1}}, {"tick": 4}] },
+    { "say": "Never bonk the kitten! Max loses two points.", "show": {"x": 6.5, "y": 9, "w": 4, "h": 4},
+      "before": [{"set": {"moles": [{"id": 15, "hole": 8, "kind": "kitten", "st": 2, "k": 12, "stay": 12, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}], "made": 15, "score": [4, 7]}}],
+      "do": [{"tick": 3}, {"tap": {"id": 15, "hp": 1}, "by": 2}, {"show": "seat:2"}, {"tick": 4}] },
+    { "say": "Max cheats: black moles are bombs for you!",
+      "before": [{"set": {"moles": [], "wait": 2}}],
+      "do": [{"cheat": "bombs", "by": 2}, {"tick": 4, "luck": 32}, {"show": {"x": 2.5, "y": 9, "w": 4, "h": 4}}] },
+    { "say": "Do not tap it! It goes away: one point.", "show": {"x": 2.5, "y": 9, "w": 4, "h": 4},
+      "before": [{"set": {"wait": 99}}],
+      "do": [{"tick": 11}] },
+    { "say": "Now you cheat: bombs for Max. Boom!",
+      "before": [{"set": {"wait": 1, "bombs": [0, 0], "moles": []}}],
+      "do": [{"cheat": "bombs"}, {"tick": 1, "luck": 1}, {"tick": 2}, {"tap": {"id": 17, "hp": 1}, "by": 2}, {"show": "seat:2"}, {"tick": 4}] },
+    { "say": "Last ten seconds: double points. Most points win!",
+      "before": [{"set": {"t": 290, "moles": [{"id": 60, "hole": 5, "kind": "gold", "st": 2, "k": 12, "stay": 12, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 61, "hole": 3, "kind": "mole", "st": 2, "k": 12, "stay": 12, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}], "made": 61, "score": [21, 24], "wait": 99, "streak": [0, 0], "dizzy": [0, 0], "bombs": [0, 0]}}],
+      "do": [{"tap": {"id": 60, "hp": 1}}, {"tick": 20}] }
+  ]
+}

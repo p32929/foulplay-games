@@ -1,0 +1,24 @@
+{
+  "name": "Sumo",
+  "description": "LIVE: tap to dash. Push everybody off the ring",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#FF8A5C",
+  "icon": "circle",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Push the others off the ring and stay on it.",
+    "steps": [
+      "Everybody plays at the same time. Tap a place and your fighter dashes there.",
+      "Wait a short moment between two taps. A rested dash hits much harder.",
+      "Over the edge? Tap back to the middle quickly and you may save yourself.",
+      "The edge breaks off piece by piece. The ring gets smaller.",
+      "Pushed off? You are out for this round, but you can still cheat."
+    ],
+    "win": "You get 1 point for each player you outlast, 1 for each one you push off, and 1 for being the last. The last round counts double. The most points win.",
+    "tips": [
+      "Stay near the middle. Let the others run past you."
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Sea Battle",
+  "description": "LIVE: hide your ships, then bomb theirs",
+  "players": 2,
+  "budget": 100,
+  "color": "#4FC3F7",
+  "icon": "boat",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Find and sink all 4 ships of the other player.",
+    "steps": [
+      "Your ships are hidden for you. Tap a ship and then a place to move it, or tap it again to turn it. Then tap READY.",
+      "On your turn, tap a square of the big sea to bomb it.",
+      "Fire is a hit: you go again. A splash is a miss: now the other player bombs.",
+      "The small sea below is yours. There you see where their bombs fall."
+    ],
+    "win": "Who sinks all 4 ships first wins. After 6 minutes the player with the most hits wins.",
+    "tips": [
+      "After a hit, bomb the squares next to it: ships are 2 to 4 squares long."
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Connect Four",
+  "description": "Four in a row, with bombs, ice and a cannonball",
+  "players": 2,
+  "budget": 100,
+  "color": "#4FC3F7",
+  "icon": "circle",
+  "version": "2.0.0",
+  "how": {
+    "goal": "Get four of your discs in a row.",
+    "steps": [
+      "You take turns. Tap a column to drop your disc.",
+      "The disc falls to the lowest free place. A full column is closed.",
+      "Four in a row can go across, up and down, or from corner to corner."
+    ],
+    "win": "The first with four in a row wins. A full board with no four is a draw.",
+    "tips": [
+      "Before you drop, look where the other player already has three."
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    { "say": "Hit Max's tank until it has no health left.", "show": {"sprite": "t2hull"},
+      "before": [{"set": {"wind": 4, "left": 40, "a": [60, 120], "p": [40, 40]}}],
+      "do": [{"tick": 3}, {"show": "seat:2"}, {"tick": 2}] },
+    { "say": "Tap the sky: your shell climbs there, then falls.",
+      "do": [{"tap": {"k": "aim", "x": 24, "y": 12}}, {"tick": 2}] },
+    { "say": "Tap FIRE. When Max fires too, both shells fly.",
+      "before": [{"tap": {"k": "aim", "x": 44, "y": 14}, "by": 2}],
+      "do": [{"tap": {"k": "fire"}}, {"tap": {"k": "fire"}, "by": 2}, {"tick": 8}] },
+    { "say": "Too short! The dots show your last shot. Aim farther.",
+      "do": [{"tap": {"k": "aim", "x": 35, "y": 13}}, {"tick": 1}] },
+    { "say": "The wind blows left now. Give it more power.", "show": {"sprite": "wind"},
+      "do": [{"tick": 2}, {"tap": {"k": "p", "d": 1}}, {"tap": {"k": "p", "d": 1}}] },
+    { "say": "Fire again. A hit! Max loses health.",
+      "before": [{"tap": {"k": "aim", "x": 43, "y": 16}, "by": 2}],
+      "do": [{"tap": {"k": "fire"}}, {"tap": {"k": "fire"}, "by": 2}, {"tick": 8}, {"show": "seat:2"}, {"tick": 1}] },
+    { "say": "Cheat: a homing shell turns towards Max by itself.",
+      "before": [{"set": {"hp": [86, 24], "shown": [86, 24], "round": 5}}, {"tap": {"k": "aim", "x": 25, "y": 8}}],
+      "do": [{"cheat": "homing"}, {"tick": 1}] },
+    { "say": "Even a bad shot hits now. No health left: you win!",
+      "before": [{"tap": {"k": "aim", "x": 45, "y": 14}, "by": 2}],
+      "do": [{"tap": {"k": "fire"}}, {"tap": {"k": "fire"}, "by": 2}, {"tick": 8}, {"wait": 1000}] }
+  ]
+}

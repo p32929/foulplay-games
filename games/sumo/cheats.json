@@ -1,0 +1,814 @@
+{
+ "players": 2,
+ "names": [
+  "Max"
+ ],
+ "cheats": {
+  "banana": {
+   "how": "Tap the cheat, then a place on the ring. A peel lies there. Whoever steps on it, you too, slips and slides far without control. Everybody sees it.",
+   "tip": "Drop it between you and somebody who runs at you, near the edge.",
+   "scenes": [
+    {
+     "say": "You are blue. Max wants to push you off.",
+     "before": [
+      {
+       "tick": 34
+      },
+      {
+       "set": {
+        "left": 200,
+        "level": 3,
+        "dropped": 0,
+        "round": 3,
+        "pts": [
+         2,
+         2
+        ],
+        "f": {
+         "1": {
+          "x": 13500,
+          "y": 27000,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 24
+         },
+         "2": {
+          "x": 18000,
+          "y": 16500,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 8
+         }
+        },
+        "log": []
+       }
+      }
+     ],
+     "show": [
+      {
+       "sprite": "f2"
+      }
+     ],
+     "do": [
+      {
+       "tick": 2
+      }
+     ]
+    },
+    {
+     "say": "Tap Banana, then a place on Max's way.",
+     "do": [
+      {
+       "cheat": "banana",
+       "tap": {
+        "ring": true,
+        "x": 18,
+        "y": 26
+       }
+      },
+      {
+       "tick": 5
+      },
+      {
+       "show": {
+        "x": 18,
+        "y": 26,
+        "w": 4,
+        "h": 4
+       }
+      }
+     ]
+    },
+    {
+     "say": "Max runs at you. You go to the side.",
+     "do": [
+      {
+       "tap": {
+        "ring": true,
+        "x": 9,
+        "y": 19
+       }
+      },
+      {
+       "tick": 3
+      },
+      {
+       "tap": {
+        "ring": true,
+        "x": 16,
+        "y": 28
+       },
+       "by": 2
+      },
+      {
+       "tick": 3
+      }
+     ]
+    },
+    {
+     "say": "Whoops! Max slips and slides off the ring.",
+     "do": [
+      {
+       "tick": 9
+      },
+      {
+       "wait": 900
+      }
+     ]
+    }
+   ]
+  },
+  "dizzy": {
+   "how": "Tap the cheat, then a player. For 4 seconds they run the other way: they tap left and go right. Everybody sees the stars over them.",
+   "tip": "Best when they stand near the edge and want to run to the middle.",
+   "scenes": [
+    {
+     "say": "You are blue. Max will run at you.",
+     "before": [
+      {
+       "tick": 34
+      },
+      {
+       "set": {
+        "left": 200,
+        "level": 2,
+        "dropped": 0,
+        "round": 3,
+        "pts": [
+         2,
+         2
+        ],
+        "f": {
+         "1": {
+          "x": 12000,
+          "y": 18500,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 0
+         },
+         "2": {
+          "x": 26000,
+          "y": 18500,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 16
+         }
+        },
+        "log": []
+       }
+      }
+     ],
+     "show": [
+      {
+       "sprite": "f2"
+      }
+     ],
+     "do": [
+      {
+       "tick": 2
+      }
+     ]
+    },
+    {
+     "say": "Tap Dizzy, then Max. Stars turn around the head.",
+     "do": [
+      {
+       "cheat": "dizzy",
+       "tap": {
+        "ring": true,
+        "x": 26,
+        "y": 18
+       }
+      },
+      {
+       "tick": 2
+      }
+     ]
+    },
+    {
+     "say": "Max taps on you, but runs the wrong way!",
+     "do": [
+      {
+       "tap": {
+        "ring": true,
+        "x": 12,
+        "y": 18
+       },
+       "by": 2
+      },
+      {
+       "tick": 4
+      }
+     ]
+    },
+    {
+     "say": "Off the ring! The round is yours.",
+     "do": [
+      {
+       "tick": 10
+      },
+      {
+       "wait": 900
+      }
+     ]
+    }
+   ]
+  },
+  "anvil": {
+   "how": "Tap the cheat, then a player. An anvil falls on them. Whoever is under it is flat and cannot run for 1.6 seconds. Others close to it are pushed away. Everybody sees it.",
+   "tip": "A red ring shows where it falls. It comes for you? Run!",
+   "scenes": [
+    {
+     "say": "Max is rested and ready to hit you.",
+     "before": [
+      {
+       "tick": 34
+      },
+      {
+       "set": {
+        "left": 200,
+        "level": 2,
+        "dropped": 0,
+        "round": 3,
+        "pts": [
+         2,
+         2
+        ],
+        "f": {
+         "1": {
+          "x": 14000,
+          "y": 18500,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 0
+         },
+         "2": {
+          "x": 26000,
+          "y": 18500,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 16
+         }
+        },
+        "log": []
+       }
+      }
+     ],
+     "show": [
+      {
+       "sprite": "f2"
+      }
+     ],
+     "do": [
+      {
+       "tick": 2
+      }
+     ]
+    },
+    {
+     "say": "Tap Anvil, then Max. It falls from the sky!",
+     "do": [
+      {
+       "cheat": "anvil",
+       "tap": {
+        "ring": true,
+        "x": 26,
+        "y": 18
+       }
+      },
+      {
+       "tick": 4
+      }
+     ]
+    },
+    {
+     "say": "Splat! Max is flat and cannot run.",
+     "do": [
+      {
+       "tick": 4
+      },
+      {
+       "show": {
+        "sprite": "f2"
+       }
+      }
+     ]
+    },
+    {
+     "say": "Now push. Max flies off the ring!",
+     "do": [
+      {
+       "tap": {
+        "ring": true,
+        "x": 28,
+        "y": 18
+       }
+      },
+      {
+       "tick": 16
+      },
+      {
+       "wait": 900
+      }
+     ]
+    }
+   ]
+  },
+  "swap": {
+   "how": "Tap the cheat, then a player. You trade places at once. Are you falling over the edge? Then they are the one who falls. Everybody sees it.",
+   "tip": "Keep it for the moment when you stand on the edge. You have half a second.",
+   "scenes": [
+    {
+     "say": "You are blue. Max runs at you...",
+     "before": [
+      {
+       "tick": 34
+      },
+      {
+       "set": {
+        "left": 200,
+        "level": 2,
+        "dropped": 0,
+        "round": 3,
+        "pts": [
+         2,
+         2
+        ],
+        "f": {
+         "1": {
+          "x": 26700,
+          "y": 18500,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 16
+         },
+         "2": {
+          "x": 16700,
+          "y": 18500,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 0
+         }
+        },
+        "log": []
+       }
+      }
+     ],
+     "show": [
+      {
+       "sprite": "f1"
+      }
+     ],
+     "do": [
+      {
+       "tap": {
+        "ring": true,
+        "x": 30,
+        "y": 18
+       },
+       "by": 2
+      },
+      {
+       "tick": 4
+      }
+     ]
+    },
+    {
+     "say": "You are over the edge, about to fall!",
+     "do": [
+      {
+       "tick": 2
+      },
+      {
+       "show": {
+        "sprite": "f1"
+       }
+      }
+     ]
+    },
+    {
+     "say": "Quick! Tap Swap, then Max. You trade places.",
+     "do": [
+      {
+       "cheat": "swap",
+       "tap": {
+        "ring": true,
+        "x": 22,
+        "y": 18
+       }
+      },
+      {
+       "tick": 1
+      }
+     ]
+    },
+    {
+     "say": "Now Max falls, and you are safe.",
+     "do": [
+      {
+       "tick": 9
+      },
+      {
+       "wait": 900
+      }
+     ]
+    }
+   ]
+  },
+  "giant": {
+   "how": "Tap it once. For 4 seconds you are much bigger and heavier. Whoever runs into you bounces off, and your push is far stronger. You run a little slower. Everybody sees it.",
+   "tip": "Use it when they are near the edge, or when you are.",
+   "scenes": [
+    {
+     "say": "Max is about to push you off the edge.",
+     "before": [
+      {
+       "tick": 34
+      },
+      {
+       "set": {
+        "left": 200,
+        "level": 2,
+        "dropped": 0,
+        "round": 3,
+        "pts": [
+         2,
+         2
+        ],
+        "f": {
+         "1": {
+          "x": 25700,
+          "y": 18500,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 16
+         },
+         "2": {
+          "x": 13700,
+          "y": 18500,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 0
+         }
+        },
+        "log": []
+       }
+      }
+     ],
+     "show": [
+      {
+       "sprite": "f1"
+      }
+     ],
+     "do": [
+      {
+       "tick": 2
+      }
+     ]
+    },
+    {
+     "say": "Tap Giant. You are huge and heavy!",
+     "do": [
+      {
+       "cheat": "giant"
+      },
+      {
+       "tick": 3
+      }
+     ]
+    },
+    {
+     "say": "Max runs into you and bounces off.",
+     "do": [
+      {
+       "tap": {
+        "ring": true,
+        "x": 26,
+        "y": 18
+       },
+       "by": 2
+      },
+      {
+       "tick": 8
+      }
+     ]
+    },
+    {
+     "say": "Now you push, two times. Max flies away!",
+     "do": [
+      {
+       "tap": {
+        "ring": true,
+        "x": 4,
+        "y": 18
+       }
+      },
+      {
+       "tick": 7
+      },
+      {
+       "tap": {
+        "ring": true,
+        "x": 4,
+        "y": 18
+       }
+      },
+      {
+       "tick": 12
+      },
+      {
+       "wait": 900
+      }
+     ]
+    }
+   ]
+  },
+  "halo": {
+   "how": "Tap it once. If you fall in this round, you come back onto the ring. With 3 or more players it also works after you fell, until the round ends. Everybody sees it.",
+   "tip": "Use it when you stand near the edge. When you land, you push the others away.",
+   "scenes": [
+    {
+     "say": "Max is close, and you stand near the edge.",
+     "before": [
+      {
+       "tick": 34
+      },
+      {
+       "set": {
+        "left": 200,
+        "level": 2,
+        "dropped": 0,
+        "round": 3,
+        "pts": [
+         2,
+         2
+        ],
+        "f": {
+         "1": {
+          "x": 27700,
+          "y": 18500,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 16
+         },
+         "2": {
+          "x": 16700,
+          "y": 18500,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 0
+         }
+        },
+        "log": []
+       }
+      }
+     ],
+     "show": [
+      {
+       "sprite": "f1"
+      }
+     ],
+     "do": [
+      {
+       "tick": 2
+      }
+     ]
+    },
+    {
+     "say": "Tap Halo. The yellow ring is your second life.",
+     "do": [
+      {
+       "cheat": "halo"
+      },
+      {
+       "tick": 2
+      },
+      {
+       "show": {
+        "sprite": "f1a"
+       }
+      }
+     ]
+    },
+    {
+     "say": "Max pushes you off. You fall!",
+     "do": [
+      {
+       "tap": {
+        "ring": true,
+        "x": 31,
+        "y": 18
+       },
+       "by": 2
+      },
+      {
+       "tick": 11
+      }
+     ]
+    },
+    {
+     "say": "But you are not out. Here you are again!",
+     "do": [
+      {
+       "tick": 18
+      },
+      {
+       "show": {
+        "sprite": "f1"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "belly_flop": {
+   "players": 3,
+   "names": [
+    "Max",
+    "Zoe"
+   ],
+   "how": "Tap it once. You jump up and crash down in the middle one second later. Everybody else is thrown to the edge. It works after you fell, too, until the round ends. Everybody sees it.",
+   "tip": "Use it when the others are not in the middle: they fly off more easily.",
+   "scenes": [
+    {
+     "say": "Max and Zoe both come for you.",
+     "before": [
+      {
+       "tick": 34
+      },
+      {
+       "set": {
+        "left": 200,
+        "level": 2,
+        "dropped": 0,
+        "round": 3,
+        "pts": [
+         2,
+         2,
+         2
+        ],
+        "f": {
+         "1": {
+          "x": 18500,
+          "y": 28000,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 24
+         },
+         "2": {
+          "x": 9000,
+          "y": 14000,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 4
+         },
+         "3": {
+          "x": 28000,
+          "y": 14000,
+          "vx": 0,
+          "vy": 0,
+          "rest": 7,
+          "stun": 0,
+          "st": "in",
+          "want": false,
+          "t": 0,
+          "byt": 0,
+          "d": 12
+         }
+        },
+        "log": []
+       }
+      }
+     ],
+     "show": [
+      {
+       "sprite": "f2"
+      },
+      {
+       "sprite": "f3"
+      }
+     ],
+     "do": [
+      {
+       "tick": 2
+      }
+     ]
+    },
+    {
+     "say": "Your super is full. Tap Belly flop!",
+     "do": [
+      {
+       "cheat": "belly_flop"
+      },
+      {
+       "tick": 6
+      }
+     ]
+    },
+    {
+     "say": "Crash! Everybody else flies.",
+     "do": [
+      {
+       "tick": 6
+      }
+     ]
+    },
+    {
+     "say": "Max and Zoe are off. The round is yours!",
+     "do": [
+      {
+       "tick": 12
+      },
+      {
+       "wait": 900
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

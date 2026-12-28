@@ -1,0 +1,75 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "gift": {
+      "how": "Tap it once. A fake power-up lies where you stand. The first other player who picks it up is hit by a blast. You see a purple sign on it. For the others it looks real, but it never wiggles.",
+      "tip": "Put it where others have to pass, and walk away. The blast can hit you too.",
+      "scenes": [
+        {"say": "Max is looking for power-ups. Leave a bad one!", "before": [{"tick": 20}, {"set": {"maze": ".....c......#c#.#.#c#.............#.#.#.#.#............c#.#.#.#.#c............#.#.#.#.#.............#c#.#.#c#......c.....", "age": 20, "warp": 5, "items": [], "fakes": [], "fire": [], "n": 100, "bombs": [], "p": {"1": {"c": 48, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 2, "hearts": 3, "had": 3}, "2": {"c": 55, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 4, "hearts": 3, "had": 3}}}}], "show": {"sprite": "u2b"}},
+        {"say": "Tap Gift. It lies where you stand. Now walk away.", "do": [{"cheat": "gift"}, {"tick": 2}, {"tap": {"d": 4}}, {"tick": 6}]},
+        {"say": "To Max it looks real. Max runs to it...", "do": [{"tap": {"d": 4}, "by": 2}, {"tick": 11}]},
+        {"say": "Boom! That was one heart.", "show": "seat:2", "do": [{"tick": 6}]}
+      ]
+    },
+    "dizzy": {
+      "how": "Tap it once. For 4 seconds the arrows of all other players are turned around: up is down, and left is right. A tap on the maze goes the wrong way too. Everybody sees that it was you.",
+      "tip": "Use it when others must run away from a bomb.",
+      "scenes": [
+        {"say": "Your bomb is next to Max. Max must run right!", "before": [{"tick": 20}, {"set": {"maze": ".....c......#c#.#.#c#.............#.#.#.#.#............c#.#.#.#.#c............#.#.#.#.#.............#c#.#.#c#......c.....", "age": 20, "warp": 5, "items": [], "fakes": [], "fire": [], "n": 101, "bombs": [{"id": 101, "c": 49, "by": 1, "r": 2, "t": 14, "fly": 0, "extra": false}], "p": {"1": {"c": 93, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 2, "hearts": 3, "had": 3}, "2": {"c": 51, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 4, "hearts": 3, "had": 3}}}}], "show": {"sprite": "u2b"}, "do": [{"tick": 2}]},
+        {"say": "Tap Dizzy. Max's arrows are turned around!", "do": [{"cheat": "dizzy"}, {"tick": 2}]},
+        {"say": "Max runs left, to the bomb. Boom! One heart less.", "do": [{"tap": {"d": 4}, "by": 2}, {"tick": 12}]},
+        {"say": "Somebody does it to you? Your arrows look like this.", "before": [{"set": {"maze": ".....c......#c#.#.#c#.............#.#.#.#.#............c#.#.#.#.#c............#.#.#.#.#.............#c#.#.#c#......c.....", "age": 20, "warp": 6, "items": [], "fakes": [], "fire": [], "n": 100, "bombs": [], "p": {"1": {"c": 93, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 2, "hearts": 3, "had": 3}, "2": {"c": 31, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 4, "hearts": 3, "had": 3}}}}, {"set": {"p": {"1": {"dizzy": 26}, "2": {"dizzy": 0, "blink": 0, "hearts": 2}}}}], "show": {"tap": {"d": 2}}, "do": [{"tick": 4}]}
+      ]
+    },
+    "sneak": {
+      "how": "Tap it once. For 3 seconds you run through walls, crates and bombs. Fire still hurts you. If it ends inside a wall, you are put on the nearest free floor. Everybody sees it.",
+      "tip": "Use it when a bomb has shut you in.",
+      "scenes": [
+        {"say": "Max's bomb shuts you in. There is no way out!", "before": [{"tick": 20}, {"set": {"maze": "......c.....#c#c#.#c#.............#.#.#.#.#............c#.#.#.#.#c............#.#.#.#.#.............#c#.#.#c#......c.....", "age": 20, "warp": 5, "items": [], "fakes": [], "fire": [], "n": 101, "bombs": [{"id": 101, "c": 4, "by": 2, "r": 2, "t": 14, "fly": 0, "extra": false}], "p": {"1": {"c": 6, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 4, "hearts": 3, "had": 3}, "2": {"c": 23, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 3, "hearts": 3, "had": 3}}}}], "show": {"x": 5, "y": 1, "w": 3.2, "h": 1.2}, "do": [{"tick": 2}]},
+        {"say": "Tap Sneak. Now walls cannot stop you.", "do": [{"cheat": "sneak"}, {"tick": 1}]},
+        {"say": "Run down, right through the wall!", "do": [{"tap": {"d": 3}}, {"tick": 7}]},
+        {"say": "The bomb goes off, and you are safe.", "show": {"sprite": "u1b"}, "do": [{"tick": 8}]}
+      ]
+    },
+    "throw": {
+      "how": "Tap the cheat, then a spot in the maze. A bomb flies there, over walls and crates, and blows up about 2 seconds after your tap. An arrow throws it 4 cells that way. Everybody sees it.",
+      "tip": "Use it on somebody who sits in a corner or behind crates.",
+      "scenes": [
+        {"say": "Max sits in a corner behind crates.", "before": [{"tick": 20}, {"set": {"maze": ".....c..c...#c#.#.#c#...........c.#.#.#.#.#............c#.#.#.#.#c............#.#.#.#.#.............#c#.#.#c#......c.....", "age": 20, "warp": 5, "items": [], "fakes": [], "fire": [], "n": 100, "bombs": [], "p": {"1": {"c": 69, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 2, "hearts": 3, "had": 3}, "2": {"c": 11, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 4, "hearts": 3, "had": 3}}}}], "show": {"x": 10.5, "y": 1.5, "w": 2, "h": 2}},
+        {"say": "Tap Throw, then a spot next to Max.", "do": [{"cheat": "throw", "tap": {"go": true, "x": 10, "y": 1}}, {"tick": 4}]},
+        {"say": "It flew over the walls. Max cannot get out!", "show": {"x": 10.5, "y": 1.5, "w": 2, "h": 2}, "do": [{"tick": 8}]},
+        {"say": "Boom! One heart less for Max.", "show": "seat:2", "do": [{"tick": 6}]}
+      ]
+    },
+    "swap": {
+      "how": "Tap it once. You and the player who is farthest away from you change places at once. With two players that is always the other one. Everybody sees it.",
+      "tip": "Use it when you stand next to a bomb and cannot get away.",
+      "scenes": [
+        {"say": "A bomb shuts you in. Max is safe, far away.", "before": [{"tick": 20}, {"set": {"maze": ".....c......#c#.#.#c#.............#.#.#.#.#............c#.#.#.#.#c............#.#.#.#.#.............#c#c#.#c#.......c....", "age": 20, "warp": 5, "items": [], "fakes": [], "fire": [], "n": 101, "bombs": [{"id": 101, "c": 114, "by": 2, "r": 2, "t": 16, "fly": 0, "extra": false}], "p": {"1": {"c": 116, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 4, "hearts": 3, "had": 3}, "2": {"c": 53, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 4, "hearts": 3, "had": 3}}}}], "show": [{"sprite": "u1b"}, {"sprite": "u2b"}], "do": [{"tick": 2}]},
+        {"say": "Tap Swap!", "do": [{"cheat": "swap"}, {"tick": 4}]},
+        {"say": "You stand up here now, and Max is next to the bomb.", "show": [{"sprite": "u1b"}, {"sprite": "u2b"}], "do": [{"tick": 3}]},
+        {"say": "Boom! Max loses the heart, not you.", "show": "seat:2", "do": [{"tick": 9}]}
+      ]
+    },
+    "boom": {
+      "how": "Tap it once. All bombs in the maze go off right now, yours and those of the others. Everybody in a blast is hit, you too. Everybody sees it.",
+      "tip": "Use it when somebody runs past a bomb, and you are far away from all of them.",
+      "scenes": [
+        {"say": "Max is near your bombs, but has time to run away.", "before": [{"tick": 20}, {"set": {"maze": ".....c......#c#.#.#c#.............#.#.#.#.#............c#.#.#.#.#c............#.#.#.#.#.............#c#.#.#c#......c.....", "age": 20, "warp": 5, "items": [], "fakes": [], "fire": [], "n": 102, "bombs": [{"id": 101, "c": 49, "by": 1, "r": 2, "t": 16, "fly": 0, "extra": false}, {"id": 102, "c": 73, "by": 1, "r": 2, "t": 16, "fly": 0, "extra": false}], "p": {"1": {"c": 89, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 1, "hearts": 3, "had": 3}, "2": {"c": 51, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 1, "hearts": 3, "had": 3}}}}], "show": {"sprite": "u2b"}, "do": [{"tick": 2}]},
+        {"say": "Tap Boom. All bombs go off right now!", "do": [{"cheat": "boom"}, {"tick": 3}]},
+        {"say": "No time to run: Max has one heart less.", "show": "seat:2", "do": [{"tick": 7}]}
+      ]
+    },
+    "rain": {
+      "how": "Tap it once. Up to 9 bombs fall into the maze and blow up after about 3 seconds. A shield keeps you safe from all fire for 6 seconds. Everybody sees it.",
+      "tip": "Use it late in a round, when there is little room left to hide.",
+      "scenes": [
+        {"say": "You have only one heart left. Max has two.", "before": [{"tick": 20}, {"set": {"maze": ".....c......#c#.#.#c#.............#.#.#.#.#............c#.#.#.#.#c............#.#.#.#.#.............#c#.#.#c#......c.....", "age": 20, "warp": 5, "items": [], "fakes": [], "fire": [], "n": 100, "bombs": [], "p": {"1": {"c": 47, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 2, "hearts": 1, "had": 1}, "2": {"c": 51, "d": 0, "q": 0, "want": 0, "goal": 0, "look": 4, "hearts": 2, "had": 2}}}}], "show": ["seat:1", "seat:2"]},
+        {"say": "Your super is full. Tap Rain!", "do": [{"cheat": "rain"}, {"tick": 7}]},
+        {"say": "Bombs are everywhere, but only you have a shield.", "show": {"sprite": "u1b"}, "do": [{"tick": 8}]},
+        {"say": "The fire hits Max. It does nothing to you!", "show": ["seat:1", "seat:2"], "do": [{"tick": 9}]}
+      ]
+    }
+  }
+}

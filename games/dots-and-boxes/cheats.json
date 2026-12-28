@@ -1,0 +1,56 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "fake": {
+      "how": "Tap the cheat, then a free line. You see it pale. After your next real line the other player sees it too, as a normal line. Whoever tries to close a box with it gets nothing, and loses the turn. They know one is fake.",
+      "tip": "Draw it as the third side of a box. The other player will want to close it.",
+      "scenes": [
+        {"say": "This box has two sides. Fool Max with a fake third one!", "before": [{"set": {"h": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0], "v": [0, 0, 0, 2, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0], "boxes": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "turn": 1, "n": 6}}], "show": {"x": 4, "y": 4, "w": 1.9, "h": 1.9}},
+        {"say": "Tap Fake, then this line. Only you see that it is pale.", "do": [{"cheat": "fake", "tap": {"kind": "h", "i": 10}}, {"wait": 300}]},
+        {"say": "Draw any other line. Now Max sees the fake line too.", "do": [{"tap": {"kind": "v", "i": 15}}, {"wait": 300}]},
+        {"say": "Fake! Max gets no box. Now you close it yourself.", "do": [{"tap": {"kind": "v", "i": 8}, "by": 2}, {"wait": 1100}, {"tap": {"kind": "h", "i": 10}}, {"wait": 700}]}
+      ]
+    },
+    "squat": {
+      "how": "Tap the cheat, then an open box. Your flag stands on it, and both of you see it. Whoever draws the last side: the box is yours. If it was not you, their turn ends.",
+      "tip": "Put it on a box with three sides when it is the other player's turn.",
+      "scenes": [
+        {"say": "It is Max's turn. Max will close this box!", "before": [{"set": {"h": [0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2, 0, 0, 2, 0, 0, 0, 0], "v": [0, 0, 0, 1, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0], "boxes": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "turn": 2, "n": 7}}], "show": {"x": 4, "y": 4, "w": 1.9, "h": 1.9}},
+        {"say": "Quick! Tap Squat, then the box. Your flag is on it.", "do": [{"cheat": "squat", "tap": {"box": 6}}, {"wait": 1000}]},
+        {"say": "Max draws the last side...", "do": [{"tap": {"kind": "v", "i": 8}, "by": 2}, {"wait": 1300}]},
+        {"say": "But the box is yours, and it is your turn!", "show": ["seat:1", {"x": 4, "y": 4, "w": 1.9, "h": 1.9}]}
+      ]
+    },
+    "dozer": {
+      "how": "Tap the cheat, then a box with lines. All its four sides are gone. A closed box opens again, and so do closed boxes right beside it. You still have your turn. You both see it.",
+      "tip": "Pick a box between other boxes of the other player: then they lose more than one.",
+      "scenes": [
+        {"say": "Max has 3 boxes in a row. You have only 1.", "before": [{"set": {"h": [0, 0, 0, 0, 1, 1, 2, 0, 1, 2, 1, 0, 0, 0, 0, 1, 2, 0, 0, 1], "v": [0, 1, 0, 0, 0, 2, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2], "boxes": [0, 0, 0, 0, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1], "turn": 1, "n": 16}}], "show": {"x": 4, "y": 4, "w": 6, "h": 2}},
+        {"say": "Tap Dozer, then the box in the middle.", "do": [{"cheat": "dozer", "tap": {"box": 6}}, {"wait": 1700}]},
+        {"say": "Its four sides are gone, so all 3 boxes are open!", "show": {"x": 4, "y": 4, "w": 6, "h": 2}},
+        {"say": "Close one yourself. You are ahead now!", "show": "seat:1", "do": [{"tap": {"kind": "v", "i": 7}}, {"wait": 900}]}
+      ]
+    },
+    "thief": {
+      "how": "Tap the cheat, then a box of the other player. The box is yours now. The lines stay, and you still have your turn. You both see it.",
+      "tip": "Keep it for the end: one box changes the score by two.",
+      "scenes": [
+        {"say": "Max is ahead: 3 boxes to 2.", "before": [{"set": {"h": [1, 1, 0, 0, 1, 2, 0, 0, 1, 0, 1, 1, 0, 0, 1, 2, 0, 0, 1, 0], "v": [2, 2, 1, 0, 0, 2, 2, 0, 0, 0, 0, 0, 2, 2, 1, 0, 2, 0, 0, 0], "boxes": [2, 2, 0, 0, 2, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0], "turn": 1, "n": 19}}], "show": ["seat:1", "seat:2"]},
+        {"say": "Tap Thief, then a box of Max.", "do": [{"cheat": "thief", "tap": {"box": 5}}, {"wait": 1600}]},
+        {"say": "The thief took it. That box is yours now!", "show": {"x": 2, "y": 4, "w": 1.9, "h": 1.9}},
+        {"say": "Now you are ahead: 3 to 2.", "show": ["seat:1", "seat:2"]}
+      ]
+    },
+    "flood": {
+      "how": "Tap it once. Every box of the other player that touches a side of one of your boxes is yours now. Boxes that only touch corner to corner stay. You still have your turn. You both see it.",
+      "tip": "Wait until your boxes touch many boxes of the other player.",
+      "scenes": [
+        {"say": "Max has 5 boxes. You have 1, in the middle of them.", "before": [{"set": {"h": [0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 2, 0, 1, 0, 0, 2, 0, 0, 0], "v": [0, 2, 2, 0, 0, 2, 2, 2, 2, 1, 0, 2, 2, 0, 0, 0, 0, 0, 1, 0], "boxes": [0, 2, 0, 0, 2, 1, 2, 2, 0, 2, 0, 0, 0, 0, 0, 0], "turn": 1, "n": 21}}], "show": {"x": 4, "y": 4, "w": 1.9, "h": 1.9}},
+        {"say": "Your super is full. Tap Flood!", "do": [{"cheat": "flood"}, {"wait": 1700}]},
+        {"say": "All 4 boxes around yours have changed sides.", "show": {"x": 4, "y": 4, "w": 6, "h": 6}},
+        {"say": "5 boxes for you now, and only 1 for Max!", "show": ["seat:1", "seat:2"]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Boom Deck",
+  "description": "LIVE: draw a card and pray. Bombs in the deck, cheats in your pocket, last one alive wins",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#FF8A3D",
+  "icon": "bomb",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Do not draw a bomb. Be the last one alive.",
+    "steps": [
+      "On your turn, play as many cards as you like. Then tap the deck to draw one card.",
+      "You drew a bomb? Cut the fuse with your SNIPS card within 6 seconds. Then hide the bomb in the deck again.",
+      "No snips? You are out. Everybody starts with one.",
+      "SCOPE shows the next 3 cards. DUCK skips a draw. PUSH makes the next player draw. MIX shuffles. GRAB takes a card from a player.",
+      "RAT, DODO and HARE do nothing alone. Two of the same take 2 cards from a player."
+    ],
+    "win": "The last player alive wins.",
+    "tips": [
+      "You have 15 seconds. Then the game draws a card for you.",
+      "Out of the game? You can still use some cheats."
+    ]
+  }
+}

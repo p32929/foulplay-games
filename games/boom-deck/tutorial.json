@@ -1,0 +1,26 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    { "say": "A bomb hides in this deck. Last one alive wins.", "show": { "x": 6.6, "y": 4.7, "w": 3, "h": 4.2 },
+      "before": [{ "tick": 4 }, { "set": { "turn": 1, "hands": [[1, 4, 7, 16, 19], [2, 10, 12, 17, 22]], "deck": [23, 14, 25, 20, 8, 15, 5, 21, 11, 24, 13, 3, 18, 6, 9] } }, { "tick": 12 }] },
+    { "say": "Tap the deck: draw one card. That ends your turn.", "do": [{ "tap": { "draw": 1 } }, { "tick": 12 }] },
+    { "say": "Oh no, the bomb! Your SNIPS card cuts the fuse.",
+      "before": [{ "tap": { "draw": 3 }, "by": 2 }, { "tick": 12 }],
+      "do": [{ "tap": { "draw": 5 } }, { "tick": 8 }, { "tap": { "cut": 6 } }, { "tick": 5 }] },
+    { "say": "Now hide the bomb in the deck again: deep down.",
+      "before": [{ "tick": 2 }],
+      "do": [{ "tap": { "hide": 0, "id": 6 } }, { "tick": 3 }] },
+    { "say": "Later: SCOPE shows the next cards. A bomb!",
+      "before": [{ "tick": 2 }, { "tap": { "draw": 7 }, "by": 2 }, { "tick": 12 }, { "set": { "mine": [0, 0], "deck": [25, 8, 15, 5, 21], "pile": [{ "c": 24, "from": 1 }, { "c": 13, "from": 2 }, { "c": 18, "from": 1 }] } }],
+      "do": [{ "tap": { "pick": 4 } }, { "tap": { "play": 9 } }, { "tick": 6 }] },
+    { "say": "Trick: DUCK skips your draw. Max must draw it!",
+      "do": [{ "tap": { "pick": 7 } }, { "tap": { "play": 10 } }, { "tick": 6 }] },
+    { "say": "SNIPS would save Max. Cheat: NAB steals them!",
+      "before": [{ "tap": { "draw": 12 }, "by": 2 }, { "tick": 5 }],
+      "do": [{ "tick": 4 }, { "cheat": "nab", "tap": { "seat": 2 } }, { "tick": 4 }] },
+    { "say": "No snips: BOOM! Max is out. You win!",
+      "before": [{ "tick": 10 }],
+      "do": [{ "tick": 16 }, { "wait": 1500 }] }
+  ]
+}

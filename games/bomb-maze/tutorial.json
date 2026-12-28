@@ -1,0 +1,26 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    { "say": "Catch Max in a blast. Last one left wins.", "show": [{"sprite": "u1b"}, {"sprite": "u2b"}],
+      "before": [{"tick": 20}, {"set": {"maze": ".....f...cc.#c#.#.#.#cccfc.....cc.#c#c#c#.#cc.b..c.c...c#.#.#b#c#ccc.cc..c.cc.#c#f#.#c#.c..c.cc..cb.#.#c#s#.#...cc..c.c..", "age": -500, "cups": {"1": 2, "2": 1}, "round": 4, "p": {"2": {"c": 53}}}}] },
+    { "say": "Tap an arrow: you run until blocked.",
+      "do": [{"tap": {"d": 2}}, {"tick": 8}] },
+    { "say": "BOMB drops a bomb. Run away, fast!",
+      "do": [{"tap": {"bomb": true}}, {"tap": {"d": 4}}, {"tick": 17}] },
+    { "say": "Crates hide power-ups. Tap a spot to run.", "show": {"x": 6, "y": 1},
+      "before": [{"tick": 3}],
+      "do": [{"tap": {"go": true, "x": 6, "y": 1}}, {"tick": 11}] },
+    { "say": "A blast never turns a corner. Hide behind one!",
+      "do": [{"tap": {"d": 2}}, {"tick": 2}, {"tap": {"bomb": true}}, {"tap": {"d": 1}, "by": 2}, {"tap": {"d": 3}}, {"tick": 3}, {"tap": {"d": 4}}, {"tick": 12}] },
+    { "say": "Max did not hide: one heart gone.",
+      "do": [{"tick": 3}, {"show": "seat:2"}] },
+    { "say": "Trick: a bomb blocks the way. Shut Max in!",
+      "before": [{"tap": {"d": 3}, "by": 2}, {"tick": 2}, {"tap": {"d": 2}, "by": 2}],
+      "do": [{"tap": {"go": true, "x": 9, "y": 5}}, {"tick": 12}, {"tap": {"bomb": true}}, {"tap": {"go": true, "x": 7, "y": 3}}, {"tick": 17}] },
+    { "say": "Cheat: throw a bomb over the walls!",
+      "do": [{"cheat": "throw", "tap": {"go": true, "x": 10, "y": 5}}, {"tick": 5}] },
+    { "say": "Max has no hearts left. Three cups: you win!",
+      "do": [{"tick": 26}] }
+  ]
+}

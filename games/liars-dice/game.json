@@ -1,0 +1,25 @@
+{
+  "name": "Liar's Dice",
+  "description": "Bluff about the dice under the cups. Last one with dice wins",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#FFD93D",
+  "icon": "dice",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Keep your dice longer than everybody else.",
+    "steps": [
+      "Everybody rolls. Only you can see your own dice.",
+      "On your turn, say how many dice of one number are on the whole table. Each bid must be higher than the last one.",
+      "You do not believe the last bid? Tap LIAR. All dice are shown.",
+      "Whoever was wrong loses a die. A 1 counts as every number.",
+      "You have 20 seconds. Too slow? The game plays for you. Too slow on your next turn too? You are out."
+    ],
+    "win": "No dice left and you are out. The last player with dice wins.",
+    "tips": [
+      "A higher bid means more dice, or the same number of dice with a higher number.",
+      "After 6 minutes whoever is wrong loses all dice."
+    ]
+  }
+}

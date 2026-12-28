@@ -1,0 +1,24 @@
+{
+  "name": "Bingo",
+  "description": "LIVE: stamp the numbers that are called. First full line wins",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#A6E22E",
+  "icon": "grid",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Fill a line of 4 numbers on your card before everybody else.",
+    "steps": [
+      "A ball with a number comes every 3 seconds. Is it on your card? Tap it to stamp it.",
+      "The colour of the ball shows you the column. The last 5 balls stay on the table.",
+      "Four stamps in a line, across, down or corner to corner? Tap BINGO.",
+      "Everybody sees that line for 4 seconds. Was one of its numbers never called? Tap FAKE.",
+      "A fake loses all stamps. A wrong FAKE locks your card for the first 4 balls of the next round."
+    ],
+    "win": "The first player to win 2 rounds wins the match. After 5 minutes the most rounds win.",
+    "tips": [
+      "Tap only numbers that were called. A wrong tap locks your card for 2 seconds."
+    ]
+  }
+}

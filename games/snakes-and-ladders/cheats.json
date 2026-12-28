@@ -1,0 +1,940 @@
+{
+ "players": 2,
+ "names": [
+  "Max"
+ ],
+ "cheats": {
+  "banana": {
+   "how": "Tap the cheat, then an empty cell. The next player who comes there, or only goes past, stops on it and slips back 4 cells. Everybody sees it, and it works on you too.",
+   "tip": "Put it right in front of somebody: every number ends on it.",
+   "scenes": [
+    {
+     "say": "Max is ahead of you, and close to the cup.",
+     "before": [
+      {
+       "set": {
+        "ladders": [
+         [
+          3,
+          12
+         ],
+         [
+          9,
+          25
+         ],
+         [
+          21,
+          35
+         ],
+         [
+          26,
+          40
+         ],
+         [
+          32,
+          38
+         ]
+        ],
+        "snakes": [
+         [
+          48,
+          34
+         ],
+         [
+          43,
+          29
+         ],
+         [
+          33,
+          20
+         ],
+         [
+          30,
+          14
+         ],
+         [
+          17,
+          5
+         ]
+        ],
+        "gifts": [
+         {
+          "c": 15,
+          "k": "apple",
+          "id": 1
+         },
+         {
+          "c": 6,
+          "k": "star",
+          "id": 2
+         },
+         {
+          "c": 11,
+          "k": "apple",
+          "id": 3
+         }
+        ],
+        "turn": 2,
+        "pos": [
+         42,
+         44
+        ],
+        "rolls": 16,
+        "phase": "roll",
+        "again": 0,
+        "since": 1
+       }
+      }
+     ],
+     "show": [
+      {
+       "x": 2.07,
+       "y": 1.1
+      }
+     ]
+    },
+    {
+     "say": "Tap Banana, then the cell in front of Max.",
+     "do": [
+      {
+       "cheat": "banana",
+       "tap": {
+        "cell": 45
+       }
+      },
+      {
+       "wait": 900
+      },
+      {
+       "show": {
+        "x": 3.04,
+        "y": 1.1
+       }
+      }
+     ]
+    },
+    {
+     "say": "Max rolls. Every number goes over the banana!",
+     "do": [
+      {
+       "tap": {
+        "roll": true
+       },
+       "by": 2,
+       "luck": 3
+      },
+      {
+       "wait": 900
+      }
+     ]
+    },
+    {
+     "say": "Slip! 4 cells back. Now you are ahead.",
+     "do": [
+      {
+       "tap": {
+        "d": 2
+       },
+       "by": 2
+      },
+      {
+       "wait": 1500
+      },
+      {
+       "show": {
+        "sprite": "p2"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "saw": {
+   "how": "Tap the cheat, then a ladder. It breaks under the next player who climbs it, and they fall back below its foot. Then a new ladder stands there. Only you see the saw.",
+   "tip": "Choose a long ladder in front of somebody. Do not climb it yourself!",
+   "scenes": [
+    {
+     "say": "Max needs a 3 for this long ladder.",
+     "before": [
+      {
+       "set": {
+        "ladders": [
+         [
+          3,
+          12
+         ],
+         [
+          9,
+          25
+         ],
+         [
+          21,
+          35
+         ],
+         [
+          26,
+          40
+         ],
+         [
+          32,
+          38
+         ]
+        ],
+        "snakes": [
+         [
+          48,
+          34
+         ],
+         [
+          43,
+          29
+         ],
+         [
+          33,
+          20
+         ],
+         [
+          30,
+          14
+         ],
+         [
+          17,
+          5
+         ]
+        ],
+        "gifts": [
+         {
+          "c": 15,
+          "k": "apple",
+          "id": 1
+         },
+         {
+          "c": 6,
+          "k": "star",
+          "id": 2
+         },
+         {
+          "c": 11,
+          "k": "apple",
+          "id": 3
+         }
+        ],
+        "turn": 2,
+        "pos": [
+         24,
+         18
+        ],
+        "rolls": 16,
+        "phase": "roll",
+        "again": 0,
+        "since": 1
+       }
+      }
+     ],
+     "show": [
+      {
+       "x": 4.0,
+       "y": 4.96
+      },
+      {
+       "x": 6.89,
+       "y": 4.96
+      }
+     ]
+    },
+    {
+     "say": "Tap Saw, then the ladder. Only you see the red sign.",
+     "do": [
+      {
+       "cheat": "saw",
+       "tap": {
+        "ladder": 3
+       }
+      },
+      {
+       "wait": 900
+      }
+     ]
+    },
+    {
+     "say": "Max rolls a 3 and climbs... Snap!",
+     "do": [
+      {
+       "tap": {
+        "roll": true
+       },
+       "by": 2,
+       "luck": 1
+      },
+      {
+       "wait": 600
+      },
+      {
+       "tap": {
+        "d": 3
+       },
+       "by": 2
+      },
+      {
+       "wait": 2100
+      }
+     ]
+    },
+    {
+     "say": "No way up for Max. You are still ahead.",
+     "show": {
+      "sprite": "p2"
+     }
+    }
+   ]
+  },
+  "load": {
+   "how": "Tap the cheat, then a number. One of your dice shows it at your next roll. You rolled already? Then a die changes at once. Nobody is told.",
+   "tip": "Use it to reach a ladder, or for the exact number to the cup.",
+   "scenes": [
+    {
+     "say": "A 4 takes you to this ladder.",
+     "before": [
+      {
+       "set": {
+        "ladders": [
+         [
+          3,
+          12
+         ],
+         [
+          9,
+          25
+         ],
+         [
+          21,
+          35
+         ],
+         [
+          26,
+          40
+         ],
+         [
+          32,
+          38
+         ]
+        ],
+        "snakes": [
+         [
+          48,
+          34
+         ],
+         [
+          43,
+          29
+         ],
+         [
+          33,
+          20
+         ],
+         [
+          30,
+          14
+         ],
+         [
+          17,
+          5
+         ]
+        ],
+        "gifts": [
+         {
+          "c": 15,
+          "k": "apple",
+          "id": 1
+         },
+         {
+          "c": 6,
+          "k": "star",
+          "id": 2
+         },
+         {
+          "c": 11,
+          "k": "apple",
+          "id": 3
+         }
+        ],
+        "turn": 1,
+        "pos": [
+         22,
+         31
+        ],
+        "rolls": 16,
+        "phase": "roll",
+        "again": 0,
+        "since": 1
+       }
+      }
+     ],
+     "show": [
+      {
+       "x": 6.89,
+       "y": 4.0
+      },
+      {
+       "x": 3.04,
+       "y": 4.0
+      }
+     ]
+    },
+    {
+     "say": "Tap Load, then the 4.",
+     "do": [
+      {
+       "cheat": "load",
+       "tap": {
+        "n": 4
+       }
+      },
+      {
+       "wait": 700
+      },
+      {
+       "show": "seat:1"
+      }
+     ]
+    },
+    {
+     "say": "Roll. There is your 4!",
+     "do": [
+      {
+       "tap": {
+        "roll": true
+       },
+       "luck": 2
+      },
+      {
+       "wait": 900
+      }
+     ]
+    },
+    {
+     "say": "Walk 4, and up you go. Now you are ahead!",
+     "do": [
+      {
+       "tap": {
+        "d": 4
+       }
+      },
+      {
+       "wait": 2100
+      }
+     ]
+    }
+   ]
+  },
+  "shrink": {
+   "how": "Tap the cheat, then a player. Their next dice are only a 1 and a 2. They rolled already? Then the dice shrink at once. Everybody sees it.",
+   "tip": "Use it when somebody is close to the cup or to a ladder.",
+   "scenes": [
+    {
+     "say": "Max needs only a 4 to win.",
+     "before": [
+      {
+       "set": {
+        "ladders": [
+         [
+          3,
+          12
+         ],
+         [
+          9,
+          25
+         ],
+         [
+          21,
+          35
+         ],
+         [
+          26,
+          40
+         ],
+         [
+          32,
+          38
+         ]
+        ],
+        "snakes": [
+         [
+          48,
+          34
+         ],
+         [
+          43,
+          29
+         ],
+         [
+          33,
+          20
+         ],
+         [
+          30,
+          14
+         ],
+         [
+          17,
+          5
+         ]
+        ],
+        "gifts": [
+         {
+          "c": 15,
+          "k": "apple",
+          "id": 1
+         },
+         {
+          "c": 6,
+          "k": "star",
+          "id": 2
+         },
+         {
+          "c": 11,
+          "k": "apple",
+          "id": 3
+         }
+        ],
+        "turn": 2,
+        "pos": [
+         38,
+         45
+        ],
+        "rolls": 16,
+        "phase": "roll",
+        "again": 0,
+        "since": 1
+       }
+      }
+     ],
+     "show": [
+      {
+       "x": 3.04,
+       "y": 1.1
+      },
+      {
+       "x": 6.89,
+       "y": 1.1
+      }
+     ]
+    },
+    {
+     "say": "Tap Shrink, then Max. The red sign: tiny dice!",
+     "do": [
+      {
+       "cheat": "shrink",
+       "tap": {
+        "seat": 2
+       }
+      },
+      {
+       "wait": 700
+      },
+      {
+       "show": "seat:2"
+      }
+     ]
+    },
+    {
+     "say": "Max rolls. Only a 1 and a 2!",
+     "do": [
+      {
+       "tap": {
+        "roll": true
+       },
+       "by": 2
+      },
+      {
+       "wait": 1000
+      }
+     ]
+    },
+    {
+     "say": "Max cannot win now. It is your turn.",
+     "do": [
+      {
+       "tap": {
+        "d": 2
+       },
+       "by": 2
+      },
+      {
+       "wait": 900
+      }
+     ]
+    }
+   ]
+  },
+  "bite": {
+   "how": "Tap the cheat, then a player on cell 7 or higher. A snake comes at once, bites, and they slide down to its tail. Only an apple in the hand saves them. Everybody sees it.",
+   "tip": "Best on somebody near the cup. The snake stays there, so look out yourself.",
+   "scenes": [
+    {
+     "say": "Max is 5 cells ahead of you.",
+     "before": [
+      {
+       "set": {
+        "ladders": [
+         [
+          3,
+          12
+         ],
+         [
+          9,
+          25
+         ],
+         [
+          21,
+          35
+         ],
+         [
+          26,
+          40
+         ],
+         [
+          32,
+          38
+         ]
+        ],
+        "snakes": [
+         [
+          48,
+          34
+         ],
+         [
+          43,
+          29
+         ],
+         [
+          33,
+          20
+         ],
+         [
+          30,
+          14
+         ],
+         [
+          17,
+          5
+         ]
+        ],
+        "gifts": [
+         {
+          "c": 15,
+          "k": "apple",
+          "id": 1
+         },
+         {
+          "c": 6,
+          "k": "star",
+          "id": 2
+         },
+         {
+          "c": 11,
+          "k": "apple",
+          "id": 3
+         }
+        ],
+        "turn": 1,
+        "pos": [
+         36,
+         41
+        ],
+        "rolls": 16,
+        "phase": "roll",
+        "again": 0,
+        "since": 1
+       }
+      }
+     ],
+     "show": [
+      {
+       "x": 2.07,
+       "y": 2.07
+      }
+     ]
+    },
+    {
+     "say": "Tap Bite, then Max. A snake comes!",
+     "do": [
+      {
+       "cheat": "bite",
+       "tap": {
+        "seat": 2
+       }
+      },
+      {
+       "wait": 2100
+      }
+     ]
+    },
+    {
+     "say": "Gulp! Max slid down from 41 to 34.",
+     "show": {
+      "sprite": "p2"
+     }
+    },
+    {
+     "say": "Now you are ahead, and it is your turn.",
+     "show": {
+      "sprite": "p1"
+     }
+    }
+   ]
+  },
+  "swap": {
+   "how": "Tap the cheat, then a player up to 12 cells away. You trade places at once. No snake and no ladder works on the new cell. Everybody sees it.",
+   "tip": "Use it when they are far ahead, but not more than 12 cells.",
+   "scenes": [
+    {
+     "say": "Max is on 44. You are only on 34.",
+     "before": [
+      {
+       "set": {
+        "ladders": [
+         [
+          3,
+          12
+         ],
+         [
+          9,
+          25
+         ],
+         [
+          21,
+          35
+         ],
+         [
+          26,
+          40
+         ],
+         [
+          32,
+          38
+         ]
+        ],
+        "snakes": [
+         [
+          48,
+          34
+         ],
+         [
+          43,
+          29
+         ],
+         [
+          33,
+          20
+         ],
+         [
+          30,
+          14
+         ],
+         [
+          17,
+          5
+         ]
+        ],
+        "gifts": [
+         {
+          "c": 15,
+          "k": "apple",
+          "id": 1
+         },
+         {
+          "c": 6,
+          "k": "star",
+          "id": 2
+         },
+         {
+          "c": 11,
+          "k": "apple",
+          "id": 3
+         }
+        ],
+        "turn": 1,
+        "pos": [
+         34,
+         44
+        ],
+        "rolls": 16,
+        "phase": "roll",
+        "again": 0,
+        "since": 1
+       }
+      }
+     ],
+     "show": [
+      {
+       "x": 5.93,
+       "y": 3.04
+      },
+      {
+       "x": 2.07,
+       "y": 1.1
+      }
+     ]
+    },
+    {
+     "say": "Tap Swap, then Max. You trade places!",
+     "do": [
+      {
+       "cheat": "swap",
+       "tap": {
+        "seat": 2
+       }
+      },
+      {
+       "wait": 1300
+      }
+     ]
+    },
+    {
+     "say": "Now you are on 44, and Max is on 34.",
+     "show": [
+      {
+       "sprite": "p1"
+      },
+      {
+       "sprite": "p2"
+      }
+     ]
+    },
+    {
+     "say": "Your turn, and the cup is 5 cells away.",
+     "show": [
+      {
+       "x": 6.89,
+       "y": 1.1
+      }
+     ]
+    }
+   ]
+  },
+  "feast": {
+   "players": 3,
+   "names": [
+    "Max",
+    "Zoe"
+   ],
+   "how": "Tap it once. A snake comes to every other player on cell 7 or higher and bites. They slide down to its tail. Only an apple in the hand saves them. Everybody sees it.",
+   "tip": "Use it when the others are high up and you are behind.",
+   "scenes": [
+    {
+     "say": "Max and Zoe are both ahead of you.",
+     "before": [
+      {
+       "set": {
+        "ladders": [
+         [
+          3,
+          12
+         ],
+         [
+          9,
+          25
+         ],
+         [
+          21,
+          35
+         ],
+         [
+          26,
+          40
+         ],
+         [
+          32,
+          38
+         ]
+        ],
+        "snakes": [
+         [
+          48,
+          34
+         ],
+         [
+          43,
+          29
+         ],
+         [
+          33,
+          20
+         ],
+         [
+          30,
+          14
+         ],
+         [
+          17,
+          5
+         ]
+        ],
+        "gifts": [
+         {
+          "c": 15,
+          "k": "apple",
+          "id": 1
+         },
+         {
+          "c": 6,
+          "k": "star",
+          "id": 2
+         },
+         {
+          "c": 11,
+          "k": "apple",
+          "id": 3
+         }
+        ],
+        "turn": 1,
+        "pos": [
+         35,
+         41,
+         38
+        ],
+        "rolls": 16,
+        "phase": "roll",
+        "again": 0,
+        "since": 1
+       }
+      }
+     ],
+     "show": [
+      {
+       "x": 2.07,
+       "y": 2.07
+      },
+      {
+       "x": 4.96,
+       "y": 2.07
+      }
+     ]
+    },
+    {
+     "say": "Your super is full. Tap Feast!",
+     "do": [
+      {
+       "cheat": "feast"
+      },
+      {
+       "wait": 3300
+      }
+     ]
+    },
+    {
+     "say": "Max and Zoe slid down. Now you are first!",
+     "show": [
+      {
+       "sprite": "p2"
+      },
+      {
+       "sprite": "p3"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

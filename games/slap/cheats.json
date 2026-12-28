@@ -1,0 +1,764 @@
+{
+ "players": 2,
+ "names": [
+  "Max"
+ ],
+ "cheats": {
+  "peek": {
+   "how": "Tap it once. The deck turns around and you see the next card before it falls, 8 cards long. Only you see it.",
+   "tip": "Best when the pile is big. You know that a match comes, so your hand can be first.",
+   "scenes": [
+    {
+     "say": "Max is quick. You need to know what comes next.",
+     "before": [
+      {
+       "tick": 16
+      },
+      {
+       "set": {
+        "pile": [
+         {
+          "id": 29,
+          "kind": 4
+         },
+         {
+          "id": 30,
+          "kind": 2
+         },
+         {
+          "id": 31,
+          "kind": 6
+         },
+         {
+          "id": 32,
+          "kind": 1
+         }
+        ],
+        "made": 32,
+        "left": 58,
+        "bonus": 0,
+        "open": false,
+        "missed": false,
+        "slaps": [],
+        "p": 0,
+        "taker": false,
+        "next": 8,
+        "since": 2,
+        "wait": 4,
+        "score": [
+         18,
+         20
+        ],
+        "log": []
+       }
+      }
+     ],
+     "show": {
+      "x": 6.5,
+      "y": 3.95,
+      "w": 2.6,
+      "h": 3.2
+     },
+     "do": [
+      {
+       "tick": 1
+      }
+     ]
+    },
+    {
+     "say": "Tap Peek. The next card is a star: always slap!",
+     "do": [
+      {
+       "cheat": "peek"
+      },
+      {
+       "tick": 1
+      },
+      {
+       "show": {
+        "x": 6.5,
+        "y": 3.95,
+        "w": 2.6,
+        "h": 3.2
+       }
+      }
+     ]
+    },
+    {
+     "say": "Here it comes. You are ready and slap first!",
+     "do": [
+      {
+       "tick": 3
+      },
+      {
+       "tap": {
+        "card": 33
+       }
+      },
+      {
+       "tick": 3
+      }
+     ]
+    },
+    {
+     "say": "The whole pile is yours.",
+     "do": [
+      {
+       "tick": 7
+      },
+      {
+       "show": "seat:1"
+      }
+     ]
+    }
+   ]
+  },
+  "glue": {
+   "how": "Tap the cheat, then a player. Glue lies on that hand. At the next match they must tap 3 times before it comes loose. Everybody sees it.",
+   "tip": "Use it on the quickest player when the pile is big.",
+   "scenes": [
+    {
+     "say": "Max is quicker than you, and has more cards.",
+     "before": [
+      {
+       "tick": 16
+      },
+      {
+       "set": {
+        "pile": [
+         {
+          "id": 29,
+          "kind": 4
+         },
+         {
+          "id": 30,
+          "kind": 2
+         },
+         {
+          "id": 31,
+          "kind": 6
+         },
+         {
+          "id": 32,
+          "kind": 1
+         }
+        ],
+        "made": 32,
+        "left": 58,
+        "bonus": 0,
+        "open": false,
+        "missed": false,
+        "slaps": [],
+        "p": 0,
+        "taker": false,
+        "next": 1,
+        "since": 2,
+        "wait": 2,
+        "score": [
+         14,
+         24
+        ],
+        "log": []
+       }
+      }
+     ],
+     "show": [
+      "seat:1",
+      "seat:2"
+     ]
+    },
+    {
+     "say": "Tap Glue, then Max. The hand is stuck!",
+     "do": [
+      {
+       "cheat": "glue",
+       "tap": {
+        "seat": 2
+       }
+      },
+      {
+       "tick": 1
+      },
+      {
+       "show": {
+        "x": 4,
+        "y": 2.2,
+        "w": 3,
+        "h": 3.2
+       }
+      }
+     ]
+    },
+    {
+     "say": "A pair! Max pulls and pulls. You slap first.",
+     "do": [
+      {
+       "tick": 1
+      },
+      {
+       "tap": {
+        "card": 33
+       },
+       "by": 2
+      },
+      {
+       "tick": 1
+      },
+      {
+       "tap": {
+        "card": 33
+       },
+       "by": 2
+      },
+      {
+       "tick": 1
+      },
+      {
+       "tap": {
+        "card": 33
+       }
+      },
+      {
+       "tick": 3
+      }
+     ]
+    },
+    {
+     "say": "Max was too late. The pile is yours!",
+     "do": [
+      {
+       "tick": 7
+      },
+      {
+       "show": "seat:1"
+      }
+     ]
+    }
+   ]
+  },
+  "lag": {
+   "how": "Tap it once. For the next 6 cards everybody else sees only the back of a card at first. It turns over more than half a second late. Everybody sees that it was you.",
+   "tip": "Use it when the pile is big and the others are quick.",
+   "scenes": [
+    {
+     "say": "A big pile, and Max is quick. Slow Max down!",
+     "before": [
+      {
+       "tick": 16
+      },
+      {
+       "set": {
+        "pile": [
+         {
+          "id": 29,
+          "kind": 4
+         },
+         {
+          "id": 30,
+          "kind": 2
+         },
+         {
+          "id": 31,
+          "kind": 6
+         },
+         {
+          "id": 32,
+          "kind": 1
+         }
+        ],
+        "made": 32,
+        "left": 58,
+        "bonus": 0,
+        "open": false,
+        "missed": false,
+        "slaps": [],
+        "p": 0,
+        "taker": false,
+        "next": 3,
+        "since": 2,
+        "wait": 2,
+        "score": [
+         18,
+         20
+        ],
+        "log": []
+       }
+      }
+     ],
+     "show": {
+      "x": 6.5,
+      "y": 7.7,
+      "w": 7.4,
+      "h": 6
+     }
+    },
+    {
+     "say": "Tap Lag. The sign says: Max sees cards too late.",
+     "do": [
+      {
+       "cheat": "lag"
+      },
+      {
+       "tick": 1
+      },
+      {
+       "show": { "x": 7.85, "y": 1.35, "w": 1.9, "h": 1.9 }
+      }
+     ]
+    },
+    {
+     "say": "A pair! You see it at once. Max sees only a back.",
+     "before": [
+      {
+       "set": {
+        "next": 1
+       }
+      }
+     ],
+     "do": [
+      {
+       "tick": 1
+      },
+      {
+       "show": {
+        "x": 6.5,
+        "y": 7.7,
+        "w": 7.4,
+        "h": 6
+       }
+      },
+      {
+       "tick": 1
+      }
+     ]
+    },
+    {
+     "say": "So you are first, and the pile is yours.",
+     "do": [
+      {
+       "tap": {
+        "card": 33
+       }
+      },
+      {
+       "tick": 10
+      },
+      {
+       "show": "seat:1"
+      }
+     ]
+    }
+   ]
+  },
+  "fake": {
+   "how": "Tap it once. One of the next cards looks like a match to everybody else, but not to you. Whoever slaps it pays 3 cards. Your screen says FAKE when it is there. Nobody is told.",
+   "tip": "Keep your hand off when your screen says FAKE: you would pay too.",
+   "scenes": [
+    {
+     "say": "Max slaps every pair at once. Use that!",
+     "before": [
+      {
+       "tick": 16
+      },
+      {
+       "set": {
+        "pile": [
+         {
+          "id": 29,
+          "kind": 4
+         },
+         {
+          "id": 30,
+          "kind": 2
+         },
+         {
+          "id": 31,
+          "kind": 6
+         },
+         {
+          "id": 32,
+          "kind": 1
+         }
+        ],
+        "made": 32,
+        "left": 58,
+        "bonus": 0,
+        "open": false,
+        "missed": false,
+        "slaps": [],
+        "p": 0,
+        "taker": false,
+        "next": 3,
+        "since": 2,
+        "wait": 2,
+        "score": [
+         18,
+         20
+        ],
+        "log": []
+       }
+      }
+     ],
+     "show": "seat:2"
+    },
+    {
+     "say": "Tap Fake. The mask says that a fake pair is coming.",
+     "do": [
+      {
+       "cheat": "fake",
+       "luck": 5
+      },
+      {
+       "tick": 1
+      },
+      {
+       "show": {
+        "x": 11.25,
+        "y": 12.4,
+        "w": 2,
+        "h": 2
+       }
+      }
+     ]
+    },
+    {
+     "say": "You see no pair here. But Max sees two hearts!",
+     "do": [
+      {
+       "tick": 2
+      },
+      {
+       "show": {
+        "x": 6.5,
+        "y": 7.7,
+        "w": 7.4,
+        "h": 6
+       }
+      }
+     ]
+    },
+    {
+     "say": "Max slaps, and pays 3 cards into the pile.",
+     "do": [
+      {
+       "tap": {
+        "card": 33
+       },
+       "by": 2
+      },
+      {
+       "tick": 2
+      },
+      {
+       "show": "seat:2"
+      }
+     ]
+    }
+   ]
+  },
+  "puppet": {
+   "how": "Tap the cheat, then a player. Strings pull their hand onto a card that does not match. They pay 3 cards into the pile, and their hand hurts for a moment. Everybody sees it.",
+   "tip": "Do it just before a match: a hand that hurts cannot slap.",
+   "scenes": [
+    {
+     "say": "No match here. Whoever slaps now pays 3 cards.",
+     "before": [
+      {
+       "tick": 16
+      },
+      {
+       "set": {
+        "pile": [
+         {
+          "id": 29,
+          "kind": 4
+         },
+         {
+          "id": 30,
+          "kind": 2
+         },
+         {
+          "id": 31,
+          "kind": 6
+         },
+         {
+          "id": 32,
+          "kind": 1
+         }
+        ],
+        "made": 32,
+        "left": 58,
+        "bonus": 0,
+        "open": false,
+        "missed": false,
+        "slaps": [],
+        "p": 0,
+        "taker": false,
+        "next": 3,
+        "since": 2,
+        "wait": 7,
+        "score": [
+         18,
+         20
+        ],
+        "log": []
+       }
+      }
+     ],
+     "show": {
+      "x": 6.5,
+      "y": 7.7,
+      "w": 7.4,
+      "h": 6
+     }
+    },
+    {
+     "say": "Tap Puppet, then Max. You pull the strings!",
+     "do": [
+      {
+       "cheat": "puppet",
+       "tap": {
+        "seat": 2
+       }
+      },
+      {
+       "tick": 2
+      }
+     ]
+    },
+    {
+     "say": "Max slapped wrong: 3 cards less, and a sore hand.",
+     "show": "seat:2",
+     "do": [
+      {
+       "tick": 1
+      }
+     ]
+    },
+    {
+     "say": "Now a pair! Max cannot slap. All for you.",
+     "before": [
+      {
+       "set": {
+        "next": 1
+       }
+      }
+     ],
+     "do": [
+      {
+       "tick": 4
+      },
+      {
+       "tap": {
+        "card": 33
+       }
+      },
+      {
+       "tick": 10
+      },
+      {
+       "show": "seat:1"
+      }
+     ]
+    }
+   ]
+  },
+  "thief": {
+   "how": "Tap it once. The next time somebody else wins the pile, you take it. It waits until then, and only you know. You do not have to slap.",
+   "tip": "Use it when the pile is big and you are too slow.",
+   "scenes": [
+    {
+     "say": "A big pile. Max is quicker and will get it.",
+     "before": [
+      {
+       "tick": 16
+      },
+      {
+       "set": {
+        "pile": [
+         {
+          "id": 29,
+          "kind": 4
+         },
+         {
+          "id": 30,
+          "kind": 2
+         },
+         {
+          "id": 31,
+          "kind": 6
+         },
+         {
+          "id": 32,
+          "kind": 3
+         },
+         {
+          "id": 33,
+          "kind": 7
+         },
+         {
+          "id": 34,
+          "kind": 1
+         }
+        ],
+        "made": 34,
+        "left": 56,
+        "bonus": 0,
+        "open": false,
+        "missed": false,
+        "slaps": [],
+        "p": 0,
+        "taker": false,
+        "next": 1,
+        "since": 2,
+        "wait": 3,
+        "score": [
+         16,
+         22
+        ],
+        "log": []
+       }
+      }
+     ],
+     "show": {
+      "x": 11.2,
+      "y": 9.6,
+      "w": 2.2,
+      "h": 2.2
+     }
+    },
+    {
+     "say": "Tap Thief. The purple bag says that you wait.",
+     "do": [
+      {
+       "cheat": "thief"
+      },
+      {
+       "tick": 1
+      },
+      {
+       "show": {
+        "x": 11.25,
+        "y": 12.4,
+        "w": 2,
+        "h": 2
+       }
+      }
+     ]
+    },
+    {
+     "say": "A pair! Max slaps first...",
+     "do": [
+      {
+       "tick": 2
+      },
+      {
+       "tap": {
+        "card": 35
+       },
+       "by": 2
+      },
+      {
+       "tick": 3
+      }
+     ]
+    },
+    {
+     "say": "Stolen! The pile goes to you, not to Max.",
+     "do": [
+      {
+       "tick": 7
+      },
+      {
+       "show": "seat:1"
+      }
+     ]
+    }
+   ]
+  },
+  "giant": {
+   "how": "Tap it once. A giant hand smashes the table. Cards fall out of all other pockets: 8 with one rival, fewer from each with more. You get them and the whole pile. Everybody sees it.",
+   "tip": "Best when the pile is big. You do not need a match.",
+   "scenes": [
+    {
+     "say": "You are far behind: 14 cards against 30.",
+     "before": [
+      {
+       "tick": 16
+      },
+      {
+       "set": {
+        "pile": [
+         {
+          "id": 35,
+          "kind": 4
+         },
+         {
+          "id": 36,
+          "kind": 2
+         },
+         {
+          "id": 37,
+          "kind": 6
+         },
+         {
+          "id": 38,
+          "kind": 1
+         }
+        ],
+        "made": 38,
+        "left": 52,
+        "bonus": 0,
+        "open": false,
+        "missed": false,
+        "slaps": [],
+        "p": 0,
+        "taker": false,
+        "next": 3,
+        "since": 2,
+        "wait": 6,
+        "score": [
+         14,
+         30
+        ],
+        "log": []
+       }
+      }
+     ],
+     "show": [
+      "seat:1",
+      "seat:2"
+     ]
+    },
+    {
+     "say": "Your super is full. Tap Giant!",
+     "do": [
+      {
+       "cheat": "giant"
+      },
+      {
+       "tick": 3
+      }
+     ]
+    },
+    {
+     "say": "Cards fall out of Max's pocket. All for you!",
+     "do": [
+      {
+       "tick": 7
+      },
+      {
+       "wait": 900
+      },
+      {
+       "show": [
+        "seat:1",
+        "seat:2"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

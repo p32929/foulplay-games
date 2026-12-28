@@ -1,0 +1,66 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "glue": {
+      "how": "Tap the cheat, then a pile. The other player can pull only one stick out of it, one time. Then the glue is gone. Both of you see the green glue.",
+      "tip": "Glue the pile when two or three sticks are left for the other player.",
+      "scenes": [
+        {"say": "Four left. Take one, and Max takes the last three.", "before": [{"set": {"piles": [[], [], [{"id": 11, "fake": 0}, {"id": 12, "fake": 0}, {"id": 13, "fake": 0}, {"id": 14, "fake": 0}]], "heap": [[4, 3, 10, 9, 8, 2, 1], [7, 6, 5, 18, 17, 16, 15]], "turn": 1, "made": 18}}], "show": {"x": 5.5, "y": 8, "w": 9.8, "h": 2.2}},
+        {"say": "Tap Glue, then the pile.", "do": [{"cheat": "glue", "tap": {"pile": 3}}, {"wait": 1000}]},
+        {"say": "Now take two. Max wants both, but only one comes out.", "do": [{"tap": {"pile": 3, "take": 2}}, {"wait": 900}, {"tap": {"pile": 3, "take": 1}, "by": 2}, {"wait": 900}]},
+        {"say": "The last stick is yours. You win!", "do": [{"tap": {"pile": 3, "take": 1}}, {"wait": 2200}]}
+      ]
+    },
+    "fake": {
+      "how": "Tap the cheat, then a pile. A firecracker hides among its last three sticks. If the other player grabs it: bang! They get no sticks and lose the turn. You can take it safely. It is not a real stick.",
+      "tip": "Hide it in the pile the other player needs. Their board shows it only a little darker.",
+      "scenes": [
+        {"say": "Max's turn. Three sticks are left: Max can take all!", "before": [{"set": {"piles": [[], [], [{"id": 11, "fake": 0}, {"id": 12, "fake": 0}, {"id": 13, "fake": 0}]], "heap": [[4, 3, 10, 9, 8, 2, 1], [7, 6, 5, 18, 17, 16, 15, 14]], "turn": 2, "made": 18}}], "show": {"x": 5.5, "y": 8, "w": 9.8, "h": 2.2}},
+        {"say": "Tap Fake, then the pile. The yellow one is the firecracker.", "do": [{"cheat": "fake", "tap": {"pile": 3}}, {"wait": 1000}]},
+        {"say": "Max grabs three. Bang! No sticks, and the turn is over.", "do": [{"tap": {"pile": 3, "take": 3}, "by": 2}, {"wait": 1300}]},
+        {"say": "Now you take all three. You win!", "do": [{"tap": {"pile": 3, "take": 3}}, {"wait": 2200}]}
+      ]
+    },
+    "toss": {
+      "how": "Tap the cheat, then a pile. The last two sticks the other player took fly back on it. Whose turn it is does not change. A pile can hold 9 sticks. You both see it.",
+      "tip": "Use it when four sticks are left and it is your turn. Then take two.",
+      "scenes": [
+        {"say": "Four left, your turn. Take three, and Max gets the last.", "before": [{"set": {"piles": [[], [], [{"id": 11, "fake": 0}, {"id": 12, "fake": 0}, {"id": 13, "fake": 0}, {"id": 14, "fake": 0}]], "heap": [[4, 3, 10, 9, 8, 2, 1], [7, 6, 5, 18, 17, 16, 15]], "turn": 1, "made": 18}}], "show": {"x": 5.5, "y": 8, "w": 9.8, "h": 2.2}},
+        {"say": "Tap Toss, then the pile. Two of Max's sticks come back!", "do": [{"cheat": "toss", "tap": {"pile": 3}}, {"wait": 900}]},
+        {"say": "Now take two. Four are left, and it is Max's turn.", "do": [{"tap": {"pile": 3, "take": 2}}, {"wait": 1000}]},
+        {"say": "Max can take only three. The last one is yours!", "do": [{"tap": {"pile": 3, "take": 3}, "by": 2}, {"wait": 500}, {"tap": {"pile": 3, "take": 1}}, {"wait": 1400}]}
+      ]
+    },
+    "fire": {
+      "how": "Tap the cheat, then a pile of 3 sticks or more. After every turn, yours too, its left stick burns away. The fire goes out when one stick is left. You both see it.",
+      "tip": "Count one more: after you take your sticks, the fire takes one too.",
+      "scenes": [
+        {"say": "You want to leave four sticks. But you can take only three.", "before": [{"set": {"piles": [[], [], [{"id": 11, "fake": 0}, {"id": 12, "fake": 0}, {"id": 13, "fake": 0}, {"id": 14, "fake": 0}, {"id": 15, "fake": 0}, {"id": 16, "fake": 0}, {"id": 17, "fake": 0}, {"id": 18, "fake": 0}]], "heap": [[4, 3, 10, 9, 8], [2, 1, 7, 6, 5]], "turn": 1, "made": 18}}], "show": {"x": 5.5, "y": 8, "w": 9.8, "h": 2.2}},
+        {"say": "Tap Fire, then the pile. It burns!", "do": [{"cheat": "fire", "tap": {"pile": 3}}, {"wait": 700}]},
+        {"say": "You take three, and the fire eats one. Four are left!", "do": [{"tap": {"pile": 3, "take": 3}}, {"wait": 900}]},
+        {"say": "Max takes three. One is left for you. You win!", "do": [{"tap": {"pile": 3, "take": 3}, "by": 2}, {"wait": 500}, {"tap": {"pile": 3, "take": 1}}, {"wait": 1400}]}
+      ]
+    },
+    "twice": {
+      "how": "Tap it once when it is your turn. You take sticks, and then you take sticks again. After that the other player is next. You both see it.",
+      "tip": "With six sticks or less in one pile you can take them all.",
+      "scenes": [
+        {"say": "Five left. You can take only three.", "before": [{"set": {"piles": [[], [], [{"id": 11, "fake": 0}, {"id": 12, "fake": 0}, {"id": 13, "fake": 0}, {"id": 14, "fake": 0}, {"id": 15, "fake": 0}]], "heap": [[4, 3, 10, 9, 8, 2], [1, 7, 6, 5, 18, 17, 16]], "turn": 1, "made": 18}}], "show": {"x": 5.5, "y": 8, "w": 9.8, "h": 2.2}},
+        {"say": "Tap Twice. Now you have two turns.", "do": [{"cheat": "twice"}, {"show": "banner"}, {"wait": 1200}]},
+        {"say": "Take three. It is still your turn!", "do": [{"tap": {"pile": 3, "take": 3}}, {"show": "banner"}, {"wait": 900}]},
+        {"say": "Take the last two. You win!", "do": [{"tap": {"pile": 3, "take": 2}}, {"wait": 2200}]}
+      ]
+    },
+    "tornado": {
+      "how": "Tap it once. All sticks fly to new places on the three piles, and it is your turn. Fewer than 7 left? Then taken sticks come back. Glue and fire are blown away. You both see it.",
+      "tip": "Use it when the other player is about to take the last stick.",
+      "scenes": [
+        {"say": "Max's turn. Three sticks are left: Max can take all!", "before": [{"set": {"piles": [[], [], [{"id": 11, "fake": 0}, {"id": 12, "fake": 0}, {"id": 13, "fake": 0}]], "heap": [[4, 3, 10, 9, 8, 2, 1], [7, 6, 5, 18, 17, 16, 15, 14]], "turn": 2, "made": 18}}], "show": {"x": 5.5, "y": 8, "w": 9.8, "h": 2.2}},
+        {"say": "Your super is full. Tap Tornado!", "do": [{"cheat": "tornado", "luck": 3}, {"wait": 2300}]},
+        {"say": "Seven sticks again, all in new places.", "show": "board"},
+        {"say": "And the turn is yours, not Max's!", "show": "banner"}
+      ]
+    }
+  }
+}

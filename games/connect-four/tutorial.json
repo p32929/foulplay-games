@@ -1,0 +1,14 @@
+{
+  "players": 2, "names": ["Max"],
+  "scenes": [
+    {"say": "Get four of your discs in a row.", "show": {"x": 3.5, "y": 6, "w": 4, "h": 1}},
+    {"say": "Up counts too. So does corner to corner.", "show": [{"x": 1, "y": 4.5, "w": 1, "h": 4}, {"x": 4, "y": 6}, {"x": 5, "y": 5}, {"x": 6, "y": 4}, {"x": 7, "y": 3}]},
+    {"say": "Tap a column. Your disc falls to the bottom.", "do": [{"tap": {"col": 4}}]},
+    {"say": "Max's turn. A disc lands on top of yours.", "do": [{"tap": {"col": 4}, "by": 2}]},
+    {"say": "Build your row. Max blocks one end.", "do": [{"tap": {"col": 3}}, {"tap": {"col": 5}, "by": 2}, {"show": {"x": 5, "y": 6}}]},
+    {"say": "Three in a row! One more here and you win.", "do": [{"tap": {"col": 2}}, {"show": {"x": 1, "y": 6}}]},
+    {"say": "Max blocks it. Always block a row of three!", "do": [{"tap": {"col": 1}, "by": 2}, {"show": {"x": 1, "y": 6}}]},
+    {"say": "Now cheat! A bomb blows up Max's disc.", "do": [{"cheat": "bomb", "tap": {"cell": 36}}, {"wait": 700}]},
+    {"say": "The place is free. Four in a row: you win!", "do": [{"tap": {"col": 1}}, {"wait": 2200}]}
+  ]
+}

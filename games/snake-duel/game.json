@@ -1,0 +1,23 @@
+{
+  "name": "Snake Duel",
+  "description": "LIVE: eat, grow, make the other snake crash",
+  "players": 2,
+  "budget": 100,
+  "color": "#98D8C8",
+  "icon": "snake",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Make the other snake crash.",
+    "steps": [
+      "Both snakes move all the time. Turn with the arrows, or tap the side you want to turn to.",
+      "Eat the food to grow longer.",
+      "Do not run into a wall, the other snake or yourself.",
+      "If you hit head to head or crash together, the longer snake wins the round.",
+      "After 20 seconds the walls close in."
+    ],
+    "win": "Crash and the other player gets the round. The first with 3 rounds wins. After 3 rounds that nobody won, the most rounds win.",
+    "tips": [
+      "Just before a crash your snake stops for a very short moment. Turn quickly and you are saved."
+    ]
+  }
+}

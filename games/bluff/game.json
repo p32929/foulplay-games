@@ -1,0 +1,24 @@
+{
+  "name": "Bluff",
+  "description": "LIVE: put cards face down, lie about them, and catch the liars",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#FF6B6B",
+  "icon": "mask",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Be the first to get rid of all your cards.",
+    "steps": [
+      "On your turn, tap 1 to 4 cards and put them face down.",
+      "The game says what you must call them, like \"three kings\". You may lie.",
+      "Think somebody lies? Tap BLUFF before the next player puts cards down.",
+      "A lie: the liar takes the whole pile. The truth: the one who tapped BLUFF takes it.",
+      "You have 20 seconds. Then the game plays a card for you."
+    ],
+    "win": "The first player with no cards wins, if nobody catches the last lie. After 7 minutes the fewest cards win.",
+    "tips": [
+      "After 3 minutes, cards that nobody calls burn, and you lose one more card too."
+    ]
+  }
+}

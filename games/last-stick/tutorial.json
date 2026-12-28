@@ -1,0 +1,13 @@
+{
+  "players": 2, "names": ["Max"],
+  "scenes": [
+    {"say": "Take the very last stick and you win.", "show": "board"},
+    {"say": "Tap a stick: you take it and all to its right.", "do": [{"tap": {"pile": 3, "take": 3}}]},
+    {"say": "One to three sticks, from one pile. Max takes one.", "do": [{"tap": {"pile": 1, "take": 1}, "by": 2}]},
+    {"say": "Later, Max's turn. Cheat: hide a firecracker!", "before": [{"set": {"piles": [[], [], [{"id": 11, "fake": 0}, {"id": 12, "fake": 0}, {"id": 13, "fake": 0}, {"id": 14, "fake": 0}, {"id": 15, "fake": 0}, {"id": 16, "fake": 0}]], "heap": [[18, 17, 4, 3, 10, 9], [2, 1, 8, 7, 6, 5]], "turn": 2, "made": 18}}], "do": [{"cheat": "fake", "tap": {"pile": 3}}]},
+    {"say": "Max grabs it. Bang! Max gets no sticks.", "do": [{"tap": {"pile": 3, "take": 3}, "by": 2}, {"wait": 900}]},
+    {"say": "Trick: leave four sticks in the last pile.", "do": [{"tap": {"pile": 3, "take": 2}}]},
+    {"say": "Max can take three at most. One is left!", "do": [{"tap": {"pile": 3, "take": 3}, "by": 2}]},
+    {"say": "The last stick is yours. You win!", "do": [{"tap": {"pile": 3, "take": 1}}, {"wait": 2200}]}
+  ]
+}

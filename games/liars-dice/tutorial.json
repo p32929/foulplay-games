@@ -1,0 +1,15 @@
+{
+  "players": 3,
+  "names": ["Max", "Zoe"],
+  "scenes": [
+    {"say": "The last player with dice wins.", "show": ["seat:2", "seat:3"], "before": [{"set": {"turn": 1, "round": 4, "dice": [[{"id": 11, "v": 4, "r": 60, "m": 0, "w": 0}, {"id": 12, "v": 4, "r": 61, "m": 0, "w": 0}, {"id": 13, "v": 1, "r": 62, "m": 0, "w": 0}], [{"id": 21, "v": 4, "r": 70, "m": 0, "w": 0}, {"id": 22, "v": 2, "r": 71, "m": 0, "w": 0}], [{"id": 31, "v": 5, "r": 80, "m": 0, "w": 0}, {"id": 32, "v": 3, "r": 81, "m": 0, "w": 0}]]}}, {"tick": 2}]},
+    {"say": "Only you see your dice. A 1 counts as every number!", "show": {"x": 6.5, "y": 8.1, "w": 8, "h": 2.6}},
+    {"say": "Bid: how many 4s are on the table? You have three.", "do": [{"tap": {"n": 3, "f": 4}}, {"wait": 600}]},
+    {"say": "Hidden dice count too! Max bids higher: four 4s.", "do": [{"tap": {"n": 4, "f": 4}, "by": 2}, {"wait": 300}, {"show": "board"}, {"wait": 700}]},
+    {"say": "Every bid must be higher. Zoe says five 4s!", "do": [{"tap": {"n": 5, "f": 4}, "by": 3}, {"wait": 800}]},
+    {"say": "Trick: five of only seven dice? Too many! Tap LIAR.", "do": [{"tap": {"liar": true}}, {"tick": 4}]},
+    {"say": "Only four! Whoever is wrong loses a die: Zoe.", "show": "seat:3", "do": [{"wait": 1000}]},
+    {"say": "Later: Max says two 5s. Cheat: PEEK under the cup!", "before": [{"set": {"phase": "bid", "res": null, "round": 9, "turn": 1, "calm": true, "out": [false, false, true], "fin": [3], "dice": [[{"id": 11, "v": 5, "r": 100, "m": 0, "w": 0}, {"id": 12, "v": 3, "r": 101, "m": 0, "w": 0}], [{"id": 21, "v": 2, "r": 110, "m": 0, "w": 0}], []], "said": [false, {"n": 2, "f": 5}, false], "bid": {"seat": 2, "n": 2, "f": 5, "id": 900}}}], "do": [{"cheat": "peek", "tap": {"seat": 2}}, {"wait": 900}]},
+    {"say": "Only one 5, yours. Tap LIAR: Max is out, you win!", "do": [{"tap": {"liar": true}}, {"tick": 4}, {"tap": {"roll": true}}, {"wait": 1500}]}
+  ]
+}

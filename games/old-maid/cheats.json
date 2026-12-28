@@ -1,0 +1,68 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "peek": {
+      "how": "Tap it once. You see 3 cards of the hand you pick from, or all of them if there are 3 or fewer. They stay open until you have picked a card. Nobody else knows it.",
+      "tip": "Use it when the player you pick from has the cat, or when you need one certain card.",
+      "scenes": [
+        {"say": "Max has the grumpy cat. But which card is it?", "before": [{"tick": 9}, {"set": {"hands": {"1": [1, 9, 13], "2": [2, 10, 99, 14]}, "turn": 1, "turns": 5, "left": 30, "step": 0, "show": 0, "mask": null, "held": null, "pile": [[93, 94, 1]], "spare": [20, 21, 22], "up": [0, 0], "rig": [0, 0], "fresh": [0, 0], "peek": [[], []], "log": [], "from": 2}}, {"tick": 1}], "show": {"x": 6.5, "y": 3, "w": 11, "h": 3.6}},
+        {"say": "Tap Peek.", "do": [{"cheat": "peek", "luck": 3}, {"tick": 2}]},
+        {"say": "There is the cat! Only you see these cards.", "show": {"sprite": "cathead"}},
+        {"say": "So take the pizza. You have one too: a pair!", "do": [{"tap": {"slot": 1, "n": 5}}, {"tick": 5}]}
+      ]
+    },
+    "magnet": {
+      "how": "Tap the cheat, then one of your cards. The next player who picks from you gets that card, whichever one they tap. Only you see the purple sign on it.",
+      "tip": "Put it on the cat just before somebody picks from you.",
+      "scenes": [
+        {"say": "You have the cat, and Max picks from you now.", "before": [{"tick": 9}, {"set": {"hands": {"1": [1, 9, 99], "2": [2, 10]}, "turn": 2, "turns": 5, "left": 30, "step": 0, "show": 0, "mask": null, "held": null, "pile": [[93, 94, 1]], "spare": [20, 21, 22], "up": [0, 0], "rig": [0, 0], "fresh": [0, 0], "peek": [[], []], "log": [], "from": 1}}, {"tick": 1}], "show": {"sprite": "c99"}},
+        {"say": "Tap Magnet, then the cat. Only you see the sign.", "do": [{"cheat": "magnet", "tap": {"up": 99}}, {"tick": 2}]},
+        {"say": "Max taps another card, but gets the cat!", "do": [{"tap": {"slot": 1, "n": 5}, "by": 2}, {"tick": 3}]},
+        {"say": "You are rid of it. Now Max has the cat.", "show": "seat:2", "do": [{"tick": 2}]}
+      ]
+    },
+    "mask": {
+      "how": "Tap it once while you have the cat. Only you see the sign on it. The next player who gets the cat sees a normal card and does not know it. When the cat moves on, the mask is gone.",
+      "tip": "Use it just before somebody picks from you. A player who does not know it does nothing.",
+      "scenes": [
+        {"say": "Max picks from you. Max would see the cat at once.", "before": [{"tick": 9}, {"set": {"hands": {"1": [1, 99, 9], "2": [2, 10]}, "turn": 2, "turns": 5, "left": 30, "step": 0, "show": 0, "mask": null, "held": null, "pile": [[93, 94, 1]], "spare": [20, 21, 22], "up": [0, 0], "rig": [0, 0], "fresh": [0, 0], "peek": [[], []], "log": [], "from": 1}}, {"tick": 1}], "show": {"sprite": "c99"}},
+        {"say": "Tap Mask. Your cat has a mask on now.", "do": [{"cheat": "mask"}, {"tick": 2}]},
+        {"say": "Max picks, and by luck it is the cat!", "do": [{"tap": {"slot": 2, "n": 5}, "by": 2}, {"tick": 3}]},
+        {"say": "Max sees a normal card and does not know it.", "show": "seat:2", "do": [{"tick": 2}]}
+      ]
+    },
+    "pair": {
+      "how": "Tap the cheat, then one of your cards. Its partner comes out of the hand it is in, and both cards go away. It does not work with the cat or with your last card. Everybody sees it.",
+      "tip": "Use it near the end, when one or two pairs are all you need to be safe.",
+      "scenes": [
+        {"say": "Your pizza needs a partner. Somebody has it.", "before": [{"tick": 9}, {"set": {"hands": {"1": [1, 9], "2": [2, 10, 99]}, "turn": 1, "turns": 5, "left": 30, "step": 0, "show": 0, "mask": null, "held": null, "pile": [[93, 94, 1]], "spare": [20, 21, 22], "up": [0, 0], "rig": [0, 0], "fresh": [0, 0], "peek": [[], []], "log": [], "from": 2}}, {"tick": 1}], "show": {"sprite": "c1"}},
+        {"say": "Tap Pair, then the pizza.", "do": [{"cheat": "pair", "tap": {"up": 1}}, {"tick": 2}]},
+        {"say": "Max had the other one. Both pizzas are gone!", "show": ["seat:1", "seat:2"], "do": [{"tick": 3}]},
+        {"say": "Lucky pick: the last pair. No cards left, you are safe!", "do": [{"tap": {"slot": 1, "n": 5}}, {"tick": 6}]}
+      ]
+    },
+    "meow": {
+      "how": "Tap the cheat, then a player. The cat jumps into the hand of that player, out of any hand it is in. You can use it even when you have no cards any more. Everybody sees that it was you.",
+      "tip": "Keep it for the end, when only two players are left.",
+      "scenes": [
+        {"say": "Oh no, you have the cat!", "before": [{"tick": 9}, {"set": {"hands": {"1": [1, 9, 99], "2": [2, 10]}, "turn": 1, "turns": 5, "left": 30, "step": 0, "show": 0, "mask": null, "held": null, "pile": [[93, 94, 1]], "spare": [20, 21, 22], "up": [0, 0], "rig": [0, 0], "fresh": [0, 0], "peek": [[], []], "log": [], "from": 2}}, {"tick": 1}], "show": {"sprite": "c99"}},
+        {"say": "Tap Meow, then Max.", "do": [{"cheat": "meow", "tap": {"seat": 2}, "luck": 1}, {"tick": 3}]},
+        {"say": "The cat jumped into Max's hand!", "show": "seat:2", "do": [{"tick": 1}]},
+        {"say": "Be careful: do not pick it again. Good, a pair!", "do": [{"tap": {"slot": 1, "n": 5}}, {"tick": 5}]}
+      ]
+    },
+    "swap": {
+      "players": 3,
+      "names": ["Max", "Zoe"],
+      "how": "Tap the cheat, then a player. You get all the cards of that player, and that player gets all of yours, the cat too. Everybody sees it.",
+      "tip": "Take the player with the fewest cards. Best when you have many cards, or the cat.",
+      "scenes": [
+        {"say": "You have 4 cards, one is the cat. Max has only one.", "before": [{"tick": 9}, {"set": {"hands": {"1": [1, 9, 99, 13], "2": [2], "3": [10, 14]}, "turn": 1, "turns": 5, "left": 30, "step": 0, "show": 0, "mask": null, "held": null, "pile": [[93, 94, 1]], "spare": [20, 21, 22], "up": [0, 0, 0], "rig": [0, 0, 0], "fresh": [0, 0, 0], "peek": [[], [], []], "log": [], "from": 2}}, {"tick": 1}], "show": ["seat:1", "seat:2"]},
+        {"say": "Your super is full. Tap Swap, then Max.", "do": [{"cheat": "swap", "tap": {"seat": 2}}, {"tick": 3}]},
+        {"say": "Now Max has your 4 cards, and so the cat.", "show": "seat:2", "do": [{"tick": 1}]},
+        {"say": "You have only one card. You are nearly safe!", "show": {"sprite": "c2"}, "do": [{"tick": 1}]}
+      ]
+    }
+  }
+}

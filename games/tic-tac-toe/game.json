@@ -1,0 +1,21 @@
+{
+  "name": "Tic Tac Toe",
+  "description": "Three in a row, with traps, a virus and earthquakes",
+  "players": 2,
+  "budget": 100,
+  "color": "#98D8C8",
+  "icon": "grid",
+  "version": "2.0.0",
+  "how": {
+    "goal": "Get three of your marks in a row.",
+    "steps": [
+      "You take turns. Tap an empty cell to put your mark there.",
+      "Three in a row can go across, up and down, or from corner to corner.",
+      "If the other player has two in a row, block the third cell."
+    ],
+    "win": "The first with three in a row wins. A full board with no three is a draw.",
+    "tips": [
+      "A cheat can hide a trap in an empty cell. Step on it and you lose your mark and your turn."
+    ]
+  }
+}

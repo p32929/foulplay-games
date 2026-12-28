@@ -1,0 +1,16 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    { "say": "The grumpy cat has no partner. Do not get stuck with it!", "show": { "sprite": "c99" },
+      "before": [{ "tick": 9 }, { "set": { "hands": { "1": [1, 9, 99, 5], "2": [10, 2, 6] }, "turn": 1, "from": 2, "turns": 5, "left": 30, "step": 0, "show": 0, "cats": [0, 1], "round": 2, "fresh": [0, 0], "mask": null } }] },
+    { "say": "Your turn: tap one of Max's hidden cards.", "do": [{ "tap": { "slot": 2, "n": 5 } }, { "tick": 3 }] },
+    { "say": "Two pizzas are a pair. Pairs go away by themselves.", "do": [{ "tick": 4 }] },
+    { "say": "Max picks from you now. Push up the cat to tempt Max!", "do": [{ "tap": { "up": 99 } }, { "tick": 2 }] },
+    { "say": "It works! Max takes the cat.", "do": [{ "tap": { "slot": 2, "n": 6 }, "by": 2 }, { "tick": 6 }] },
+    { "say": "Cheat: PEEK shows you 3 of Max's cards.", "do": [{ "cheat": "peek" }, { "tick": 3 }] },
+    { "say": "So take the rocket, not the cat.", "do": [{ "tap": { "slot": 2, "n": 7 } }, { "tick": 7 }] },
+    { "say": "Max takes your last card. No cards left: you are safe!", "do": [{ "tap": { "slot": 1, "n": 8 }, "by": 2 }, { "tick": 6 }] },
+    { "say": "Max is stuck with the cat a second time: you win!", "do": [{ "tick": 10 }] }
+  ]
+}

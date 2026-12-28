@@ -1,0 +1,29 @@
+{
+  "players": 3,
+  "names": ["Max", "Zoe"],
+  "scenes": [
+    { "say": "A bomb goes round. Do not hold it when it explodes!", "show": {"sprite": "b1"},
+      "before": [{"tick": 10}, {"set": {"t": 25, "made": 1, "bombs": [{"id": 1, "from": 0, "at": 2, "fly": 0, "need": 2, "age": 5, "sent": 0, "fuse": 60, "swell": 0, "fake": 0, "stuck": false, "party": false}], "wait": 20}}],
+      "do": [{"tick": 5}] },
+    { "say": "Now you have it. Tap the sign you see, two times.",
+      "before": [{"set": {"bombs": [{"id": 1, "from": 0, "at": 1, "fly": 0, "need": 2, "age": 12, "sent": 0, "fuse": 60, "swell": 0, "fake": 0, "stuck": false, "party": false}], "want": {"1": 1}, "q": {"1": 5}, "free": {"1": 0}}}],
+      "do": [{"tick": 2}, {"tap": {"sign": 1, "q": 5}}, {"tick": 2}, {"tap": {"sign": 3, "q": 6}}, {"tick": 2}] },
+    { "say": "Then tap a player. Zoe gets the bomb!",
+      "do": [{"tap": {"to": 3, "bomb": 1}}, {"tick": 5}, {"show": "seat:3"}] },
+    { "say": "Nobody knows when it blows up. Zoe loses a life!", "show": "seat:3",
+      "before": [{"set": {"bombs": {"1": {"fuse": 3, "age": 45}}}}],
+      "do": [{"tick": 12}] },
+    { "say": "No bomb? Match three signs to get gloves.",
+      "before": [{"set": {"pause": 0, "hurt": [], "made": 2, "bombs": [{"id": 2, "from": 0, "at": 2, "fly": 0, "need": 2, "age": 5, "sent": 0, "fuse": 80, "swell": 0, "fake": 0, "stuck": false, "party": false}], "want": {"1": 3}, "q": {"1": 20}, "free": {"1": 0}, "glove": [0, 0, 0]}}],
+      "do": [{"tap": {"sign": 3, "q": 20}}, {"tick": 2}, {"tap": {"sign": 1, "q": 21}}, {"tick": 2}, {"tap": {"sign": 4, "q": 22}}, {"tick": 2}] },
+    { "say": "With gloves on, you can throw the bomb at once!",
+      "before": [{"set": {"bombs": [{"id": 2, "from": 0, "at": 2, "fly": 0, "need": 0, "age": 5, "sent": 0, "fuse": 80, "swell": 0, "fake": 0, "stuck": false, "party": false}]}}],
+      "do": [{"tap": {"to": 1, "bomb": 2}, "by": 2}, {"tick": 5}, {"tap": {"to": 2, "bomb": 2}}, {"tick": 5}] },
+    { "say": "Zoe is out. Now cheat: glue the bomb to Max!",
+      "before": [{"set": {"out": [false, false, true], "lives": [1, 1, 0], "ko": [[3]], "made": 9, "bombs": [{"id": 9, "from": 0, "at": 2, "fly": 0, "need": 2, "age": 30, "sent": 0, "fuse": 80, "swell": 0, "fake": 0, "stuck": false, "party": false}]}}],
+      "do": [{"cheat": "glue", "tap": {"seat": 2}}, {"tick": 4}] },
+    { "say": "Max cannot throw it. Boom! The last one in wins.",
+      "before": [{"set": {"bombs": {"1": {"fuse": 5, "age": 60}}}}],
+      "do": [{"tick": 16}] }
+  ]
+}

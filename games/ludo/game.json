@@ -1,0 +1,25 @@
+{
+  "name": "Ludo",
+  "description": "Roll, run home, knock them back. Load the die",
+  "players": 4,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#3DDC84",
+  "icon": "crown",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Bring both of your pieces home first.",
+    "steps": [
+      "On your turn, tap the die. Then tap the piece that should move.",
+      "One of your pieces is already out. You need a 6 to bring out the other one.",
+      "Land on a piece of another player and it goes back to its start.",
+      "Roll again after a 6 (but not after three in a row), after you knock a piece out, and after a piece gets home.",
+      "On a star, on a start cell, or with two pieces on one cell, you are safe."
+    ],
+    "win": "The first player with both pieces home wins. After about 6 minutes everybody rolls one last time. Then the player who is furthest wins.",
+    "tips": [
+      "You have 20 seconds. Then your turn is over.",
+      "Later in the match every roll counts double, then triple."
+    ]
+  }
+}

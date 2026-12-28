@@ -1,0 +1,78 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "reroll": {
+      "how": "Tap it once. You roll all your own dice again. Nobody else sees the new numbers. You can do it on every turn, not only on yours. They only see that you rolled.",
+      "tip": "Use it when none of your dice fits the last bid.",
+      "scenes": [
+        {"say": "Max says two 5s. You have no 5 and no 1.", "before": [{"set": {"turn": 1, "round": 5, "calm": true, "ready": 0, "log": [], "dice": [[{"id": 11, "v": 2, "r": 100, "m": 0, "w": 0}, {"id": 12, "v": 3, "r": 101, "m": 0, "w": 0}, {"id": 13, "v": 4, "r": 102, "m": 0, "w": 0}], [{"id": 21, "v": 5, "r": 200, "m": 0, "w": 0}, {"id": 22, "v": 6, "r": 201, "m": 0, "w": 0}, {"id": 23, "v": 2, "r": 202, "m": 0, "w": 0}]], "said": [false, {"n": 2, "f": 5}], "bid": {"seat": 2, "n": 2, "f": 5, "id": 900}}}, {"tick": 2}], "show": {"x": 6.5, "y": 8.1, "w": 8, "h": 2.6}},
+        {"say": "Tap Reroll. All your dice roll again.", "do": [{"cheat": "reroll", "luck": 3}, {"wait": 1900}]},
+        {"say": "You were lucky! A 1 counts as a 5 too.", "show": {"x": 6.5, "y": 8.1, "w": 8, "h": 2.6}},
+        {"say": "Now you have two. So you say three 5s.", "do": [{"tap": {"n": 3, "f": 5}}, {"wait": 1300}]}
+      ]
+    },
+    "peek": {
+      "how": "Tap the cheat, then a player. You see all dice under their cup, until they roll again. Only you see them. They notice that you looked.",
+      "tip": "Use it before you call LIAR. Then you know if the bid is true.",
+      "scenes": [
+        {"say": "Max says three 5s. You have only one. Is it true?", "before": [{"set": {"turn": 1, "round": 5, "calm": true, "ready": 0, "log": [], "dice": [[{"id": 11, "v": 5, "r": 100, "m": 0, "w": 0}, {"id": 12, "v": 2, "r": 101, "m": 0, "w": 0}, {"id": 13, "v": 3, "r": 102, "m": 0, "w": 0}], [{"id": 21, "v": 6, "r": 200, "m": 0, "w": 0}, {"id": 22, "v": 4, "r": 201, "m": 0, "w": 0}, {"id": 23, "v": 2, "r": 202, "m": 0, "w": 0}]], "said": [false, {"n": 3, "f": 5}], "bid": {"seat": 2, "n": 3, "f": 5, "id": 900}}}, {"tick": 2}], "show": {"x": 6.5, "y": 8.1, "w": 8, "h": 2.6}},
+        {"say": "Tap Peek, then Max. You look under the cup.", "do": [{"cheat": "peek", "tap": {"seat": 2}}, {"wait": 1000}]},
+        {"say": "No 5 and no 1. Max is lying!", "show": {"x": 6.5, "y": 2, "w": 5, "h": 3}},
+        {"say": "Tap LIAR. Max loses a die.", "do": [{"tap": {"liar": true}}, {"tick": 3}, {"show": "seat:2"}, {"wait": 600}]}
+      ]
+    },
+    "bump": {
+      "how": "Tap the cheat, then a player. All dice under their cup roll again. What they said stays, but now it may be wrong. They see their new dice, you do not.",
+      "tip": "Use it right after a player makes a high bid, and before you call LIAR.",
+      "scenes": [
+        {"say": "You peeked: Max really has three 4s.", "before": [{"set": {"turn": 1, "round": 5, "calm": true, "ready": 0, "log": [], "dice": [[{"id": 11, "v": 2, "r": 100, "m": 0, "w": 0}, {"id": 12, "v": 3, "r": 101, "m": 0, "w": 0}, {"id": 13, "v": 6, "r": 102, "m": 0, "w": 0}], [{"id": 21, "v": 4, "r": 200, "m": 1, "w": 0}, {"id": 22, "v": 4, "r": 201, "m": 1, "w": 0}, {"id": 23, "v": 4, "r": 202, "m": 1, "w": 0}]], "said": [false, {"n": 3, "f": 4}], "bid": {"seat": 2, "n": 3, "f": 4, "id": 900}}}, {"tick": 2}], "show": {"x": 6.5, "y": 2, "w": 5, "h": 3}},
+        {"say": "Tap Bump, then Max. All dice in the cup roll again.", "do": [{"cheat": "bump", "tap": {"seat": 2}, "luck": 2}, {"wait": 1700}]},
+        {"say": "Max said three 4s. Now that is hardly true.", "show": {"x": 6.5, "y": 5.05, "w": 6, "h": 2.95}},
+        {"say": "Tap LIAR. You were right: Max loses a die.", "do": [{"tap": {"liar": true}}, {"tick": 3}, {"show": "seat:2"}, {"wait": 600}]}
+      ]
+    },
+    "joker": {
+      "how": "Tap it once. One of your dice turns into a 1, and a 1 counts as every number. The game takes a die that does not fit the last bid. Nobody else knows it.",
+      "tip": "Use it when you need one more die for a true bid.",
+      "scenes": [
+        {"say": "Max says two 5s. You have only one 5.", "before": [{"set": {"turn": 1, "round": 5, "calm": true, "ready": 0, "log": [], "dice": [[{"id": 11, "v": 5, "r": 100, "m": 0, "w": 0}, {"id": 12, "v": 2, "r": 101, "m": 0, "w": 0}, {"id": 13, "v": 3, "r": 102, "m": 0, "w": 0}], [{"id": 21, "v": 5, "r": 200, "m": 0, "w": 0}, {"id": 22, "v": 6, "r": 201, "m": 0, "w": 0}, {"id": 23, "v": 3, "r": 202, "m": 0, "w": 0}]], "said": [false, {"n": 2, "f": 5}], "bid": {"seat": 2, "n": 2, "f": 5, "id": 900}}}, {"tick": 2}], "show": {"x": 6.5, "y": 8.1, "w": 8, "h": 2.6}},
+        {"say": "Tap Joker. One die turns into a golden 1!", "do": [{"cheat": "joker"}, {"wait": 1500}]},
+        {"say": "A 1 counts as a 5. So you say three 5s.", "do": [{"tap": {"n": 3, "f": 5}}, {"wait": 1100}]},
+        {"say": "Max calls LIAR, but it is true. Max loses a die!", "do": [{"tap": {"liar": true}, "by": 2}, {"tick": 3}, {"show": "seat:2"}, {"wait": 600}]}
+      ]
+    },
+    "gag": {
+      "how": "Tap the cheat, then a player. On their next turn they cannot call LIAR: they have to bid higher. Everybody sees the red sign. It does not help if no higher bid is possible.",
+      "tip": "Gag the next player, and then make a bid that is not true.",
+      "scenes": [
+        {"say": "Max says three 4s. You have no 4 at all.", "before": [{"set": {"turn": 1, "round": 5, "calm": true, "ready": 0, "log": [], "dice": [[{"id": 11, "v": 6, "r": 100, "m": 0, "w": 0}, {"id": 12, "v": 2, "r": 101, "m": 0, "w": 0}, {"id": 13, "v": 3, "r": 102, "m": 0, "w": 0}], [{"id": 21, "v": 4, "r": 200, "m": 0, "w": 0}, {"id": 22, "v": 4, "r": 201, "m": 0, "w": 0}, {"id": 23, "v": 2, "r": 202, "m": 0, "w": 0}]], "said": [false, {"n": 3, "f": 4}], "bid": {"seat": 2, "n": 3, "f": 4, "id": 900}}}, {"tick": 2}], "show": {"x": 6.5, "y": 8.1, "w": 8, "h": 2.6}},
+        {"say": "Tap Gag, then Max. Now Max cannot call LIAR.", "do": [{"cheat": "gag", "tap": {"seat": 2}}, {"wait": 800}]},
+        {"say": "You lie: four 4s. Max has to say five!", "do": [{"tap": {"n": 4, "f": 4}}, {"tap": {"n": 5, "f": 4}, "by": 2}, {"wait": 500}]},
+        {"say": "Now tap LIAR. Max loses a die!", "do": [{"tap": {"liar": true}}, {"tick": 3}, {"show": "seat:2"}, {"wait": 600}]}
+      ]
+    },
+    "steal": {
+      "how": "Tap the cheat, then a player. One of their dice is yours, and you keep it. You cannot choose which one. You cannot take a last die, and your cup holds 6 dice. Everybody sees that it was you.",
+      "tip": "Dice are your lives. Take one from the player who has the most.",
+      "scenes": [
+        {"say": "Max has four dice. You have only two.", "before": [{"set": {"turn": 1, "round": 5, "calm": true, "ready": 0, "log": [], "dice": [[{"id": 11, "v": 3, "r": 100, "m": 0, "w": 0}, {"id": 12, "v": 5, "r": 101, "m": 0, "w": 0}], [{"id": 21, "v": 6, "r": 200, "m": 0, "w": 0}, {"id": 22, "v": 2, "r": 201, "m": 0, "w": 0}, {"id": 23, "v": 4, "r": 202, "m": 0, "w": 0}, {"id": 24, "v": 3, "r": 203, "m": 0, "w": 0}]], "said": [false, {"n": 2, "f": 3}], "bid": {"seat": 2, "n": 2, "f": 3, "id": 900}}}, {"tick": 2}], "show": ["seat:2", {"x": 6.5, "y": 8.1, "w": 8, "h": 2.6}]},
+        {"say": "Tap Steal, then Max.", "do": [{"cheat": "steal", "tap": {"seat": 2}}, {"wait": 1500}]},
+        {"say": "One die less for Max, one more for you.", "show": ["seat:2", {"x": 6.5, "y": 8.1, "w": 8, "h": 2.6}]},
+        {"say": "You see your new 6. So you say two 6s!", "do": [{"tap": {"n": 2, "f": 6}}, {"wait": 1000}]}
+      ]
+    },
+    "quake": {
+      "players": 3,
+      "names": ["Max", "Zoe"],
+      "how": "Tap it once. The dice of all other players roll again, and you see all of them until the next roll. The others do not see what you see.",
+      "tip": "Use it after a high bid. Then count all dice, and call LIAR if it is wrong.",
+      "scenes": [
+        {"say": "Zoe says four 4s. Is it true? You cannot know.", "before": [{"set": {"turn": 1, "round": 5, "calm": true, "ready": 0, "log": [], "dice": [[{"id": 11, "v": 3, "r": 100, "m": 0, "w": 0}, {"id": 12, "v": 2, "r": 101, "m": 0, "w": 0}], [{"id": 21, "v": 4, "r": 200, "m": 0, "w": 0}, {"id": 22, "v": 1, "r": 201, "m": 0, "w": 0}, {"id": 23, "v": 5, "r": 202, "m": 0, "w": 0}], [{"id": 31, "v": 4, "r": 300, "m": 0, "w": 0}, {"id": 32, "v": 6, "r": 301, "m": 0, "w": 0}, {"id": 33, "v": 4, "r": 302, "m": 0, "w": 0}]], "said": [false, false, {"n": 4, "f": 4}], "bid": {"seat": 3, "n": 4, "f": 4, "id": 900}}}, {"tick": 2}], "show": {"x": 6.5, "y": 5.05, "w": 6, "h": 2.95}},
+        {"say": "Your super is full. Tap Quake!", "do": [{"cheat": "quake", "luck": 2}, {"wait": 2600}]},
+        {"say": "Their dice rolled again, and you see them all!", "show": {"x": 6.5, "y": 2, "w": 12, "h": 3}},
+        {"say": "Not four 4s any more. Tap LIAR: Zoe loses a die.", "do": [{"tap": {"liar": true}}, {"tick": 3}, {"show": "seat:3"}, {"wait": 600}]}
+      ]
+    }
+  }
+}

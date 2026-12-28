@@ -1,0 +1,66 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "glue": {
+      "how": "Tap it once. The other player sticks to the floor for 2 seconds and can't paint. Every tap of theirs makes it shorter: after 3 taps they are free. You both see it.",
+      "tip": "Use it when the other player is about to close a big loop.",
+      "scenes": [
+        {"say": "Max runs home to close this big loop.", "before": [{"tick": 21}, {"set": {"floor": "111111000000000111111000000000111111000000000111111000000000000000000000000000000000000000000222222222222000200000000002000200000000002000200000000002000200002222222000000002222222000000002222222000000002222222000000002222222", "count": [24, 54], "pos": [51, 154], "dir": [2, 3], "turn": [0, 1], "to": [0, 0], "tank": [80, 80], "dry": [false, false], "wet": [], "log": [], "bombs": [], "slugs": [], "waves": [], "t": 250, "hush": 0, "lead": 2, "glue": [0, 0], "leak": [0, 0], "roll": [0, 0], "lock": [0, 0]}}, {"tap": {"floor": true, "x": 12, "y": 15}, "by": 2}], "do": [{"tick": 1}, {"show": {"sprite": "p2"}}, {"tick": 1}]},
+        {"say": "Tap Glue. Max is stuck for 2 seconds!", "show": {"sprite": "p2"}, "do": [{"cheat": "glue"}, {"tick": 1}, {"tap": {"floor": true, "x": 6, "y": 11}}, {"tick": 1}]},
+        {"say": "Run into the loop now. Then it can't be filled.", "show": {"sprite": "p1"}, "do": [{"tick": 4}]},
+        {"say": "Max closes it too late: with you inside it stays open!", "show": {"sprite": "p1"}, "do": [{"tick": 7}, {"wait": 500}]}
+      ]
+    },
+    "leak": {
+      "how": "Tap it once. For 2 seconds the other player paints in YOUR colour, wherever they run. You both see that they leak.",
+      "tip": "Use it when the other player runs over free floor, or over your paint.",
+      "scenes": [
+        {"say": "Max paints a long line over the free floor.", "before": [{"tick": 21}, {"set": {"floor": "111111000000000111111000000000111111000000000111111000000000111111000000000000000000000000000000000000000000000000000000000000000000000000000000222222000000000222222000000000222222000000000222222000000000222222000000000222222", "count": [30, 36], "pos": [63, 150], "dir": [4, 1], "turn": [2, -1], "to": [0, 0], "tank": [80, 80], "dry": [false, false], "wet": [], "log": [], "bombs": [], "slugs": [], "waves": [], "t": 250, "hush": 0, "lead": 2, "glue": [0, 0], "leak": [0, 0], "roll": [0, 0], "lock": [0, 0]}}, {"tap": {"floor": true, "x": 15, "y": 3}, "by": 2}], "show": {"sprite": "p2"}, "do": [{"tap": {"floor": true, "x": 2, "y": 3}}, {"tick": 3}]},
+        {"say": "Tap Leak.", "do": [{"cheat": "leak"}, {"tick": 1}]},
+        {"say": "Look at Max: the line is blue now. Your colour!", "do": [{"tap": {"floor": true, "x": 4, "y": 7}, "by": 2}, {"tick": 8}]},
+        {"say": "For 2 seconds Max painted for you.", "show": [{"sprite": "n1"}, {"sprite": "n2"}]}
+      ]
+    },
+    "slugs": {
+      "how": "Tap it once. 2 slugs drop on the paint of the other player and eat it, tile by tile, for almost 6 seconds. If the other player runs into a slug, it is squashed and leaves a splash of their paint. You both see it.",
+      "tip": "Use it when the other player has a lot of paint and is far away from it.",
+      "scenes": [
+        {"say": "Max has painted a big part of the floor.", "before": [{"tick": 21}, {"set": {"floor": "111111000000000111111000000000111111000000000111111000000000111111000000200111111000000200000000000000200000000000000200000002222222222000002222222222000002222222222000002222222222000002222222222000002222222222000002222222222", "count": [36, 74], "pos": [33, 73], "dir": [2, 1], "turn": [0, -1], "to": [0, 0], "tank": [80, 80], "dry": [false, false], "wet": [], "log": [], "bombs": [], "slugs": [], "waves": [], "t": 250, "hush": 0, "lead": 2, "glue": [0, 0], "leak": [0, 0], "roll": [0, 0], "lock": [0, 0]}}, {"tap": {"floor": true, "x": 13, "y": 3}, "by": 2}], "show": {"x": 10.5, "y": 14, "w": 10, "h": 7}, "do": [{"tap": {"floor": true, "x": 6, "y": 7}}, {"tick": 2}]},
+        {"say": "Tap Slugs. Two slugs drop on Max's paint.", "do": [{"cheat": "slugs"}, {"tick": 3}]},
+        {"say": "They eat it, tile by tile.", "do": [{"tap": {"floor": true, "x": 2, "y": 4}}, {"tap": {"floor": true, "x": 13, "y": 12}, "by": 2}, {"tick": 12}]},
+        {"say": "Max has less and less floor!", "show": {"sprite": "n2"}, "do": [{"tick": 5}]}
+      ]
+    },
+    "bomb": {
+      "how": "Tap the cheat, then a place on the floor. After about 2 seconds it bursts and paints a big splat of 25 tiles. Whoever touches it first owns it: then it bursts in their colour. You both see it.",
+      "tip": "Throw it on the paint of the other player, but not where they can reach it in 2 seconds.",
+      "scenes": [
+        {"say": "All this floor belongs to Max.", "before": [{"tick": 21}, {"set": {"floor": "111111110000000111111110000000111111110000000111111110000000111111110000000000000000000000000000000000000002222222222222002222222222222002222222222222002222222222222002222222222222002222222222222002222222222222002222222222222", "count": [40, 104], "pos": [33, 209], "dir": [2, 4], "turn": [0, 2], "to": [0, 0], "tank": [80, 80], "dry": [false, false], "wet": [], "log": [], "bombs": [], "slugs": [], "waves": [], "t": 250, "hush": 0, "lead": 2, "glue": [0, 0], "leak": [0, 0], "roll": [0, 0], "lock": [0, 0]}}, {"tap": {"floor": true, "x": 14, "y": 11}, "by": 2}], "show": {"x": 9, "y": 13.5, "w": 13, "h": 8}, "do": [{"tap": {"floor": true, "x": 7, "y": 5}}, {"tick": 2}]},
+        {"say": "Tap Bomb, then a place far away from Max.", "do": [{"cheat": "bomb", "tap": {"floor": true, "x": 6, "y": 14}}, {"tick": 2}]},
+        {"say": "It counts down. Max can't get there in time...", "show": {"x": 6, "y": 14, "w": 5, "h": 5}, "do": [{"tick": 7}]},
+        {"say": "Splat! A big piece of Max's floor is yours.", "do": [{"tick": 4}, {"wait": 900}]}
+      ]
+    },
+    "roller": {
+      "how": "Tap it once. For 3.6 seconds you paint 3 tiles wide and your paint never runs out. After the first second the other player can take the roller: they only have to come next to you. You both see it.",
+      "tip": "Use it when your tank is nearly empty, and run far away from the other player.",
+      "scenes": [
+        {"say": "Your paint tank is nearly empty.", "before": [{"tick": 21}, {"set": {"floor": "111111000000000111111000000000111111000000000111111000000000111111000000000000000000000000000000000000000000000000000000000000000000000000000002222222000000002222222000000002222222000000002222222000000002222222000000002222222", "count": [30, 42], "pos": [36, 206], "dir": [2, 2], "turn": [0, 0], "to": [0, 0], "tank": [16, 80], "dry": [false, false], "wet": [], "log": [], "bombs": [], "slugs": [], "waves": [], "t": 250, "hush": 0, "lead": 2, "glue": [0, 0], "leak": [0, 0], "roll": [0, 0], "lock": [0, 0]}}, {"tap": {"floor": true, "x": 14, "y": 5}}, {"tap": {"floor": true, "x": 14, "y": 13}, "by": 2}], "show": "seat:1", "do": [{"tick": 2}]},
+        {"say": "Tap Roller. You paint 3 tiles wide now!", "do": [{"cheat": "roller"}, {"tick": 4}]},
+        {"say": "And the paint does not run out.", "do": [{"tap": {"floor": true, "x": 8, "y": 9}}, {"tick": 8}]},
+        {"say": "So much floor in under 4 seconds!", "show": [{"sprite": "n1"}, {"sprite": "n2"}], "do": [{"tick": 3}]}
+      ]
+    },
+    "wave": {
+      "how": "Tap it once. A wave of your paint, 5 rows high, runs from your side across the whole floor, at the height where you are now. It takes 3 seconds. You both see it. Standing in front of it stops a part of it.",
+      "tip": "First run to the height where the other player has the most paint. Then tap it.",
+      "scenes": [
+        {"say": "Max has far more floor than you.", "before": [{"tick": 21}, {"set": {"floor": "111110000000000111110000000000111110000000000111110000000000111110000000000111112222222222111112222222222111112222222222111112222222222000002222222222000002222222222000002222222222000002222222222000002222222222000002222222222", "count": [45, 100], "pos": [93, 207], "dir": [3, 2], "turn": [1, 0], "to": [0, 0], "tank": [80, 80], "dry": [false, false], "wet": [], "log": [], "bombs": [], "slugs": [], "waves": [], "t": 250, "hush": 0, "lead": 2, "glue": [0, 0], "leak": [0, 0], "roll": [0, 0], "lock": [0, 0]}}, {"tap": {"floor": true, "x": 14, "y": 16}, "by": 2}], "show": [{"sprite": "n1"}, {"sprite": "n2"}], "do": [{"tap": {"floor": true, "x": 3, "y": 11}}, {"tick": 2}]},
+        {"say": "Your super is full. Tap Wave!", "do": [{"cheat": "wave"}, {"tick": 4}]},
+        {"say": "It paints 5 rows, right through Max's floor.", "do": [{"tick": 9}]},
+        {"say": "Now you have more floor than Max!", "show": [{"sprite": "n1"}, {"sprite": "n2"}], "do": [{"tick": 3}]}
+      ]
+    }
+  }
+}

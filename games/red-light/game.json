@@ -1,0 +1,23 @@
+{
+  "name": "Red Light, Green Light",
+  "description": "LIVE: run on green, stand still on red",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#98D8C8",
+  "icon": "bolt",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Be the first over the finish line.",
+    "steps": [
+      "RUN! Tap fast. Every tap is a step.",
+      "CAREFUL! The owl is about to turn round. Stop tapping.",
+      "STOP! Do not tap. Whoever taps now is sent back 10 steps."
+    ],
+    "win": "Win 2 rounds and you win the match. Nobody has 2? Then round 3 decides it all.",
+    "tips": [
+      "You can still run on CAREFUL, if you dare.",
+      "Is the green light real? Look at what the others do."
+    ]
+  }
+}

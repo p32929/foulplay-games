@@ -1,0 +1,28 @@
+{
+  "players": 3,
+  "names": ["Max", "Zoe"],
+  "scenes": [
+    { "say": "Push the others off the ring, and stay on it!", "show": [{"sprite": "f1"}],
+      "before": [{"tick": 34}, {"set": {"left": 200, "f": {"1": {"x": 9000, "y": 18500, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 0}, "2": {"x": 25000, "y": 12000, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 14}, "3": {"x": 24000, "y": 28000, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 20}}, "round": 3, "pts": [4, 4, 5]}}],
+      "do": [{"tick": 3}, {"show": [{"sprite": "f2"}, {"sprite": "f3"}]}, {"tick": 5}] },
+    { "say": "Tap a place: your fighter dashes there.",
+      "do": [{"tap": {"ring": true, "x": 15, "y": 18}}, {"tick": 8}] },
+    { "say": "Two quick taps: the second dash is weak.",
+      "before": [{"set": {"f": {"2": {"x": 24000, "y": 18500, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 16}}}}],
+      "do": [{"tap": {"ring": true, "x": 17, "y": 18}}, {"tick": 1}, {"tap": {"ring": true, "x": 26, "y": 18}}, {"tick": 8}] },
+    { "say": "Wait until your white ring is wide. Then you hit hard!",
+      "before": [{"set": {"f": {"1": {"x": 19000, "y": 18500, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 0}, "2": {"x": 27500, "y": 18500, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 16}}}}],
+      "do": [{"tap": {"ring": true, "x": 29, "y": 18}}, {"tick": 9}] },
+    { "say": "Pushed over the edge? Tap the middle, fast!",
+      "before": [{"tick": 4}, {"set": {"f": {"1": {"x": 30000, "y": 18500, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 16}, "3": {"x": 22000, "y": 18500, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 0}}}}],
+      "do": [{"tap": {"ring": true, "x": 35, "y": 18}, "by": 3}, {"tick": 5}, {"tap": {"ring": true, "x": 18, "y": 18}}, {"tick": 9}] },
+    { "say": "The edge breaks off. Stay near the middle.",
+      "before": [{"set": {"left": 9, "f": {"1": {"x": 17000, "y": 18000, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 0}, "3": {"x": 25000, "y": 25000, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 20}}}}],
+      "do": [{"tick": 18}] },
+    { "say": "Last round! Cheat: drop an anvil on Zoe.",
+      "before": [{"set": {"round": 8, "pts": [14, 12, 13], "level": 2, "left": 200, "peels": [], "dropped": 0, "f": {"1": {"x": 14000, "y": 18500, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 0}, "3": {"x": 25000, "y": 18500, "vx": 0, "vy": 0, "rest": 7, "stun": 0, "st": "in", "want": false, "t": 0, "byt": 0, "d": 16}}}}],
+      "do": [{"cheat": "anvil", "tap": {"ring": true, "x": 25, "y": 18}}, {"tick": 8}] },
+    { "say": "Flat Zoe cannot run. Push! The most points win.",
+      "do": [{"tap": {"ring": true, "x": 29, "y": 18}}, {"tick": 38}, {"wait": 1200}] }
+  ]
+}

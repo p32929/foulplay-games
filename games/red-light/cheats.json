@@ -1,0 +1,78 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "push": {
+      "how": "Tap the cheat, then a runner. On a red light the owl thinks that runner moved: 10 steps back. On a green light the runner only falls and lies there for about a second. Everybody sees that it was you.",
+      "tip": "Wait for the red light. Then push the runner who is in front.",
+      "scenes": [
+        {"say": "Red light! Max is ahead of you and stands still.", "before": [{"tick": 26}, {"set": {"pos": [63, 68], "light": "red", "since": 23, "left": 15, "log": []}}], "show": {"sprite": "r2b"}, "do": [{"tick": 2}]},
+        {"say": "Tap Push, then Max.", "do": [{"cheat": "push", "tap": {"seat": 2}}, {"tick": 3}]},
+        {"say": "The owl thinks Max moved: 10 steps back!", "do": [{"tick": 6}]},
+        {"say": "Now you are ahead.", "show": {"sprite": "r1b"}, "do": [{"tick": 1}]}
+      ]
+    },
+    "fake": {
+      "how": "Tap the cheat, then a runner. On the next red light, or on this one, only that runner sees a green light for 1.5 seconds. Whoever taps then goes 10 steps back. Nobody is told that it was you.",
+      "tip": "Use it on a runner who taps very fast. They will not look twice.",
+      "scenes": [
+        {"say": "Red light! Max is ahead of you and stands still.", "before": [{"tick": 26}, {"set": {"pos": [63, 68], "light": "red", "since": 24, "left": 16, "log": []}}], "show": {"sprite": "r2b"}, "do": [{"tick": 1}]},
+        {"say": "Tap Fake, then Max. The mark is only for you.", "do": [{"cheat": "fake", "tap": {"seat": 2}}, {"tick": 5}]},
+        {"say": "Max sees a green light and runs...", "do": [{"tap": {"run": true, "k": 32}, "by": 2}, {"tick": 4}]},
+        {"say": "The owl saw it: 10 steps back. You are ahead!", "show": {"sprite": "r1b"}, "do": [{"tick": 5}]}
+      ]
+    },
+    "banana": {
+      "how": "Tap the cheat, then a runner. A banana peel lands 10 steps in front of them, and everybody sees it. When they step on it they slip and slide 8 steps back. A Rocket flies over it.",
+      "tip": "Use it on the runner in front. Close to the finish line it hurts most.",
+      "scenes": [
+        {"say": "Green light! Max runs and is ahead of you.", "before": [{"tick": 26}, {"set": {"pos": [60, 64], "light": "green", "since": 26, "left": 17, "log": []}}], "show": {"sprite": "r2b"}, "do": [{"tap": {"run": true, "k": 26}, "by": 2}, {"tick": 1}, {"tap": {"run": true, "k": 27}, "by": 2}, {"tick": 1}]},
+        {"say": "Tap Banana, then Max. The peel lies on Max's way.", "do": [{"cheat": "banana", "tap": {"seat": 2}}, {"tick": 2}]},
+        {"say": "Max runs on, and steps on it. Whoops!", "before": [{"set": {"pos": [67, 74]}}], "do": [{"tap": {"run": true, "k": 30}, "by": 2}, {"tick": 1}, {"tap": {"run": true, "k": 31}, "by": 2}, {"tick": 4}]},
+        {"say": "8 steps back! Now you run past Max.", "show": {"sprite": "r1b"}, "do": [{"tap": {"run": true, "k": 35}}, {"tick": 1}, {"tap": {"run": true, "k": 36}}, {"tick": 1}, {"tap": {"run": true, "k": 37}}, {"tick": 2}]}
+      ]
+    },
+    "dummy": {
+      "how": "Tap it once. You hide behind a cardboard you. On the next red light, or on this one, the owl can't see you move: keep tapping and run. It is gone when the light turns green again. The others see it.",
+      "tip": "Tap it while the light is still green. Then you can use the whole red light.",
+      "scenes": [
+        {"say": "Max is ahead. Soon the light turns red.", "before": [{"tick": 26}, {"set": {"pos": [60, 68], "light": "green", "since": 26, "left": 3, "log": []}}], "show": {"sprite": "r2b"}, "do": [{"tick": 1}]},
+        {"say": "Tap Dummy. You hide behind a cardboard you.", "show": {"sprite": "r1b"}, "do": [{"cheat": "dummy"}, {"tick": 3}]},
+        {"say": "STOP! Max must stand still, but you run on.", "do": [{"tick": 7}, {"tap": {"run": true, "k": 37}}, {"tick": 1}, {"tap": {"run": true, "k": 38}}, {"tick": 1}, {"tap": {"run": true, "k": 39}}, {"tick": 1}, {"tap": {"run": true, "k": 40}}, {"tick": 1}]},
+        {"say": "You are past Max, and the owl saw nothing!", "before": [{"set": {"pos": [72, 68]}}, {"tick": 1}], "show": {"sprite": "r1b"}, "do": [{"tap": {"run": true, "k": 42}}, {"tick": 1}, {"tap": {"run": true, "k": 43}}, {"tick": 1}]}
+      ]
+    },
+    "wake": {
+      "how": "Tap it once while the light is green. The owl turns round right now: the yellow light lasts only half a second, then it is red. Whoever still taps goes 10 steps back. That counts for you too! Everybody sees it.",
+      "tip": "Stop tapping first. Then use it when the others run very fast.",
+      "scenes": [
+        {"say": "Green light! Max runs fast and is ahead of you.", "before": [{"tick": 26}, {"set": {"pos": [62, 65], "light": "green", "since": 26, "left": 16, "log": []}}], "show": {"sprite": "r2b"}, "do": [{"tap": {"run": true, "k": 26}, "by": 2}, {"tick": 1}, {"tap": {"run": true, "k": 27}, "by": 2}, {"tick": 1}]},
+        {"say": "You stop, and tap Wake.", "do": [{"cheat": "wake"}, {"tick": 1}]},
+        {"say": "Already red! Max can't stop in time...", "do": [{"tick": 5}, {"tap": {"run": true, "k": 34}, "by": 2}, {"tick": 3}]},
+        {"say": "10 steps back for Max. You are ahead!", "show": {"sprite": "r1b"}, "do": [{"tick": 5}]}
+      ]
+    },
+    "rocket": {
+      "how": "Tap it once. You fly 10 steps ahead, even on a red light. The owl does nothing, and you fly over a banana peel. It takes about a second. Everybody sees it.",
+      "tip": "Use it on a red light: everybody else must stand still.",
+      "scenes": [
+        {"say": "Red light! You may not move, and Max is ahead.", "before": [{"tick": 26}, {"set": {"pos": [60, 66], "light": "red", "since": 23, "left": 15, "log": []}}], "show": {"sprite": "r1b"}, "do": [{"tick": 2}]},
+        {"say": "Tap Rocket.", "do": [{"cheat": "rocket"}, {"tick": 3}]},
+        {"say": "You fly 10 steps, and the owl does nothing.", "show": {"sprite": "r1b"}, "do": [{"tick": 5}]},
+        {"say": "Now you are in front of Max!", "show": [{"sprite": "r1b"}, {"sprite": "r2b"}], "do": [{"tick": 1}]}
+      ]
+    },
+    "sneeze": {
+      "players": 3,
+      "names": ["Max", "Zoe"],
+      "how": "Tap it once. The owl sneezes and blows everybody else 20 steps back, on any light. They tumble for more than a second. You stay where you are. Everybody sees that it was you.",
+      "tip": "Keep it for the end, when the others are nearly over the line.",
+      "scenes": [
+        {"say": "Max and Zoe are nearly over the line.", "before": [{"tick": 26}, {"set": {"pos": [70, 84, 80], "light": "green", "since": 26, "left": 17, "log": []}}], "show": [{"sprite": "r2b"}, {"sprite": "r3b"}], "do": [{"tick": 1}]},
+        {"say": "Your super is full. Tap Sneeze!", "do": [{"cheat": "sneeze"}, {"tick": 5}]},
+        {"say": "The wind blows both of them 20 steps back!", "show": [{"sprite": "r2b"}, {"sprite": "r3b"}], "do": [{"tick": 5}]},
+        {"say": "You are in front now. Run!", "show": {"sprite": "r1b"}, "do": [{"tap": {"run": true, "k": 37}}, {"tick": 1}, {"tap": {"run": true, "k": 38}}, {"tick": 1}, {"tap": {"run": true, "k": 39}}, {"tick": 1}]}
+      ]
+    }
+  }
+}

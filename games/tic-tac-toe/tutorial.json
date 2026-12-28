@@ -1,0 +1,15 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    { "say": "Get three of your marks in a row.", "show": { "x": 2, "y": 2, "w": 3, "h": 1 } },
+    { "say": "You take turns. Tap an empty cell.", "do": [{ "tap": { "cell": 5 } }] },
+    { "say": "Now Max puts down an O.", "do": [{ "tap": { "cell": 1 }, "by": 2 }] },
+    { "say": "Two in a row! Corner to corner counts too.", "do": [{ "tap": { "cell": 3 } }, { "show": { "x": 1, "y": 3 } }] },
+    { "say": "Max blocks you, and now needs the marked cell.", "do": [{ "tap": { "cell": 7 }, "by": 2 }, { "show": { "x": 1, "y": 2 } }] },
+    { "say": "Always block the third cell.", "do": [{ "tap": { "cell": 4 } }] },
+    { "say": "Now cheat! Hide a trap where Max must go.", "do": [{ "cheat": "trap", "tap": { "cell": 6 } }] },
+    { "say": "Max steps on it. Boom! Mark and turn are gone.", "do": [{ "tap": { "cell": 6 }, "by": 2 }, { "wait": 1200 }] },
+    { "say": "The cell is free. Three in a row: you win!", "do": [{ "tap": { "cell": 6 } }, { "wait": 2200 }] }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "bomb": {
+      "how": "Tap the cheat, then a disc of the other player. It is gone, and all discs above it come down one place. You still have your turn. You both see it.",
+      "tip": "Blow up a disc that blocks your row, or one of three in a row.",
+      "scenes": [
+        {"say": "You have three in a row, but Max blocks both ends.", "before": [{"set": {"board": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 1, 1, 1, 2, 0, 0], "ids": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 2, 1, 3, 5, 4, 0, 0], "n": 6, "last": 6, "turn": 1}}], "show": [{"x": 1, "y": 6, "w": 1, "h": 1}, {"x": 5, "y": 6, "w": 1, "h": 1}]},
+        {"say": "Tap Bomb, then this disc.", "do": [{"cheat": "bomb", "tap": {"cell": 40}}, {"wait": 1000}]},
+        {"say": "Boom! Now this place is free.", "show": {"x": 5, "y": 6, "w": 1, "h": 1}},
+        {"say": "Drop your disc there. Four in a row: you win!", "do": [{"tap": {"col": 5}}, {"wait": 2000}]}
+      ]
+    },
+    "swap": {
+      "how": "Tap the cheat, then the sign between two columns. All discs of these two columns change places. You still have your turn. You both see it.",
+      "tip": "Look for a disc of yours that is only one column away from where you need it.",
+      "scenes": [
+        {"say": "Max's disc is in the way. Yours is right beside it.", "before": [{"set": {"board": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 2, 0, 0, 1, 1, 0, 2, 1, 0, 0], "ids": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 6, 0, 0, 1, 3, 0, 2, 5, 0, 0], "n": 6, "last": 6, "turn": 1}}], "show": [{"x": 4, "y": 6, "w": 1, "h": 1}, {"x": 5, "y": 6, "w": 1, "h": 1}]},
+        {"say": "Tap Swap, then the sign between the two columns.", "do": [{"cheat": "swap", "tap": {"col": 4}}, {"wait": 1200}]},
+        {"say": "They have changed places. Three of four are yours!", "show": {"x": 2.5, "y": 6, "w": 4, "h": 1}},
+        {"say": "Fill the gap. Four in a row: you win!", "do": [{"tap": {"col": 3}}, {"wait": 2000}]}
+      ]
+    },
+    "freeze": {
+      "how": "Tap the cheat, then a column. The other player cannot drop a disc there for their next 2 turns. The number on the ice shows how many are left. You can still use that column. You both see it.",
+      "tip": "Use it when the other player could win in two places. Block one, freeze the other.",
+      "scenes": [
+        {"say": "Max can win here or here. You can block only one.", "before": [{"set": {"board": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 2, 2, 2, 0, 0], "ids": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0, 1, 3, 0, 0, 0, 0, 0, 2, 4, 6, 0, 0], "n": 6, "last": 6, "turn": 1}}], "show": [{"x": 2, "y": 6, "w": 1, "h": 1}, {"x": 6, "y": 6, "w": 1, "h": 1}]},
+        {"say": "Tap Freeze, then this column.", "do": [{"cheat": "freeze", "tap": {"col": 6}}, {"wait": 1000}]},
+        {"say": "Now block the other side.", "do": [{"tap": {"col": 2}}, {"wait": 700}]},
+        {"say": "Max cannot use the frozen column. No win for Max!", "show": {"x": 6, "y": 3.5, "w": 1, "h": 6}, "do": [{"tap": {"col": 1}, "by": 2}, {"wait": 700}]}
+      ]
+    },
+    "cannon": {
+      "how": "Tap the cheat, then a column with 2 or more discs. A cannonball smashes all discs in it, yours too. The ball stays at the bottom as your disc. You still have your turn. You both see it.",
+      "tip": "Use it on a high tower of the other player, where a disc at the bottom helps you.",
+      "scenes": [
+        {"say": "Max has a tower of three. One more and Max wins!", "before": [{"set": {"board": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 1, 1, 2, 0, 1, 0], "ids": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 1, 3, 2, 0, 5, 0], "n": 6, "last": 6, "turn": 1}}], "show": {"x": 4, "y": 5, "w": 1, "h": 3}},
+        {"say": "Tap Cannon, then this column.", "do": [{"cheat": "cannon", "tap": {"col": 4}}, {"wait": 1500}]},
+        {"say": "The tower is gone, and your ball lies at the bottom.", "show": {"x": 4, "y": 6, "w": 1, "h": 1}},
+        {"say": "One more disc: four in a row, you win!", "do": [{"tap": {"col": 5}}, {"wait": 2000}]}
+      ]
+    },
+    "gravity": {
+      "how": "Tap it once. Up is down now: all discs fall to the top, and new discs fall up too. It stays like this until somebody uses it again. You still have your turn. You both see it.",
+      "tip": "Look at the highest disc of each column: these will be in the top row.",
+      "scenes": [
+        {"say": "Your discs are at different heights. No row!", "before": [{"set": {"board": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 1, 2, 2, 0, 0, 0], "ids": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0, 3, 6, 0, 0, 0, 0, 1, 2, 4, 0, 0, 0], "n": 6, "last": 6, "turn": 1}}], "show": [{"x": 2, "y": 6, "w": 1, "h": 1}, {"x": 3, "y": 5, "w": 1, "h": 1}, {"x": 4, "y": 4, "w": 1, "h": 1}]},
+        {"say": "Your super is full. Tap Gravity!", "do": [{"cheat": "gravity"}, {"wait": 1700}]},
+        {"say": "All discs fell up. Now your three are in a row!", "show": {"x": 3, "y": 1, "w": 3, "h": 1}},
+        {"say": "Drop one more: it falls up too. You win!", "do": [{"tap": {"col": 5}}, {"wait": 2000}]}
+      ]
+    }
+  }
+}

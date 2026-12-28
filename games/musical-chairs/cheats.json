@@ -1,0 +1,81 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "swap": {
+      "how": "All chairs taken and you stand? Tap the cheat, then somebody who sits. You change places at once: you sit, and that player stands. Everybody sees it.",
+      "tip": "Keep the coins for it. You have only 2 seconds after the last chair is taken.",
+      "scenes": [
+        {"say": "STOP! Max is faster. You have no chair.", "before": [{"tick": 26}, {"set": {"left": 12}}], "show": {"x": 6.5, "y": 8, "w": 3, "h": 3}, "do": [{"tick": 12}, {"tap": {"chair": 1, "k": 38}, "by": 2}, {"tick": 2}]},
+        {"say": "Quick! Tap Swap, then Max.", "do": [{"cheat": "swap", "tap": {"seat": 2}}, {"tick": 3}]},
+        {"say": "You changed places. Now you sit and Max stands!", "show": {"x": 6.5, "y": 8, "w": 3, "h": 3}, "do": [{"tick": 5}]},
+        {"say": "Time is up. Max loses a heart, not you.", "do": [{"tick": 9}, {"show": "seat:2"}, {"wait": 900}]}
+      ]
+    },
+    "yank": {
+      "how": "Tap the cheat, then a chair somebody sits on. That player falls and lies on the floor for about a second. The chair is free again: tap it, quick! Everybody else can take it too. Everybody sees that it was you.",
+      "tip": "Cheaper than Swap. But the chair is not yours yet, so tap it at once.",
+      "scenes": [
+        {"say": "STOP! Max is faster. You have no chair.", "before": [{"tick": 26}, {"set": {"left": 12}}], "show": {"x": 6.5, "y": 8, "w": 3, "h": 3}, "do": [{"tick": 12}, {"tap": {"chair": 1, "k": 38}, "by": 2}, {"tick": 2}]},
+        {"say": "Tap Yank, then Max's chair.", "do": [{"cheat": "yank", "tap": {"chair": 1}}, {"tick": 2}]},
+        {"say": "Max is on the floor and the chair is free. Sit down!", "do": [{"tap": {"chair": 1, "k": 42}}, {"tick": 3}]},
+        {"say": "Time is up. Max loses a heart, not you.", "do": [{"tick": 12}, {"show": "seat:2"}, {"wait": 900}]}
+      ]
+    },
+    "jacket": {
+      "how": "Tap the cheat, then a free chair. Your jacket hangs on it and everybody sees it. When the music stops only you can sit there, for 2 seconds. Then the jacket slides off.",
+      "tip": "Use it while the music still plays. It does not sit for you: you must still tap the chair.",
+      "scenes": [
+        {"say": "There is only one chair for you and Max.", "before": [{"tick": 26}, {"set": {"left": 13}}], "show": {"x": 6.5, "y": 8, "w": 3, "h": 3}, "do": [{"tick": 3}]},
+        {"say": "Tap Jacket, then the chair, before the music stops.", "do": [{"cheat": "jacket", "tap": {"chair": 1}}, {"tick": 2}]},
+        {"say": "STOP! Max taps first, but the chair is kept for you.", "show": {"x": 6.5, "y": 8, "w": 3, "h": 3}, "do": [{"tick": 8}, {"tap": {"chair": 1, "k": 39}, "by": 2}, {"tick": 2}]},
+        {"say": "So you sit down.", "do": [{"tap": {"chair": 1, "k": 41}}, {"tick": 4}]},
+        {"say": "Time is up. Max loses a heart.", "do": [{"tick": 11}, {"show": "seat:2"}, {"wait": 300}]}
+      ]
+    },
+    "cushion": {
+      "how": "Tap the cheat, then a free chair. Only you see the cushion. The next one who sits there jumps up again and lies on the floor for about a second. The chair is free again. You can sit on it safely.",
+      "tip": "Hide it on the chair that is closest to the others, then take that chair yourself.",
+      "scenes": [
+        {"say": "There is only one chair, and Max is fast.", "before": [{"tick": 26}, {"set": {"left": 13}}], "show": {"x": 6.5, "y": 8, "w": 3, "h": 3}, "do": [{"tick": 3}]},
+        {"say": "Tap Cushion, then the chair. Only you see it.", "do": [{"cheat": "cushion", "tap": {"chair": 1}}, {"tick": 2}]},
+        {"say": "STOP! Max sits down first... PRRRT!", "do": [{"tick": 8}, {"tap": {"chair": 1, "k": 39}, "by": 2}, {"tick": 2}]},
+        {"say": "Max is on the floor. The chair is yours!", "do": [{"tap": {"chair": 1, "k": 41}}, {"tick": 4}]},
+        {"say": "Time is up. Max loses a heart.", "do": [{"tick": 11}, {"show": "seat:2"}, {"wait": 300}]}
+      ]
+    },
+    "fake": {
+      "how": "Tap the cheat, then a player. A little later only that player sees STOP, while the music still plays. Whoever taps a chair then can do nothing for 1.5 seconds. Nobody is told that it was you.",
+      "tip": "Use it on the fastest player. The real stop often comes right after it.",
+      "scenes": [
+        {"say": "Max is always the fastest. The music still plays.", "before": [{"tick": 26}, {"set": {"left": 16}}], "show": {"sprite": "u2b"}, "do": [{"tick": 9}]},
+        {"say": "Tap Fake, then Max. The mark is only for you.", "do": [{"cheat": "fake", "tap": {"seat": 2}}, {"tick": 4}]},
+        {"say": "Now Max sees STOP and taps. Too early!", "do": [{"tick": 13}, {"tap": {"chair": 1, "k": 52}, "by": 2}, {"tick": 3}]},
+        {"say": "The real STOP! Max can't tap yet. You can.", "do": [{"tick": 3}, {"tap": {"chair": 1, "k": 58}}, {"tick": 3}]}
+      ]
+    },
+    "glue": {
+      "how": "Tap the cheat, then a player. The shoes turn green and stick to the floor. That player must tap 3 times to sit down, not once. The glue stays until then, and everybody sees it.",
+      "tip": "Best just before the music stops, on the player who is always the fastest.",
+      "scenes": [
+        {"say": "There is only one chair, and Max is fast.", "before": [{"tick": 26}, {"set": {"left": 13}}], "show": {"sprite": "u2b"}, "do": [{"tick": 3}]},
+        {"say": "Tap Glue, then Max. See the green shoes?", "do": [{"cheat": "glue", "tap": {"seat": 2}}, {"tick": 2}]},
+        {"say": "STOP! Max taps the chair, but the shoes stick.", "do": [{"tick": 8}, {"tap": {"chair": 1, "k": 39}, "by": 2}, {"tick": 2}]},
+        {"say": "You need only one tap. The chair is yours!", "do": [{"tap": {"chair": 1, "k": 41}}, {"tick": 4}]},
+        {"say": "Time is up. Max loses a heart.", "do": [{"tick": 11}, {"show": "seat:2"}, {"wait": 300}]}
+      ]
+    },
+    "tower": {
+      "players": 3,
+      "names": ["Max", "Zoe"],
+      "how": "Tap it once. All chairs fly to you and you sit on top. Whoever sat falls down, and nobody else can sit in this round. After about 2 seconds everybody else loses a heart. If the music still plays, it stops.",
+      "tip": "Save it for a match with many players: it takes a heart from all of them at once.",
+      "scenes": [
+        {"say": "Max and Zoe have the two chairs. You have none.", "before": [{"tick": 26}, {"set": {"left": 12}}], "show": ["seat:2", "seat:3"], "do": [{"tick": 12}, {"tap": {"chair": 1, "k": 38}, "by": 2}, {"tick": 1}, {"tap": {"chair": 2, "k": 39}, "by": 3}, {"tick": 2}]},
+        {"say": "Your super is full. Tap Tower!", "do": [{"cheat": "tower"}, {"tick": 5}]},
+        {"say": "All chairs are yours. Nobody else can sit.", "show": {"sprite": "u1b"}, "do": [{"tick": 6}]},
+        {"say": "Max and Zoe lose a heart. You do not.", "show": ["seat:2", "seat:3"], "do": [{"tick": 6}, {"wait": 900}]}
+      ]
+    }
+  }
+}

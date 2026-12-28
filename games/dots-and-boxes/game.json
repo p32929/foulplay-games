@@ -1,0 +1,21 @@
+{
+  "name": "Dots and Boxes",
+  "description": "Close the most boxes. Fake lines welcome",
+  "players": 2,
+  "budget": 100,
+  "color": "#98D8C8",
+  "icon": "dots",
+  "version": "2.0.0",
+  "how": {
+    "goal": "Close more boxes than the other player.",
+    "steps": [
+      "You take turns. Tap between two dots to draw a line.",
+      "Draw the last side of a box and the box is yours.",
+      "After you close a box, you go again."
+    ],
+    "win": "When all 16 boxes are closed, the most boxes win. The same number is a draw.",
+    "tips": [
+      "Do not draw the third side of a box. The other player will close it."
+    ]
+  }
+}

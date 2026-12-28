@@ -1,0 +1,24 @@
+{
+  "name": "Bomb Maze",
+  "description": "LIVE: run, drop bombs, be the last one left",
+  "players": 4,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#FF8A3D",
+  "icon": "fire",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Catch the others in a blast and be the last one left.",
+    "steps": [
+      "Everybody plays at the same time. Tap an arrow or a spot in the maze to run.",
+      "The BOMB button drops a bomb. Run away: it blows up after about 2 seconds.",
+      "Bombs break the crates. Pick up what falls out: a longer blast, one more bomb or faster feet.",
+      "A blast takes one heart. You have 2 hearts in a round, or 3 when only two play.",
+      "No hearts left? You are a ghost. You can still drop small bombs and cheat."
+    ],
+    "win": "The last one left in a round gets a cup. The first with 3 cups wins. After 5 rounds the most cups win.",
+    "tips": [
+      "After 22 seconds the walls start to close in. Go to the middle."
+    ]
+  }
+}

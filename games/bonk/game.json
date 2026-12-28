@@ -1,0 +1,23 @@
+{
+  "name": "Bonk",
+  "description": "LIVE: bonk the moles first. Never the kitten",
+  "players": 2,
+  "budget": 100,
+  "color": "#FFD93D",
+  "icon": "hammer",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Get more points than the other player in one minute.",
+    "steps": [
+      "Both play at the same time. Tap a mole to bonk it. Only the first tap gets the points.",
+      "A mole gives 1 point and a golden mole 5. A helmet needs two bonks: 1 point, then 2.",
+      "Never bonk the kitten. It costs you 2 points.",
+      "Five quick bonks without a mistake give 2 extra points.",
+      "In the last 10 seconds every bonk counts double."
+    ],
+    "win": "The most points after one minute win. With a tie, golden moles come until somebody bonks one.",
+    "tips": [
+      "A black mole is a bomb for you. Do not touch it: when it goes away, you get 1 point."
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "players": 1,
+  "cheats": {
+    "stone": {
+      "how": "Tap the cheat, then a lit window. A stone breaks that lamp, and it never comes on again. The windows around it do not change. It costs no tap.",
+      "tip": "Best for one last light that is alone. Without the stone it costs many taps.",
+      "scenes": [
+        {"say": "The middle turns off five lights, but not the corner.", "before": [{"set": {"house": 1, "size": 3, "lights": [1, 1, 0, 1, 1, 1, 0, 1, 0], "used": 4, "log": []}}], "show": [{"x": 3.03, "y": 4.48, "w": 3.47, "h": 3.47}]},
+        {"say": "One light alone is hard. Tap Stone, then the corner.", "do": [{"cheat": "stone", "tap": {"cell": 1}}, {"wait": 900}]},
+        {"say": "Crash! That lamp never comes on again.", "show": [{"x": 3.03, "y": 4.48, "w": 3.47, "h": 3.47}]},
+        {"say": "Now tap the middle. Dark! Here is the next house.", "do": [{"tap": {"cell": 5}}, {"wait": 2400}]}
+      ]
+    },
+    "cat": {
+      "how": "Tap it once. The cat runs through the house and breaks up to 3 lit lamps. You cannot choose which ones. They never come on again. It costs no tap.",
+      "tip": "Use it when only three lights are on: then the cat breaks them all.",
+      "scenes": [
+        {"say": "Six lights are on. This house needs 6 taps.", "before": [{"set": {"house": 1, "size": 3, "lights": [0, 1, 0, 1, 1, 1, 1, 1, 0], "used": 5, "log": []}}], "show": "board"},
+        {"say": "Tap Cat. It breaks three lamps for you!", "do": [{"cheat": "cat", "luck": 4}, {"wait": 2200}]},
+        {"say": "You were lucky: three are left, around one corner.", "show": [{"x": 3.03, "y": 7.95, "w": 3.47, "h": 3.47}, {"x": 3.03, "y": 11.42, "w": 3.47, "h": 3.47}, {"x": 6.5, "y": 11.42, "w": 3.47, "h": 3.47}]},
+        {"say": "Tap that corner. Dark! Here is the next house.", "do": [{"tap": {"cell": 7}}, {"wait": 2400}]}
+      ]
+    },
+    "bribe": {
+      "how": "Tap it once. You get 8 more taps before the sun comes up. The lights do not change. You see the sun move back.",
+      "tip": "Use it in the last house, when you know what to tap but have too few taps.",
+      "scenes": [
+        {"say": "You need 4 taps, but only 3 are left!", "before": [{"set": {"house": 3, "size": 5, "lights": [0, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0], "used": 57, "log": []}}], "show": "banner"},
+        {"say": "Tap Bribe. The sun goes back: 8 more taps!", "do": [{"cheat": "bribe"}, {"show": {"sprite": "sun"}}, {"wait": 1700}]},
+        {"say": "Now four taps are no problem. You win!", "do": [{"tap": {"cell": 7}}, {"tap": {"cell": 5}}, {"tap": {"cell": 19}}, {"tap": {"cell": 21}}, {"wait": 2200}]}
+      ]
+    },
+    "bolt": {
+      "how": "Tap the cheat, then a window. Lightning breaks every lamp in its row and in its column. They never come on again. The other windows do not change. It costs no tap.",
+      "tip": "Best in the last house: there it breaks 9 lamps at once.",
+      "scenes": [
+        {"say": "The last house, and still 11 lights on.", "before": [{"set": {"house": 3, "size": 5, "lights": [1, 1, 1, 0, 0, 1, 0, 1, 0, 0, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0], "used": 30, "log": []}}], "show": "board"},
+        {"say": "Tap Bolt, then the window in the middle.", "do": [{"cheat": "bolt", "tap": {"cell": 13}}, {"wait": 1700}]},
+        {"say": "The whole row and the whole column are broken.", "show": [{"x": 6.5, "y": 7.95, "w": 10.4, "h": 2.08}, {"x": 6.5, "y": 7.95, "w": 2.08, "h": 10.4}]},
+        {"say": "Only a corner is left. One tap, and you win!", "do": [{"tap": {"cell": 1}}, {"wait": 2400}]}
+      ]
+    },
+    "blackout": {
+      "how": "Tap it once. All lights in this house go out. Then a few come on again around one window. Tap that window, and the house is dark.",
+      "tip": "Keep it for the last house. That is the biggest one.",
+      "scenes": [
+        {"say": "The last house is full of lights!", "before": [{"set": {"house": 3, "size": 5, "lights": [1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1], "used": 20, "log": []}}], "show": "board"},
+        {"say": "Your super is full. Tap Blackout!", "do": [{"cheat": "blackout", "luck": 5}, {"wait": 1900}]},
+        {"say": "Only a few lights are left, around one window.", "show": [{"x": 6.5, "y": 5.87, "w": 2.08, "h": 2.08}]},
+        {"say": "Tap it. All dark: you win!", "do": [{"tap": {"cell": 8}}, {"wait": 2400}]}
+      ]
+    }
+  }
+}

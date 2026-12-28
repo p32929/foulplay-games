@@ -1,0 +1,22 @@
+{
+  "players": 3,
+  "you": 2,
+  "names": ["Max", "Zoe"],
+  "scenes": [
+    { "say": "Be first over the finish line. Two rounds win the match.", "show": { "x": 6.5, "y": 4, "w": 12, "h": 0.8 },
+      "before": [{ "tick": 26 }, { "set": { "pos": [62, 59, 53], "cups": [0, 1, 0], "round": 2, "left": 12 } }] },
+    { "say": "RUN! Tap fast: every tap is a step.",
+      "do": [{ "tap": { "run": true, "k": 26 } }, { "tick": 1 }, { "tap": { "run": true, "k": 27 } }, { "tick": 1 }, { "tap": { "run": true, "k": 28 } }, { "tick": 2 }] },
+    { "say": "CAREFUL! The owl turns round. Stop tapping now.", "do": [{ "tick": 12 }] },
+    { "say": "STOP! Max taps on red: 10 steps back.", "do": [{ "tick": 7 }, { "tap": { "run": true, "k": 49 }, "by": 1 }, { "tick": 6 }] },
+    { "say": "Trick: steps on CAREFUL still count. Then stop!",
+      "before": [{ "tick": 8 }, { "set": { "left": 3 } }],
+      "do": [{ "tick": 4 }, { "tap": { "run": true, "k": 67 } }, { "tick": 1 }, { "tap": { "run": true, "k": 68 } }, { "tick": 5 }] },
+    { "say": "Later: almost there! Cheat: hide behind a cardboard you.",
+      "before": [{ "set": { "left": 1 } }, { "tick": 1 }, { "set": { "left": 9, "pos": [80, 91, 84] } }],
+      "do": [{ "cheat": "dummy" }, { "tick": 3 }] },
+    { "say": "STOP! But the owl only sees cardboard. Keep running!",
+      "do": [{ "tick": 13 }, { "tap": { "run": true, "k": 90 } }, { "tick": 1 }, { "tap": { "run": true, "k": 91 } }, { "tick": 1 }] },
+    { "say": "One last step, over the line! Second round won: you win!", "do": [{ "tap": { "run": true, "k": 92 } }, { "tick": 15 }, { "wait": 1200 }] }
+  ]
+}

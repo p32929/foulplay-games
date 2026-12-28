@@ -1,0 +1,28 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    { "say": "Make Max crash. Your snake is the blue one.", "show": {"sprite": "s1.1"},
+      "before": [{"tick": 20}, {"set": {"score": [1, 1], "round": 3, "food": [{"c": 85, "id": 100}, {"c": 169, "id": 101}, {"c": 28, "id": 102}]}}],
+      "do": [{"tick": 2}] },
+    { "say": "Snakes never stop. Tap an arrow to turn.",
+      "do": [{"tap": {"dir": 3}}, {"tick": 2}] },
+    { "say": "Or tap the board, on the side you want.",
+      "before": [{"tap": {"dir": 1}, "by": 2}],
+      "do": [{"tap": {"x": 12, "y": 6}}, {"tick": 2}] },
+    { "say": "Food makes your snake longer.", "show": {"x": 10, "y": 6},
+      "before": [{"tap": {"dir": 4}, "by": 2}],
+      "do": [{"tick": 1}, {"show": "seat:1"}, {"tick": 3}] },
+    { "say": "Trick: turn in front of Max. Max crashes into you!",
+      "before": [{"set": {"q": [[], []], "grow": [0, 0], "held": [false, false], "dead": [false, false], "bombs": [], "phase": "play", "t": 0, "body": [[54, 53, 52, 51, 50, 49, 48], [95, 94, 93, 92, 91]], "dir": [2, 2], "turn": [0, 0], "warp": 5, "food": [{"c": 163, "id": 110}, {"c": 153, "id": 111}, {"c": 28, "id": 112}]}}],
+      "do": [{"tap": {"dir": 3}}, {"tick": 9}] },
+    { "say": "After 20 seconds the walls close in. Leave the edge!",
+      "before": [{"set": {"q": [[], []], "grow": [0, 0], "held": [false, false], "dead": [false, false], "bombs": [], "phase": "play", "t": 0, "round": 4, "age": 91, "ring": 0, "hold": 0, "body": [[7, 6, 5, 4, 3], [138, 137, 136, 151, 166]], "dir": [2, 2], "turn": [0, 0], "warp": 6, "food": [{"c": 65, "id": 120}, {"c": 73, "id": 121}, {"c": 94, "id": 122}]}}],
+      "do": [{"tick": 3}, {"tap": {"dir": 3}}, {"tick": 8}] },
+    { "say": "Cheat: snatch half of Max's tail and wear it!",
+      "before": [{"set": {"q": [[], []], "grow": [0, 0], "held": [false, false], "dead": [false, false], "bombs": [], "phase": "play", "t": 0, "age": 108, "ring": 1, "body": [[94, 93, 92, 107, 122], [102, 103, 104, 119, 134, 149, 148, 147, 146]], "dir": [2, 4], "turn": [0, 2], "warp": 7, "food": [{"c": 38, "id": 130}, {"c": 155, "id": 131}, {"c": 55, "id": 132}]}}],
+      "do": [{"cheat": "snatch"}, {"tick": 1}] },
+    { "say": "Head to head, the longer snake wins. Three rounds: you win!",
+      "do": [{"tick": 4}, {"wait": 1500}] }
+  ]
+}

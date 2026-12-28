@@ -1,0 +1,404 @@
+{
+  "foulplay": 1,
+  "note": "Made by the foulplay tool, do not edit. To refresh it: npx foulplay check",
+  "tool": "0.1.0",
+  "owner": "p32929",
+  "license": "MIT",
+  "files": {
+    "LICENSE": { "sha256": "5f73413d9ebe2e3518879623000581867e22dbce4bd7283e6cdda17e2b32e78f", "size": 1062 }
+  },
+  "games": [
+    {
+      "id": "bingo",
+      "name": "Bingo",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "a6149eb9f9699d604e9460a842ed9232f108b65a172e3166b4ca49b387cb4f28", "size": 9464 },
+        "game.json": { "sha256": "ae123dffaa0296f4dcb437046cd232f8e843322c950ef4c06e11e09253f80ac1", "size": 998 },
+        "rules.lua": { "sha256": "6b4332d4bb7a925db2991617f78d755655f8448d8d2ac77e819f5987ea8b9a96", "size": 34541 },
+        "tutorial.json": { "sha256": "1bcfa0d5f030e1e3879f95e3d1a5f233403ff048a9db1c9670eaff313f762403", "size": 2302 }
+      }
+    },
+    {
+      "id": "bluff",
+      "name": "Bluff",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "608e5bcaa2cf4d5e09d0d4c310c0d4b8bc33167c25e4ba04385d56d6d754fc3d", "size": 7157 },
+        "game.json": { "sha256": "8112c7b7d5770582bf39cbaca02dad428180ad5f1e54a81cbc29e51d0546bebe", "size": 929 },
+        "rules.lua": { "sha256": "b03f8892fe6f9b9fcd521d4fe698da54f28f0931a433a0ca6faeb9a9e1e30c32", "size": 46296 },
+        "tutorial.json": { "sha256": "95fb63e49e392ad8e63891d748a826fd4a766d13f5cdf95450bc56a124373835", "size": 1955 }
+      }
+    },
+    {
+      "id": "bomb-maze",
+      "name": "Bomb Maze",
+      "version": "1.0.0",
+      "players": 4,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "5f64b7fcaaf021742dd3697e9c5ac34bbb34f18e550079cce095108e056c503e", "size": 9065 },
+        "game.json": { "sha256": "b3748c03b5abf64174458fbf8de3b036cbf9ff58a96ea9f6003e34ec0be67422", "size": 966 },
+        "rules.lua": { "sha256": "f5db58869eb7e810f8f092c5d17d7f15199c07181ceba91bff9a82bda78e13d2", "size": 59998 },
+        "tutorial.json": { "sha256": "6822fc9b3b41b5bc851b10149ab5c93841f9f66d7a1040a7c9029e1660f179b8", "size": 1676 }
+      }
+    },
+    {
+      "id": "bonk",
+      "name": "Bonk",
+      "version": "1.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "d8f1b3ac06b3002eed1e3b79c80720eacd6e9c1ed1ea40e3eff734f3932db08a", "size": 7515 },
+        "game.json": { "sha256": "dbb6e125421fca6966b9e9c3358790bcf377a0d734ad5b56f2b69e1762f58661", "size": 877 },
+        "rules.lua": { "sha256": "f053306e71bac816547808d15d38402c0f5afce1e5954967e33938c03afe09fc", "size": 31734 },
+        "tutorial.json": { "sha256": "3a7c38337da04cf84d345b17f8f9cc61dd3b1f5f8c14ca09c072e609105ff9b4", "size": 2733 }
+      }
+    },
+    {
+      "id": "boom-deck",
+      "name": "Boom Deck",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "a160a0cc3634f4d96dcada1769095339ec2665496b2169e6e3fb071a9c1ec8c2", "size": 6856 },
+        "game.json": { "sha256": "0422b80e034c0a27b807e5b0dfc194290bcb0ea15aa861b86689ae3c9a16a4da", "size": 1024 },
+        "rules.lua": { "sha256": "b09a3f8015bd45c939f0242068107d94b493d238a8070019d4a90db13a58fce0", "size": 71502 },
+        "tutorial.json": { "sha256": "d1d57fca52b196be83826627f4a309bb6666616ce834988008a223e9c75fcec4", "size": 1745 }
+      }
+    },
+    {
+      "id": "connect-four",
+      "name": "Connect Four",
+      "version": "2.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "25caa4929efe9cfc573ebf3b510863c9bbcfaf9a15aff12406429ce58f20cfda", "size": 5710 },
+        "game.json": { "sha256": "2ba5c43d6a5f051988c0d4b1ae94766825c8d0f89279b176150b547c795edf96", "size": 666 },
+        "rules.lua": { "sha256": "3a036c663cec3c5ab5680b4e07651009d7da03b94e94bf0a8866a168cfc65f99", "size": 22630 },
+        "tutorial.json": { "sha256": "3a926d005213ce6a792c4b799c59a7ff2e655e310024bc0c35b9d5f90cf27b09", "size": 1112 }
+      }
+    },
+    {
+      "id": "dots-and-boxes",
+      "name": "Dots and Boxes",
+      "version": "2.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "d5ac1c9a8d01392f799a17a13c1b4d6c1d695aa8e0d4dca3630ffe0609392dad", "size": 5165 },
+        "game.json": { "sha256": "99b2447acba2fa0eadaf69a09fdd925329bc3c4f77e53300dd98a8b9b2b4ace0", "size": 634 },
+        "rules.lua": { "sha256": "2c6fea8f15550a876bd8d26d6de98e8e51eaaaf940b7ec7ad98d5caea3ef41de", "size": 25511 },
+        "tutorial.json": { "sha256": "ae8c74718b4a2df4d1067699f02d8db9ed10f1d4dc01a9fb335227de1ae986d6", "size": 1405 }
+      }
+    },
+    {
+      "id": "hello-colors",
+      "name": "Hello Colors",
+      "version": "3.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "2ec924d8737971d8254e38f3dc39715c0d45d25ec73d8af23ec9d48b29f28fad", "size": 6131 },
+        "game.json": { "sha256": "bffb88be4ee257cf66e65fd6ad647da0646415c65b69b2d1c701cf3ade676c96", "size": 809 },
+        "rules.lua": { "sha256": "43f64fc195302c19917de9f9dd43476ec51fa323873d76e3eed4af29b21f1002", "size": 26628 },
+        "tutorial.json": { "sha256": "1914c02f0c4f55759a25ef94b1f8ba9917703f9bebcf4d6b7c8fd7a44b4260a8", "size": 1143 }
+      }
+    },
+    {
+      "id": "hot-potato",
+      "name": "Hot Potato",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "0ff5a274ac5a64d554ed98d424379bd4c13ad4c6d086973343259f6641c2f3ec", "size": 7587 },
+        "game.json": { "sha256": "964cc6fb9b81fcf13768c834afda8c7cd9437cc87b05b3ed460f561da1c182cf", "size": 892 },
+        "rules.lua": { "sha256": "69cf78958dd5f88afb83dac35b99566fbbfa18fae26bb08191c074ef113ffa6e", "size": 46539 },
+        "tutorial.json": { "sha256": "1cb56b155c35c581ee7c38a3d8b40d8628a6e5a7fec3f0aadfba3ddee01adb20", "size": 2539 }
+      }
+    },
+    {
+      "id": "last-stick",
+      "name": "Last Stick",
+      "version": "2.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "cd46f51fb410bece956fa66030a1e9a58f03a9b7166c5d0502704ccd3f37fa0a", "size": 6314 },
+        "game.json": { "sha256": "beba50f5d973e2cb87abf955e52ee86362b20263309e8e926da5a3bf4018a5c7", "size": 651 },
+        "rules.lua": { "sha256": "8caec2055d50497074097cfed4125e007e180b0682122d421ba1a499d818ecd1", "size": 21699 },
+        "tutorial.json": { "sha256": "6eb70ddc764b61cb32fc9882ea32736fb422f9417b567fb61ae41a0b52f4fe78", "size": 1149 }
+      }
+    },
+    {
+      "id": "liars-dice",
+      "name": "Liar's Dice",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "6e61019cbee2eaa9e7c9c7b84d15706d861ce4a020b8ce868e603951734d7d75", "size": 8910 },
+        "game.json": { "sha256": "a5464f834fbe5b370ca332c206b06de60eed2141de0f4f63d3a835a5227aea6f", "size": 989 },
+        "rules.lua": { "sha256": "ce4fd13d5cb349b2afdcff3311d7b9452e97aae01aa973883cd01791338f5deb", "size": 42627 },
+        "tutorial.json": { "sha256": "bdb1376f731bd301c5913f8647d96c9cd6f98f9f32eb4312ba9f6d2c302d7429", "size": 1917 }
+      }
+    },
+    {
+      "id": "lights-out",
+      "name": "Lights Out",
+      "version": "2.0.0",
+      "players": 1,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "d17e7ebc243c2feda594af9c10a0c3b9cfaf97a7b134b2db587dce5cad532a4f", "size": 4426 },
+        "game.json": { "sha256": "8c6aaffd5266e417e16c5c78e4912ca42a30158e4c5378236d55b1000a8cf4bb", "size": 831 },
+        "rules.lua": { "sha256": "205c9740f8cfd60231cf9550760329581f151722ffab66a06d424d8b0d615b8c", "size": 21071 },
+        "tutorial.json": { "sha256": "2051e74fae3c5368392c49fe83d76eb9b7e1333547c3c3a75fd76ab5e85c97c8", "size": 1724 }
+      }
+    },
+    {
+      "id": "ludo",
+      "name": "Ludo",
+      "version": "1.0.0",
+      "players": 4,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "9ece2e58ac1287c9a3420fa6c056a80dcb900986897724ec9b721cb264fb59bb", "size": 5470 },
+        "game.json": { "sha256": "7dde531e66cb00d0c1a10b9dcbf7548c57f5e21e5b9ddb8f061457662bdc9627", "size": 1018 },
+        "rules.lua": { "sha256": "0d202b0e372dd603d2b074776964c07996be6948ab21bcddc6ecf30f3a06537f", "size": 47435 },
+        "tutorial.json": { "sha256": "670f454442e81e049143a3c0b0ccbb001684cb77a9947c98f7ba8cc0f1f97901", "size": 1510 }
+      }
+    },
+    {
+      "id": "memory-match",
+      "name": "Memory Match",
+      "version": "3.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "f5ea88e176916bc58e36d931c82a00b642053ca93fd2056df41afd3bcc5f62d8", "size": 6031 },
+        "game.json": { "sha256": "f194325bcfdab725f8752e061af03fae4a212abc89e22d25ba05bb258154eda7", "size": 772 },
+        "rules.lua": { "sha256": "e798bd888c4a71f780cdb83ec13b6037f658b790263237b1c600da27060758ef", "size": 28198 },
+        "tutorial.json": { "sha256": "9e966dc2cb9cabde0176a1186ec4480397f3cc27ba71e5e3d176873f62aebefa", "size": 1518 }
+      }
+    },
+    {
+      "id": "musical-chairs",
+      "name": "Musical Chairs",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "1196e88b748352df72c1a655f8ba2dc50169a5850c6cf5f5a4e7f2e1d904dd51", "size": 6843 },
+        "game.json": { "sha256": "2c5b9b5cb0b387f97b4386f6dc97b42b8ab82c52b9c968aefdfb18f060ecf8af", "size": 753 },
+        "rules.lua": { "sha256": "73b9aa19f7815ebe32b11ca12089755c5d9f85206e2d0e36e19bc2ef09959c08", "size": 39165 },
+        "tutorial.json": { "sha256": "abd8d020377d3e116b4c8fe0672d9282b1666b140d0834b42fb6554d3f384af9", "size": 1525 }
+      }
+    },
+    {
+      "id": "old-maid",
+      "name": "Old Maid",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "f6f349c17e715db22afb9696d92f0085f3ed2a056206287717647be0af194759", "size": 6422 },
+        "game.json": { "sha256": "4d75fd42bcc9a31e726fbb0e69276781e2078bc01584c366a8edc915c6937338", "size": 1002 },
+        "rules.lua": { "sha256": "053db869be0a74c6302bcdcebca753b05f1f07f0e38adac68b9ea11e90f04666", "size": 38679 },
+        "tutorial.json": { "sha256": "290256383e10982f84d54a62ff434c71ca0a547e5ed137729635d26fc1df843a", "size": 1270 }
+      }
+    },
+    {
+      "id": "one-left",
+      "name": "One Left",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "77ed80b178ba8bf57fc7d4a15867b1d43de00310a412c8ceb5b67cc538154e3e", "size": 9952 },
+        "game.json": { "sha256": "7c8fce4d255f212ada29f772a7f6d46858815f1253135247fb6caecbdea933b8", "size": 916 },
+        "rules.lua": { "sha256": "f303925a7ac322afafa071dbe3546935cce462e7e4386a7d25f029357633a74e", "size": 45864 },
+        "tutorial.json": { "sha256": "229822a9170196983f6c79e162d8d23f2e566c5d979a418b80598c4ac798483c", "size": 1864 }
+      }
+    },
+    {
+      "id": "paint-war",
+      "name": "Paint War",
+      "version": "1.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "ade2ef6e07e73008b25779f9c880133bf40c7f3ca35573e2ff7cfe039ebe38a9", "size": 8733 },
+        "game.json": { "sha256": "944468f8316adf2989cc59bc300b7d7aaaee230ec59173b7633f27292bc953e1", "size": 984 },
+        "rules.lua": { "sha256": "d35fc1ca6e0fb5e8983eee149ebe86798c0878dfc01505d460e2c31e95808324", "size": 46792 },
+        "tutorial.json": { "sha256": "7f95a19027b01de1d77153053b488ddcc5404bb74cdd854cfb04360a6e732e1a", "size": 3328 }
+      }
+    },
+    {
+      "id": "red-light",
+      "name": "Red Light, Green Light",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "bae2bb501b44b2a31dcedbb9a0a3e7b3183f097637e0be048cef4abf36647ff0", "size": 7111 },
+        "game.json": { "sha256": "e989f35b83a0d414b5a4c90825b7272769c5717f2cf991b673e78710902888ed", "size": 702 },
+        "rules.lua": { "sha256": "df6e209bc14251ed1238145e98ae76d43f58dcf8377120d94a8d02cf283abdad", "size": 38504 },
+        "tutorial.json": { "sha256": "81437729fac25c94b06bbedb0bc15eea21cb50207ed23402c729b082bdc6b2c5", "size": 1616 }
+      }
+    },
+    {
+      "id": "reversi",
+      "name": "Reversi",
+      "version": "2.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "cb773f52cc49d33f8176a07a3b6f9abf96c8d9f4185da179de1b94da2fcd118f", "size": 5614 },
+        "game.json": { "sha256": "19e5eb5e0acf5ebd0b6ef965f5e81c81b020ffdb97f7532deb5c0cbaed9b2147", "size": 743 },
+        "rules.lua": { "sha256": "a98aa69d36c6f090aff346028617750f73093a5d80aa0bfb8d3b3e851a1297ce", "size": 28186 },
+        "tutorial.json": { "sha256": "1d3918e961e7a78eddc1a27e65ebdd585222bf0da0c32f56574d3538e6f5516e", "size": 1439 }
+      }
+    },
+    {
+      "id": "rock-paper-scissors",
+      "name": "Rock Paper Scissors",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "ef8206e387575d02e00f7f92879741ade6787db982260bac1b342caacd78be7c", "size": 5249 },
+        "game.json": { "sha256": "e044cd433c5afc5745fbd1d13ef00536e12c99bb1d5c637ca6eaf39642ea3690", "size": 899 },
+        "rules.lua": { "sha256": "733e0ed0b98c4f94695f817c293deb783f5cbc50eaa261228fb474113b3a0608", "size": 32452 },
+        "tutorial.json": { "sha256": "b3bae3fd38a0800c3779acc1b30a6aacc21e0a4d534f598cd85b92993f8b5f6c", "size": 1746 }
+      }
+    },
+    {
+      "id": "sea-battle",
+      "name": "Sea Battle",
+      "version": "1.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "ba508d1994aea28f9a10b341ad047ab54746cc7a9152a59d704e8190eaca5323", "size": 18233 },
+        "game.json": { "sha256": "36d2ed8f6084f6f38b49ac807a8cae376e70b3e57b90a5901912aee8a99ce456", "size": 832 },
+        "rules.lua": { "sha256": "1ff65bd8ccdc98f1e86ce1de19001bb8e7ca64a05ebb7ad4dd4fda90e802a671", "size": 41599 },
+        "tutorial.json": { "sha256": "62ef52651f39dd9583fb2db19a27aebf58efa18ab18e1403c315644b2c927205", "size": 1999 }
+      }
+    },
+    {
+      "id": "slap",
+      "name": "Slap",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "51d3b37504d1da5c646add1ef52046e7890d6b2b8d202c189dd30bfaba9bd4b2", "size": 12852 },
+        "game.json": { "sha256": "06b3d47c5cfb322e2b834c3fe44a063e7b3572786bca93d60e4eb31ee8931767", "size": 912 },
+        "rules.lua": { "sha256": "38aaceaa8f2f3e0f3fb2ed3aee0a2800ae97a6eb4d5e459d15fe8d7ef6c0fea6", "size": 46468 },
+        "tutorial.json": { "sha256": "0eb2c2d90d1766c5d1197eae624dfaf12f124a4d24a471cd883af3a305069991", "size": 2580 }
+      }
+    },
+    {
+      "id": "snake-duel",
+      "name": "Snake Duel",
+      "version": "1.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "348cdf07a17639af1b0ffb72c3ce2432563cf325d4cd78ca244220983cd1efd0", "size": 5951 },
+        "game.json": { "sha256": "7f9f8c771dbf0a2cd4cda3f351a52c268ffaf08a544ef360816d26ded4bc3819", "size": 859 },
+        "rules.lua": { "sha256": "e12f285569def4def8ab799ea9f07582899dab088abe9fd2ad7bb34aeeb779ce", "size": 34650 },
+        "tutorial.json": { "sha256": "41e86cc62d37306aa7b70f2489691c30a83b54ef135549a5364d2feadf87dc76", "size": 2316 }
+      }
+    },
+    {
+      "id": "snakes-and-ladders",
+      "name": "Snakes and Ladders",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "390bb931c271ba0b7321bca8d0050f93b0c8e40952919f83e9384b246f3fbe33", "size": 14637 },
+        "game.json": { "sha256": "4f79ccc48f6a5cf1787947f2c615fb72caf9b32a9061a549b7f1a2fb7dd33348", "size": 948 },
+        "rules.lua": { "sha256": "8fc9d4c4b8b4521616b6cf59735ed2d6eb1be03b8a6077a33e1094372ef40709", "size": 57545 },
+        "tutorial.json": { "sha256": "3a84b4a04643c93c7818ab9fd937af9b65b90aac37d296e3536e128b20ee9b07", "size": 1497 }
+      }
+    },
+    {
+      "id": "sumo",
+      "name": "Sumo",
+      "version": "1.0.0",
+      "players": 6,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "988236adf3ed8caba6bc020249c1bbf9cf37c6dd3f6f2127ee7d52d9c3e98297", "size": 13929 },
+        "game.json": { "sha256": "065b740e35a0cf4bf411bc243000757edf37ea0743c568470096b6a080e9b454", "size": 935 },
+        "rules.lua": { "sha256": "f6ee1792c498aeefdd6dd15af0f06ce5da729fd45e3f31419a76a6e6772da7f0", "size": 49612 },
+        "tutorial.json": { "sha256": "b17e1d26baf41aecc412ae98cd24801ad401736fa6aeda1db584e111c2995c61", "size": 3162 }
+      }
+    },
+    {
+      "id": "tank-duel",
+      "name": "Tank Duel",
+      "version": "1.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "825c17d6bbb867fd7d9cd3bc97e20005f339bfdca8299c5d32a52cd45add8bd6", "size": 9371 },
+        "game.json": { "sha256": "8a630907adc2fe62992785175e4eddb8b0566c02d6dae1f36b1be384dfe7a9e2", "size": 990 },
+        "rules.lua": { "sha256": "f2834f66671ecbf9c3ed6fb37f8d7c27a03994698c21be97124ab1a495bb676d", "size": 46919 },
+        "tutorial.json": { "sha256": "8d97425109f54448d286c32700f59093713d00206819afb08a34d787c3343f9c", "size": 1671 }
+      }
+    },
+    {
+      "id": "tic-tac-toe",
+      "name": "Tic Tac Toe",
+      "version": "2.0.0",
+      "players": 2,
+      "ok": true,
+      "problems": [],
+      "files": {
+        "cheats.json": { "sha256": "060f216f2e5a0c9053ab4800219951ac94016e833464b8770cda58cffa271249", "size": 4323 },
+        "game.json": { "sha256": "7cfb7eed76adc26fa9c8ca42bc7c42f798f1213a16f6f6f9bca8699d836454a8", "size": 702 },
+        "rules.lua": { "sha256": "c0b0a8d4476238a53bd09c587d927a01618ce2622c556c4d594f850d254ddffe", "size": 23010 },
+        "tutorial.json": { "sha256": "7c705b50f0b3200eaff3aa52e8ed7910d9e697bf05568a41086a1122e3795425", "size": 1023 }
+      }
+    }
+  ]
+}

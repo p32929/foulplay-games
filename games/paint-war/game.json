@@ -1,0 +1,24 @@
+{
+  "name": "Paint War",
+  "description": "LIVE: run, paint the floor, own the most of it",
+  "players": 2,
+  "budget": 100,
+  "color": "#FF6B9D",
+  "icon": "paint",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Own more of the floor than the other player when time is up.",
+    "steps": [
+      "Both play at the same time. Tap a tile: your painter runs there and paints the way.",
+      "You can paint over the other colour too.",
+      "Run in a loop back to your own paint. The inside fills with your colour, unless the other painter is in it.",
+      "Your paint runs out. Run over your own colour to fill it up.",
+      "In the last 10 seconds both run twice as fast and never run out of paint."
+    ],
+    "win": "After 75 seconds the most tiles win. The same number is a draw.",
+    "tips": [
+      "Your painter runs sideways first, then up or down. Tap a far corner, then tap home, and you have a loop.",
+      "The wall does not close a loop. Only paint does."
+    ]
+  }
+}

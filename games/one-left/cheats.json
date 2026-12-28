@@ -1,0 +1,78 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "paint": {
+      "how": "Tap the cheat, then a colour. That colour counts now, until somebody plays another one. You can do it at any time, even when it is not your turn. Everybody sees it.",
+      "tip": "Use it when nothing in your hand fits. Take the colour you have most of.",
+      "scenes": [
+        {"say": "A red 5 is on top. None of your cards fits!", "before": [{"tap": {"deal": true}}, {"tick": 2}, {"set": {"turn": 1, "turns": 10, "color": 1, "kind": 5, "hands": [[29, 39, 83], [3, 61, 89]], "deck": [4, 103, 48, 18, 25, 96, 57, 102, 41, 19, 32, 14, 77, 45, 2, 16, 31, 104, 50, 100, 80, 72, 84, 55, 66, 30, 13, 101, 35, 17, 68, 76, 79, 94, 97, 85, 86, 11, 15, 52, 90, 46, 22, 64, 53, 23, 21, 44, 5, 67, 92, 81, 43, 99, 56, 73, 59, 37, 82, 26, 98, 70, 8, 58, 74, 33, 12, 47, 38, 60, 34, 91, 51, 88, 78, 75, 71, 40, 27, 24, 69, 36, 6, 10, 54, 28, 65, 1, 62], "pile": [63, 42, 87, 49, 93, 95, 7, 20, 9], "look": [3, 2, 4, 3, 4, 4, 1, 1, 1], "risk": [false, false], "log": [], "dir": 1}}, {"wait": 1200}], "show": {"x": 6.45, "y": 3.5, "w": 3.8, "h": 5.2}},
+        {"say": "Tap Paint, then blue.", "do": [{"cheat": "paint", "tap": {"color": 2}}, {"wait": 1200}]},
+        {"say": "Now blue counts. Both your blue cards fit!", "show": [{"sprite": "c29"}, {"sprite": "c39"}]},
+        {"say": "Play one. You did not have to draw a card.", "do": [{"tap": {"card": 39}}, {"wait": 1100}]}
+      ]
+    },
+    "mirror": {
+      "how": "Tap it once. The next bad thing done to you hits the other player instead: a +2 or +4, Slip, Spy, Rain or a catch. It stays until then. Only you see the shield. It does not stop Swap.",
+      "tip": "Use it early. It waits for you, and nobody knows you have it.",
+      "scenes": [
+        {"say": "It is Max's turn. A +2 would give you two cards.", "before": [{"tap": {"deal": true}}, {"tick": 2}, {"set": {"turn": 2, "turns": 10, "color": 1, "kind": 5, "hands": [[29, 39, 83], [23, 61, 89]], "deck": [62, 35, 86, 42, 28, 54, 58, 12, 17, 52, 10, 45, 47, 14, 2, 71, 22, 66, 51, 26, 37, 21, 19, 70, 67, 76, 78, 101, 4, 15, 44, 27, 94, 59, 36, 85, 88, 80, 84, 104, 8, 92, 48, 103, 100, 56, 57, 77, 5, 95, 73, 79, 99, 38, 102, 41, 81, 63, 98, 69, 7, 3, 16, 33, 55, 25, 20, 32, 24, 93, 68, 53, 60, 96, 1, 31, 13, 82, 30, 97, 11, 6, 40, 43, 74, 64, 65, 75, 49], "pile": [50, 72, 87, 91, 18, 46, 34, 90, 9], "look": [3, 3, 4, 4, 1, 2, 2, 4, 1], "risk": [false, false], "log": [], "dir": 1}}, {"wait": 1200}], "show": "seat:2"},
+        {"say": "Tap Mirror. The shield down here is only for you.", "do": [{"cheat": "mirror"}, {"show": "banner"}, {"wait": 1200}]},
+        {"say": "Max plays a +2 on you. It bounces back!", "do": [{"tap": {"card": 23}, "by": 2}, {"wait": 2200}]},
+        {"say": "Max has the two cards, and it is your turn.", "show": "seat:2"}
+      ]
+    },
+    "slip": {
+      "how": "Tap the cheat, then a player. The card you need least goes from your hand into theirs. The game picks it, mostly one that does not fit now. You can't give away your last card. Everybody sees that it was you.",
+      "tip": "Use it on the player with the fewest cards. You can do it at any time.",
+      "scenes": [
+        {"say": "Red counts. Your green 8 does not fit.", "before": [{"tap": {"deal": true}}, {"tick": 2}, {"set": {"turn": 1, "turns": 10, "color": 1, "kind": 5, "hands": [[3, 13, 17, 87], [61, 89]], "deck": [4, 103, 48, 20, 27, 96, 57, 102, 41, 21, 33, 15, 77, 45, 2, 18, 32, 104, 50, 100, 80, 72, 83, 55, 66, 31, 14, 101, 36, 19, 68, 76, 79, 94, 97, 84, 85, 11, 16, 52, 90, 46, 24, 64, 53, 25, 23, 44, 5, 67, 92, 81, 43, 99, 56, 73, 59, 38, 82, 28, 98, 70, 8, 58, 74, 34, 12, 47, 39, 60, 35, 91, 51, 88, 78, 75, 71, 40, 29, 26, 69, 37, 6, 10, 54, 30, 65, 1, 62], "pile": [63, 42, 86, 49, 93, 95, 7, 22, 9], "look": [3, 2, 4, 3, 4, 4, 1, 1, 1], "risk": [false, false], "log": [], "dir": 1}}, {"wait": 1200}], "show": {"sprite": "c87"}},
+        {"say": "Tap Slip, then Max.", "do": [{"cheat": "slip", "tap": {"seat": 2}}, {"wait": 1400}]},
+        {"say": "Max has the green 8 now: one card more for Max.", "show": "seat:2"},
+        {"say": "All the cards you have left fit. Play one!", "do": [{"tap": {"card": 13}}, {"wait": 1100}]}
+      ]
+    },
+    "spy": {
+      "how": "Tap the cheat, then a player. All cards of that player lie open, only for you. Tap one: it is yours, and that player gets the card you need least. It closes by itself after two rounds. They see that you spy.",
+      "tip": "Take a +4, a +2 or a wild card.",
+      "scenes": [
+        {"say": "What does Max have? You can't see it.", "before": [{"tap": {"deal": true}}, {"tick": 2}, {"set": {"turn": 1, "turns": 10, "color": 1, "kind": 5, "hands": [[3, 13, 17, 87], [23, 61, 89]], "deck": [36, 53, 16, 20, 27, 102, 26, 80, 28, 12, 45, 56, 82, 40, 2, 18, 33, 66, 51, 55, 43, 79, 94, 68, 37, 72, 71, 101, 88, 19, 65, 25, 93, 4, 38, 84, 97, 57, 24, 104, 31, 48, 30, 103, 100, 14, 6, 76, 11, 95, 78, 49, 99, 46, 74, 52, 81, 73, 41, 98, 69, 8, 39, 32, 63, 85, 47, 70, 90, 35, 92, 15, 67, 1, 54, 59, 58, 50, 75, 83, 86, 21, 10, 29, 44, 5, 34, 62], "pile": [60, 42, 96, 64, 91, 77, 7, 22, 9], "look": [3, 2, 4, 3, 4, 4, 1, 1, 1], "risk": [false, false], "log": [], "dir": 1}}, {"wait": 1200}], "show": "seat:2"},
+        {"say": "Tap Spy, then Max. Now you see the cards!", "do": [{"cheat": "spy", "tap": {"seat": 2}}, {"wait": 1500}]},
+        {"say": "Take the +2. Max gets your green 8 for it.", "do": [{"tap": {"take": 23}}, {"wait": 1500}]},
+        {"say": "Now play it: two more cards for Max!", "do": [{"tap": {"card": 23}}, {"wait": 1800}]}
+      ]
+    },
+    "sneak": {
+      "how": "Tap the cheat, then one of your cards. It goes on the pile, even if it does not fit and it is not your turn. Its colour and number count now. Not for a wild card or your last card. Everybody sees it.",
+      "tip": "Use it in the turn of another player: you lose a card and spoil their plan.",
+      "scenes": [
+        {"say": "It is Max's turn, on red. Your green 8 does not fit.", "before": [{"tap": {"deal": true}}, {"tick": 2}, {"set": {"turn": 2, "turns": 10, "color": 1, "kind": 5, "hands": [[29, 39, 87], [3, 61, 17]], "deck": [35, 54, 15, 19, 25, 102, 24, 81, 26, 12, 45, 57, 83, 40, 2, 16, 32, 67, 52, 56, 43, 80, 94, 69, 36, 73, 72, 101, 89, 18, 66, 23, 93, 4, 37, 85, 97, 58, 22, 104, 30, 48, 28, 103, 100, 13, 6, 77, 11, 95, 79, 50, 99, 46, 75, 53, 82, 74, 41, 98, 70, 8, 38, 31, 64, 86, 47, 71, 90, 34, 92, 14, 68, 1, 55, 60, 59, 51, 76, 84, 88, 20, 10, 27, 44, 5, 33, 63, 49], "pile": [62, 42, 96, 65, 91, 78, 7, 21, 9], "look": [3, 2, 4, 3, 4, 4, 1, 1, 1], "risk": [false, false], "log": [], "dir": 1}}, {"wait": 1200}], "show": {"sprite": "c87"}},
+        {"say": "Tap Sneak, then the green 8.", "do": [{"cheat": "sneak", "tap": {"card": 87}}, {"wait": 1200}]},
+        {"say": "It is gone, and now green counts.", "show": {"x": 6.45, "y": 3.5, "w": 3.8, "h": 5.2}},
+        {"say": "Max has no green and must draw a card.", "do": [{"tap": {"draw": true}, "by": 2}, {"show": "seat:2"}, {"wait": 1100}]}
+      ]
+    },
+    "rain": {
+      "players": 3,
+      "names": ["Max", "Zoe"],
+      "how": "Tap it once. Every other player draws one card. You draw none. You can do it at any time, even when it is not your turn. Everybody sees it.",
+      "tip": "Best when somebody has only one card left. With many players it hits all of them.",
+      "scenes": [
+        {"say": "Max has only one card left and could win now!", "before": [{"tap": {"deal": true}}, {"tick": 2}, {"set": {"turn": 2, "turns": 10, "color": 1, "kind": 5, "hands": [[29, 39, 83], [3], [61, 89, 25]], "deck": [63, 36, 87, 43, 30, 55, 59, 13, 18, 53, 11, 46, 48, 15, 2, 72, 23, 67, 37, 27, 38, 22, 20, 71, 68, 77, 79, 101, 5, 16, 45, 28, 94, 60, 90, 86, 97, 81, 85, 104, 10, 93, 50, 103, 100, 57, 58, 78, 6, 95, 74, 80, 99, 40, 102, 42, 82, 64, 98, 70, 8, 4, 17, 34, 56, 26, 21, 33, 24, 52, 69, 54, 62, 96, 1, 32, 14, 84, 31, 12, 7, 41, 44, 76, 65, 66, 75, 49], "pile": [51, 73, 88, 92, 19, 47, 35, 91, 9], "look": [3, 4, 4, 4, 1, 2, 2, 4, 1], "risk": [false, false, false], "log": [], "dir": 1}}, {"wait": 1200}], "show": "seat:2"},
+        {"say": "Tap Rain.", "do": [{"cheat": "rain"}, {"wait": 1400}]},
+        {"say": "Max and Zoe drew a card. You did not.", "show": ["seat:2", "seat:3"]},
+        {"say": "Max plays one, but that is not the end any more.", "do": [{"tap": {"card": 3}, "by": 2}, {"tap": {"one": true}, "by": 2}, {"show": "seat:2"}, {"wait": 1000}]}
+      ]
+    },
+    "swap": {
+      "how": "Tap the cheat, then a player. You get all the cards of that player, and that player gets all of yours. No mirror can stop it. Everybody sees it.",
+      "tip": "Take the player with the fewest cards, when you have many.",
+      "scenes": [
+        {"say": "You have 7 cards. Max has only 2.", "before": [{"tap": {"deal": true}}, {"tick": 2}, {"set": {"turn": 1, "turns": 10, "color": 1, "kind": 5, "hands": [[29, 39, 83, 87, 51, 65, 73], [3, 17]], "deck": [62, 36, 88, 43, 30, 55, 59, 13, 19, 53, 11, 46, 48, 15, 2, 72, 24, 67, 37, 27, 38, 23, 21, 71, 68, 77, 79, 101, 5, 16, 45, 28, 94, 60, 90, 86, 97, 81, 85, 104, 10, 93, 49, 103, 100, 57, 58, 78, 6, 95, 75, 80, 99, 40, 102, 42, 82, 63, 98, 70, 8, 4, 18, 34, 56, 26, 22, 33, 25, 52, 69, 54, 61, 96, 1, 32, 14, 84, 31, 12, 7, 41, 44, 76, 64, 66], "pile": [50, 74, 89, 92, 20, 47, 35, 91, 9], "look": [3, 4, 4, 4, 1, 2, 2, 4, 1], "risk": [false, false], "log": [], "dir": 1}}, {"wait": 1200}], "show": "seat:2"},
+        {"say": "Your super is full. Tap Swap, then Max.", "do": [{"cheat": "swap", "tap": {"seat": 2}}, {"wait": 1700}]},
+        {"say": "Now you have 2 cards, and Max has 7.", "show": ["seat:2", {"x": 6.5, "y": 11, "w": 11, "h": 4.6}]},
+        {"say": "Play one, and only one card is left. You nearly win!", "do": [{"tap": {"card": 17}}, {"wait": 300}, {"tap": {"one": true}}, {"wait": 900}]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Reversi",
+  "description": "Trap discs to flip them. Paint bombs and mutiny",
+  "players": 2,
+  "budget": 100,
+  "color": "#FFD93D",
+  "icon": "flip",
+  "version": "2.0.0",
+  "how": {
+    "goal": "Have more discs of your colour at the end.",
+    "steps": [
+      "You take turns. Tap one of the marked places to put a disc there.",
+      "All discs of the other player that are trapped between two of yours turn into your colour.",
+      "You can only play where you trap at least one disc.",
+      "No place for you? Your turn is skipped."
+    ],
+    "win": "When nobody can play any more, the most discs win. The same number is a draw.",
+    "tips": [
+      "Take the corners. A disc in a corner cannot be trapped."
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    {"say": "Be the first to get rid of all your cards.", "show": {"x": 6.5, "y": 11, "w": 9, "h": 4.4}, "before": [{"tap": {"deal": true}}, {"tick": 2}, {"set": {"turn": 1, "turns": 10, "color": 1, "kind": 4, "hands": [[13, 33, 71], [5, 61, 85]], "deck": [1, 2, 4, 6, 8, 10, 12, 16, 18, 20, 22, 24, 27, 29, 31, 34, 36, 38, 40, 42, 44, 46, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 62, 63, 64, 65, 66, 67, 68, 69, 70, 72, 73, 74, 75, 76, 78, 79, 80, 81, 82, 84, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 77, 3, 87, 83, 15, 25], "pile": [9, 11, 14, 17, 19, 21, 23, 26, 28, 30, 32, 35, 37, 39, 41, 43, 45, 47, 7], "look": [1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]}}, {"wait": 1500}]},
+    {"say": "Play a card with the same colour or the same number.", "do": [{"tap": {"card": 13}}, {"wait": 900}]},
+    {"say": "Nothing fits now? Tap the deck to draw a card.", "before": [{"tap": {"card": 85}, "by": 2}, {"wait": 1000}], "do": [{"tap": {"draw": true}}, {"wait": 900}]},
+    {"say": "Max forgot to say ONE LEFT. Tap Max: CATCH!", "do": [{"tap": {"card": 61}, "by": 2}, {"show": "seat:2"}, {"wait": 900}, {"tap": {"catch": 2}}, {"wait": 1000}]},
+    {"say": "Trick: +2. Max takes two cards and misses a turn.", "do": [{"tap": {"card": 71}}, {"wait": 1000}]},
+    {"say": "Nothing fits? Cheat: PAINT makes it your colour.", "do": [{"cheat": "paint", "tap": {"color": 2}}, {"wait": 800}]},
+    {"say": "One card left? Tap ONE LEFT, or Max catches you!", "do": [{"tap": {"card": 33}}, {"wait": 200}, {"tap": {"one": true}}, {"wait": 600}]},
+    {"say": "Max only draws. Your last card fits: you win!", "do": [{"tap": {"draw": true}, "by": 2}, {"wait": 600}, {"show": {"x": 6.45, "y": 3.5, "w": 4.4, "h": 5.8}}, {"tap": {"card": 25}}, {"wait": 1500}]}
+  ]
+}

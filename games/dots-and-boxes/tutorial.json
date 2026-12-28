@@ -1,0 +1,13 @@
+{
+  "players": 2, "names": ["Max"],
+  "scenes": [
+    {"say": "Four lines make a box. Get the most boxes.", "show": {"x": 4, "y": 4, "w": 2, "h": 2}},
+    {"say": "Tap between two dots to draw a line. Then Max draws.", "do": [{"tap": {"kind": "h", "i": 6}}, {"tap": {"kind": "v", "i": 9}, "by": 2}]},
+    {"say": "Later: Max draws the third side of this box.", "before": [{"set": {"h": [1, 2, 2, 1, 2, 1, 2, 2, 1, 2, 1, 2, 2, 1, 2, 1, 0, 0, 0, 0], "v": [1, 2, 1, 2, 2, 2, 1, 2, 1, 1, 1, 2, 2, 1, 2, 0, 0, 0, 0, 2], "boxes": [2, 2, 1, 2, 2, 1, 1, 2, 2, 2, 1, 2, 0, 0, 0, 0], "turn": 1}}, {"tap": {"kind": "v", "i": 16}}], "do": [{"tap": {"kind": "h", "i": 17}, "by": 2}, {"show": {"x": 2, "y": 8, "w": 1.2, "h": 1.2}}]},
+    {"say": "Draw the last side, and the box is yours!", "do": [{"tap": {"kind": "v", "i": 17}}]},
+    {"say": "You closed a box, so you go again.", "do": [{"tap": {"kind": "h", "i": 19}}]},
+    {"say": "Trick: never draw a third side. Now Max must!", "do": [{"tap": {"kind": "h", "i": 18}, "by": 2}, {"show": {"x": 4, "y": 8, "w": 1.2, "h": 1.2}}]},
+    {"say": "Cheat: a thief steals a box from Max.", "show": ["seat:1", "seat:2"], "do": [{"cheat": "thief", "tap": {"box": 10}}, {"wait": 900}]},
+    {"say": "Close one, go again: three boxes. You win!", "do": [{"tap": {"kind": "v", "i": 18}}, {"tap": {"kind": "v", "i": 19}}, {"tap": {"kind": "h", "i": 20}}, {"wait": 2200}]}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Rock Paper Scissors",
+  "description": "LIVE: pick a hand, and all hands show at once. Lose and you lose a heart",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#4FC3F7",
+  "icon": "hand",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Be the last one with hearts.",
+    "steps": [
+      "Every round you play against one other player. You see them at the top.",
+      "Tap rock, paper or scissors before SHOOT. Until then you can change it.",
+      "Rock breaks scissors, scissors cut paper, paper wraps rock. The loser loses a heart.",
+      "You tap nothing? Then you play the same hand again."
+    ],
+    "win": "The last player with hearts wins. With the same hands nobody loses a heart.",
+    "tips": [
+      "No hearts left? You go on playing as a ghost, for fun and for cheat coins.",
+      "Nobody left to play against? Then the robot plays you."
+    ]
+  }
+}

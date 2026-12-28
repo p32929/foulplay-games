@@ -1,0 +1,77 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "burn": {
+      "how": "Tap it once while somebody else has the bomb. It blows up 4 seconds earlier. If less time was left, it blows up at once. Everybody sees the flames.",
+      "tip": "Use it right after you throw the bomb to somebody.",
+      "scenes": [
+        {"say": "Max has the bomb, and still has time to throw it.", "before": [{"tick": 6}, {"set": {"t": 100, "made": 3, "last": 2, "wait": 20, "bombs": [{"id": 3, "from": 0, "at": 2, "fly": 0, "need": 2, "age": 33, "sent": 0, "fuse": 27, "swell": 0, "fake": 0, "stuck": false, "party": false}], "want": [1, 3], "q": [20, 20], "free": [0, 0]}}], "show": {"sprite": "b3"}, "do": [{"tick": 5}]},
+        {"say": "Tap Burn. 4 seconds of the fuse are gone!", "do": [{"cheat": "burn"}, {"tick": 3}]},
+        {"say": "Boom! Max was too slow and loses a life.", "do": [{"tick": 4}, {"show": "seat:2"}, {"tick": 10}]}
+      ]
+    },
+    "glue": {
+      "how": "Tap the cheat, then a player. The bomb sticks to their hands: they have to match 3 more signs before they can throw it. No bomb there? Then the next one they get sticks. Everybody sees it.",
+      "tip": "Use it on the player who has the bomb, when it already looks red.",
+      "scenes": [
+        {"say": "Max has the bomb and is almost ready to throw it.", "before": [{"tick": 6}, {"set": {"t": 100, "made": 3, "last": 2, "wait": 20, "bombs": [{"id": 3, "from": 0, "at": 2, "fly": 0, "need": 1, "age": 40, "sent": 0, "fuse": 21, "swell": 0, "fake": 0, "stuck": false, "party": false}], "want": [1, 3], "q": [20, 20], "free": [0, 0]}}], "show": {"sprite": "b3"}, "do": [{"tick": 4}]},
+        {"say": "Tap Glue, then Max. The bomb sticks!", "do": [{"cheat": "glue", "tap": {"seat": 2}}, {"tick": 5}]},
+        {"say": "Max has to match 3 more signs. That takes too long.", "show": {"sprite": "b3"}, "do": [{"tick": 6}]},
+        {"say": "Boom! Max loses a life.", "do": [{"tick": 8}, {"show": "seat:2"}, {"tick": 6}]}
+      ]
+    },
+    "mirror": {
+      "how": "Tap it once. The next bomb somebody throws at you flies straight back to them. It waits until that happens. Only you see the blue sign. It does not stop a new bomb that falls from above.",
+      "tip": "Use it early: it waits for the next bomb, even after a blast.",
+      "scenes": [
+        {"say": "Max can throw now, and only at you.", "before": [{"tick": 6}, {"set": {"t": 100, "made": 3, "last": 2, "wait": 20, "bombs": [{"id": 3, "from": 0, "at": 2, "fly": 0, "need": 0, "age": 42, "sent": 0, "fuse": 27, "swell": 0, "fake": 0, "stuck": false, "party": false}], "want": [1, 3], "q": [20, 20], "free": [0, 0]}}], "show": {"sprite": "b3"}, "do": [{"tick": 3}]},
+        {"say": "Tap Mirror. Only you see the blue sign.", "do": [{"cheat": "mirror"}, {"tick": 3}]},
+        {"say": "Max throws the bomb. It flies right back!", "do": [{"tap": {"to": 1, "bomb": 3}, "by": 2}, {"tick": 9}]},
+        {"say": "Boom! It goes off in Max's own hands.", "do": [{"tick": 14}]}
+      ]
+    },
+    "jumble": {
+      "how": "Tap the cheat, then a player. The four buttons of that player change places again and again, until they throw a bomb. Everybody sees the purple sign.",
+      "tip": "Use it on the player who has the bomb. A wrong button locks the buttons for a moment.",
+      "scenes": [
+        {"say": "Max has the bomb and has to match two signs.", "before": [{"tick": 6}, {"set": {"t": 100, "made": 3, "last": 2, "wait": 20, "bombs": [{"id": 3, "from": 0, "at": 2, "fly": 0, "need": 2, "age": 40, "sent": 0, "fuse": 20, "swell": 0, "fake": 0, "stuck": false, "party": false}], "want": [1, 3], "q": [20, 20], "free": [0, 0]}}], "show": {"sprite": "b3"}, "do": [{"tick": 4}]},
+        {"say": "Tap Jumble, then Max. Max's buttons run around!", "do": [{"cheat": "jumble", "tap": {"seat": 2}}, {"tick": 6}]},
+        {"say": "Max cannot find the sign in time. Boom!", "do": [{"tick": 16}]},
+        {"say": "Max does it to you? This is how it looks.", "before": [{"set": {"pause": 0, "hurt": [], "log": [], "jumble": [false, false], "made": 4, "bombs": [{"id": 4, "from": 0, "at": 1, "fly": 0, "need": 2, "age": 5, "sent": 0, "fuse": 60, "swell": 0, "fake": 0, "stuck": false, "party": false}], "free": [0, 0]}}], "do": [{"cheat": "jumble", "tap": {"seat": 1}, "by": 2}, {"show": {"x": 6.5, "y": 12, "w": 12, "h": 3}}, {"tick": 14}]}
+      ]
+    },
+    "decoy": {
+      "how": "Tap the cheat, then a player. A fake bomb flies to them. It looks real to everybody but you. They have to throw it away first. After 8 seconds it is gone, and nobody loses a life.",
+      "tip": "Throw the fake one first and the real one right after it.",
+      "scenes": [
+        {"say": "Max has gloves: your bomb can fly right back.", "before": [{"tick": 6}, {"set": {"t": 100, "made": 3, "last": 1, "wait": 20, "bombs": [{"id": 3, "from": 0, "at": 1, "fly": 0, "need": 0, "age": 36, "sent": 0, "fuse": 31, "swell": 0, "fake": 0, "stuck": false, "party": false}], "want": [1, 3], "q": [20, 20], "free": [0, 0], "glove": [0, 3]}}], "show": "seat:2", "do": [{"tick": 3}]},
+        {"say": "Tap Decoy, then Max. Only you read FAKE on it.", "do": [{"cheat": "decoy", "tap": {"seat": 2}}, {"tick": 6}]},
+        {"say": "The gloves are used up. Now throw the real bomb!", "do": [{"tap": {"to": 2, "bomb": 3}}, {"tick": 6}]},
+        {"say": "Two bombs are too much for Max. Boom!", "do": [{"tick": 18}]}
+      ]
+    },
+    "peek": {
+      "how": "Tap it once. You see on every bomb how many seconds are left, until the next blast. A fake bomb shows an X. Only you see it.",
+      "tip": "2 or 3 seconds left? Throw it now. More? Then you can wait a little.",
+      "scenes": [
+        {"say": "You can throw the bomb. But when does it blow up?", "before": [{"tick": 6}, {"set": {"t": 100, "made": 3, "last": 1, "wait": 20, "bombs": [{"id": 3, "from": 0, "at": 1, "fly": 0, "need": 0, "age": 40, "sent": 0, "fuse": 24, "swell": 0, "fake": 0, "stuck": false, "party": false}], "want": [1, 3], "q": [20, 20], "free": [0, 0]}}], "show": {"sprite": "b3"}, "do": [{"tick": 4}]},
+        {"say": "Tap Peek. The number shows the seconds.", "do": [{"cheat": "peek"}, {"tick": 4}]},
+        {"say": "Only a few seconds left. Throw it!", "do": [{"tap": {"to": 2, "bomb": 3}}, {"tick": 6}]},
+        {"say": "Boom! Max had no time to throw it back.", "do": [{"tick": 16}]}
+      ]
+    },
+    "party": {
+      "players": 3,
+      "names": ["Max", "Zoe"],
+      "how": "Tap it once. Everybody else gets one more bomb, and it is real. After 8 to 10 seconds all bombs blow up together. Whoever still holds one loses a life. Everybody sees it.",
+      "tip": "Keep your hands free. Somebody throws a bomb at you? Throw it on at once.",
+      "scenes": [
+        {"say": "Max has the bomb. Zoe and you have none.", "before": [{"tick": 6}, {"set": {"t": 100, "made": 3, "last": 2, "wait": 20, "bombs": [{"id": 3, "from": 0, "at": 2, "fly": 0, "need": 2, "age": 20, "sent": 0, "fuse": 60, "swell": 0, "fake": 0, "stuck": false, "party": false}], "want": [1, 3, 2], "q": [20, 20, 20], "free": [0, 0, 0]}}], "show": "board", "do": [{"tick": 4}]},
+        {"say": "Your super is full. Tap Party!", "do": [{"cheat": "party"}, {"tick": 6}]},
+        {"say": "Two bombs for Max, one for Zoe, none for you.", "show": ["seat:2", "seat:3"], "do": [{"tick": 5}]},
+        {"say": "All of them blow up. Max and Zoe lose a life!", "before": [{"set": {"bombs": {"1": {"fuse": 3}, "2": {"fuse": 3}, "3": {"fuse": 3}}}}], "do": [{"tick": 5}, {"show": ["seat:2", "seat:3"]}, {"tick": 12}]}
+      ]
+    }
+  }
+}

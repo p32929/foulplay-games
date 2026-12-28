@@ -1,0 +1,24 @@
+{
+  "name": "Musical Chairs",
+  "description": "LIVE: the music stops, grab a chair",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#FFD93D",
+  "icon": "crown",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Have a chair every time the music stops.",
+    "steps": [
+      "Everybody walks round the chairs. There is one chair too few.",
+      "STOP! Now tap a free chair. The first tap gets it.",
+      "Tapped while the music plays? Then you have to wait a moment.",
+      "No chair? You lose a heart. No hearts left and you are out."
+    ],
+    "win": "The last one with a heart wins.",
+    "tips": [
+      "All chairs taken? You have 2 seconds to cheat your way onto one.",
+      "Out of the game? You can still cheat."
+    ]
+  }
+}

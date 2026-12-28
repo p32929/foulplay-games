@@ -1,0 +1,56 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "bombs": {
+      "how": "Tap it once. The next 3 moles are bombs for the other player. A tap costs them 3 points, and they cannot bonk for a second. If they leave a bomb alone, they get 1 point. You can bonk it. They see that it was you.",
+      "tip": "Use it when the other player taps fast and does not look.",
+      "scenes": [
+        {"say": "Max is 2 points ahead of you.", "before": [{"tick": 12}, {"set": {"t": 120, "score": [10, 12], "moles": [{"id": 41, "hole": 7, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}], "made": 60, "wait": 99, "streak": [0, 0]}}], "show": "seat:2", "do": [{"tick": 2}]},
+        {"say": "Tap Bombs. The next 3 moles are bombs for Max.", "do": [{"cheat": "bombs"}, {"tick": 5}]},
+        {"say": "Only you see the sign. For Max this mole is a bomb.", "before": [{"set": {"moles": [{"id": 61, "hole": 5, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 2}], "made": 61, "bombs": [0, 2]}}], "show": {"x": 6.5, "y": 6.1, "w": 4, "h": 4}, "do": [{"tick": 4}]},
+        {"say": "Max taps it. Boom! 3 points less.", "do": [{"tap": {"id": 61, "hp": 1}, "by": 2}, {"tick": 2}, {"show": "seat:2"}, {"tick": 4}]}
+      ]
+    },
+    "freeze": {
+      "how": "Tap it once. For 4 seconds there is ice on 6 of the 12 holes of the other player. They must tap the ice twice before they can bonk there. You have no ice. The other player sees that it was you.",
+      "tip": "Use it when many moles are up. You bonk them while the other player breaks ice.",
+      "scenes": [
+        {"say": "Many moles, and Max is fast.", "before": [{"tick": 12}, {"set": {"t": 120, "score": [10, 12], "moles": [{"id": 41, "hole": 1, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 42, "hole": 5, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 43, "hole": 9, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 44, "hole": 10, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}], "made": 60, "wait": 99, "streak": [0, 0]}}], "show": "board", "do": [{"tick": 2}]},
+        {"say": "Tap Freeze. A blue sign: here Max has ice.", "do": [{"cheat": "freeze", "luck": 1}, {"tick": 5}]},
+        {"say": "Max must break the ice first. You just bonk!", "do": [{"tap": {"ice": 1}, "by": 2}, {"tap": {"id": 41, "hp": 1}}, {"tick": 1}, {"tap": {"id": 42, "hp": 1}}, {"tick": 1}, {"tap": {"id": 43, "hp": 1}}, {"tick": 3}]},
+        {"say": "Max does it to you? Tap the ice twice to break it.", "before": [{"set": {"moles": [{"id": 51, "hole": 5, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 52, "hole": 3, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}], "made": 52, "ice_t": [0, 0], "ice": [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]}}], "do": [{"cheat": "freeze", "by": 2, "luck": 1}, {"tick": 3}, {"tap": {"ice": 5}}, {"tick": 1}, {"tap": {"ice": 5}}, {"tick": 1}, {"tap": {"id": 51, "hp": 1}}, {"tick": 3}]}
+      ]
+    },
+    "shrink": {
+      "how": "Tap it once. For 4 seconds all moles are tiny for the other player, and hard to hit. For you they stay as big as before. The other player sees that it was you.",
+      "tip": "Use it when a golden mole is up: you have more time to bonk it first.",
+      "scenes": [
+        {"say": "A golden mole! Max wants it too.", "before": [{"tick": 12}, {"set": {"t": 120, "score": [10, 12], "moles": [{"id": 41, "hole": 5, "kind": "gold", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 42, "hole": 3, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}], "made": 60, "wait": 99, "streak": [0, 0]}}], "show": {"x": 6.5, "y": 6.1, "w": 4, "h": 4}, "do": [{"tick": 2}]},
+        {"say": "Tap Shrink. For Max all moles are tiny now.", "do": [{"cheat": "shrink"}, {"tick": 1}, {"show": "seat:2"}, {"tick": 3}]},
+        {"say": "They are hard for Max to hit. You are first: 5 points!", "do": [{"tap": {"id": 41, "hp": 1}}, {"tick": 5}]},
+        {"say": "Max does it to you? Then the moles look like this.", "before": [{"set": {"moles": [{"id": 51, "hole": 2, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 52, "hole": 7, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 53, "hole": 12, "kind": "gold", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}], "made": 53, "tiny": [0, 0]}}], "show": "board", "do": [{"cheat": "shrink", "by": 2}, {"tick": 5}]}
+      ]
+    },
+    "rob": {
+      "how": "Tap it once. Your next 5 bonks also take 1 point each from the other player and give it to you. There is no time limit. The other player sees that it was you.",
+      "tip": "Use it when the other player is ahead: you gain, and they lose.",
+      "scenes": [
+        {"say": "Max is ahead: 14 to 10.", "before": [{"tick": 12}, {"set": {"t": 120, "score": [10, 14], "moles": [{"id": 41, "hole": 2, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 42, "hole": 6, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 43, "hole": 7, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 44, "hole": 12, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}], "made": 60, "wait": 99, "streak": [0, 0]}}], "show": ["seat:1", "seat:2"], "do": [{"tick": 2}]},
+        {"say": "Tap Rob. Now every bonk also steals a point.", "do": [{"cheat": "rob"}, {"tick": 4}]},
+        {"say": "Bonk 3 moles...", "do": [{"tap": {"id": 41, "hp": 1}}, {"tick": 2}, {"tap": {"id": 42, "hp": 1}}, {"tick": 2}, {"tap": {"id": 43, "hp": 1}}, {"tick": 3}]},
+        {"say": "6 points more for you, 3 less for Max!", "show": ["seat:1", "seat:2"], "do": [{"tick": 2}]}
+      ]
+    },
+    "hammer_storm": {
+      "how": "Tap it once. 4 more moles pop up, and for 2 seconds hammers fall and bonk moles for you, up to 6 of them. They never hit a kitten or a bomb. You can bonk too. The other player sees that it was you.",
+      "tip": "Use it in the last 10 seconds: every bonk counts double.",
+      "scenes": [
+        {"say": "Max is ahead: 14 to 10.", "before": [{"tick": 12}, {"set": {"t": 120, "score": [10, 14], "moles": [{"id": 41, "hole": 2, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 42, "hole": 6, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}, {"id": 43, "hole": 7, "kind": "mole", "st": 2, "k": 30, "stay": 31, "age": 3, "hp": 1, "by": 0, "off": -9, "bomb": 0}], "made": 60, "wait": 99, "streak": [0, 0]}}], "show": ["seat:1", "seat:2"], "do": [{"tick": 2}]},
+        {"say": "Your super is full. Tap Hammer storm!", "do": [{"cheat": "hammer_storm", "luck": 1}, {"tick": 4}]},
+        {"say": "Hammers fall and bonk the moles for you.", "do": [{"tick": 9}]},
+        {"say": "Now you are ahead!", "show": ["seat:1", "seat:2"], "do": [{"tick": 3}]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "One Left",
+  "description": "Match the card, empty your hand, cheat your friends",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#F2495C",
+  "icon": "cards",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Be the first to get rid of all your cards.",
+    "steps": [
+      "Tap the deck to deal the cards.",
+      "On your turn, play a card with the same colour, number or sign as the card on the pile. A wild card always fits: you choose the colour.",
+      "Nothing fits? Draw a card. If it fits, you may play it.",
+      "Only one card left? Tap ONE LEFT quickly. If somebody catches you first, you take 2 cards.",
+      "You have 20 seconds. Then the game draws a card for you."
+    ],
+    "win": "The first player with no cards wins. After 5 minutes the fewest cards win.",
+    "tips": [
+      "In a long match LAST CALL starts. Then every card fits, and nobody draws."
+    ]
+  }
+}

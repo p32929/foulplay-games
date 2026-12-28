@@ -1,0 +1,593 @@
+{
+ "players": 2,
+ "names": [
+  "Max"
+ ],
+ "cheats": {
+  "homing": {
+   "how": "Tap it once. On its way down your next shell flies towards their tank by itself. Both of you see the red target sign.",
+   "tip": "Use it when the wind is strong, or when your last shots were too short.",
+   "scenes": [
+    {
+     "say": "Max is far away, and your shot is too short.",
+     "before": [
+      {
+       "set": {
+        "wind": 0,
+        "left": 28,
+        "round": 3,
+        "hp": [
+         72,
+         72
+        ],
+        "shown": [
+         72,
+         72
+        ],
+        "a": [
+         60,
+         120
+        ],
+        "p": [
+         55,
+         55
+        ]
+       }
+      },
+      {
+       "tap": {
+        "k": "aim",
+        "x": 44,
+        "y": 14
+       },
+       "by": 2
+      }
+     ],
+     "do": [
+      {
+       "tap": {
+        "k": "aim",
+        "x": 27,
+        "y": 10
+       }
+      },
+      {
+       "tick": 2
+      }
+     ]
+    },
+    {
+     "say": "Tap Homing. The red ring marks Max's tank.",
+     "do": [
+      {
+       "cheat": "homing"
+      },
+      {
+       "tick": 2
+      },
+      {
+       "show": {
+        "sprite": "t2hull"
+       }
+      }
+     ]
+    },
+    {
+     "say": "Fire! The shell turns towards Max by itself.",
+     "do": [
+      {
+       "tap": {
+        "k": "fire"
+       }
+      },
+      {
+       "tap": {
+        "k": "fire"
+       },
+       "by": 2
+      },
+      {
+       "tick": 4
+      }
+     ]
+    },
+    {
+     "say": "A hit with a bad shot! Max loses health.",
+     "do": [
+      {
+       "tick": 4
+      },
+      {
+       "show": "seat:2"
+      }
+     ]
+    }
+   ]
+  },
+  "triple": {
+   "how": "Tap it once. Your next shot is 3 shells side by side. Each one is weaker, but together they hit a wide place. You both see it.",
+   "tip": "Best when you are not sure of your aim.",
+   "scenes": [
+    {
+     "say": "One shell can easily miss Max.",
+     "before": [
+      {
+       "set": {
+        "wind": 0,
+        "left": 28,
+        "round": 3,
+        "hp": [
+         72,
+         72
+        ],
+        "shown": [
+         72,
+         72
+        ],
+        "a": [
+         60,
+         120
+        ],
+        "p": [
+         55,
+         55
+        ]
+       }
+      },
+      {
+       "tap": {
+        "k": "aim",
+        "x": 44,
+        "y": 14
+       },
+       "by": 2
+      }
+     ],
+     "show": {
+      "sprite": "t2hull"
+     },
+     "do": [
+      {
+       "tap": {
+        "k": "aim",
+        "x": 32,
+        "y": 10
+       }
+      },
+      {
+       "tick": 1
+      }
+     ]
+    },
+    {
+     "say": "Tap Triple. Your tank has 3 barrels now!",
+     "do": [
+      {
+       "cheat": "triple"
+      },
+      {
+       "tick": 2
+      },
+      {
+       "show": {
+        "sprite": "t1hull"
+       }
+      }
+     ]
+    },
+    {
+     "say": "Fire! Three shells fly at Max.",
+     "do": [
+      {
+       "tap": {
+        "k": "fire"
+       }
+      },
+      {
+       "tap": {
+        "k": "fire"
+       },
+       "by": 2
+      },
+      {
+       "tick": 4
+      }
+     ]
+    },
+    {
+     "say": "They hit all around. Max loses health.",
+     "do": [
+      {
+       "tick": 4
+      },
+      {
+       "show": "seat:2"
+      }
+     ]
+    }
+   ]
+  },
+  "mirror": {
+   "how": "Tap it once. For this round a shield is around your tank. It throws a shell back the way it came. Bombs from a plane only stop there. Both of you see it.",
+   "tip": "Use it right after they fire: then they cannot change their shot.",
+   "scenes": [
+    {
+     "say": "Max has fired, and the aim is good. The lock shows it.",
+     "before": [
+      {
+       "set": {
+        "wind": 0,
+        "left": 28,
+        "round": 3,
+        "hp": [
+         72,
+         72
+        ],
+        "shown": [
+         72,
+         72
+        ],
+        "a": [
+         60,
+         120
+        ],
+        "p": [
+         55,
+         55
+        ]
+       }
+      },
+      {
+       "tap": {
+        "k": "aim",
+        "x": 33,
+        "y": 10
+       },
+       "by": 2
+      },
+      {
+       "tap": {
+        "k": "fire"
+       },
+       "by": 2
+      }
+     ],
+     "show": {
+      "sprite": "t2lock_rounded"
+     },
+     "do": [
+      {
+       "tick": 1
+      }
+     ]
+    },
+    {
+     "say": "Tap Mirror. A shield closes around your tank.",
+     "do": [
+      {
+       "cheat": "mirror"
+      },
+      {
+       "tick": 2
+      },
+      {
+       "show": {
+        "sprite": "t1hull"
+       }
+      }
+     ]
+    },
+    {
+     "say": "You fire too, and the shells fly.",
+     "do": [
+      {
+       "tap": {
+        "k": "aim",
+        "x": 26,
+        "y": 14
+       }
+      },
+      {
+       "tap": {
+        "k": "fire"
+       }
+      },
+      {
+       "tick": 3
+      }
+     ]
+    },
+    {
+     "say": "Max's shell flies back and hits Max!",
+     "do": [
+      {
+       "tick": 6
+      },
+      {
+       "show": "seat:2"
+      }
+     ]
+    }
+   ]
+  },
+  "bounce": {
+   "how": "Tap it once. Their tank jumps 5 to 10 cells away, to a place picked by chance. Their aim stays the same, so their shot goes wrong. You both see it.",
+   "tip": "Best right after they fire: then they cannot aim again.",
+   "scenes": [
+    {
+     "say": "Max has fired, and the aim is good.",
+     "before": [
+      {
+       "set": {
+        "wind": 0,
+        "left": 28,
+        "round": 3,
+        "hp": [
+         72,
+         72
+        ],
+        "shown": [
+         72,
+         72
+        ],
+        "a": [
+         60,
+         120
+        ],
+        "p": [
+         55,
+         55
+        ]
+       }
+      },
+      {
+       "tap": {
+        "k": "aim",
+        "x": 33,
+        "y": 10
+       },
+       "by": 2
+      },
+      {
+       "tap": {
+        "k": "fire"
+       },
+       "by": 2
+      }
+     ],
+     "show": {
+      "sprite": "t2lock_rounded"
+     },
+     "do": [
+      {
+       "tick": 1
+      }
+     ]
+    },
+    {
+     "say": "Tap Bounce. Max's tank jumps away!",
+     "do": [
+      {
+       "cheat": "bounce",
+       "luck": 1
+      },
+      {
+       "tick": 2
+      },
+      {
+       "show": {
+        "sprite": "t2hull"
+       }
+      }
+     ]
+    },
+    {
+     "say": "Now aim at the new place, and fire.",
+     "do": [
+      {
+       "tap": {
+        "k": "aim",
+        "x": 30,
+        "y": 10
+       }
+      },
+      {
+       "tap": {
+        "k": "fire"
+       }
+      },
+      {
+       "tick": 4
+      }
+     ]
+    },
+    {
+     "say": "Max misses you. You lose nothing!",
+     "do": [
+      {
+       "tick": 4
+      },
+      {
+       "show": "seat:1"
+      }
+     ]
+    }
+   ]
+  },
+  "grease": {
+   "how": "Tap it once. Their next shot slips: the angle and the power change a little by chance. It works after they fired, too. Both of you see the green barrel.",
+   "tip": "Best when their last shot hit you, or came very close.",
+   "scenes": [
+    {
+     "say": "Max has fired, and the aim is good.",
+     "before": [
+      {
+       "set": {
+        "wind": 0,
+        "left": 28,
+        "round": 3,
+        "hp": [
+         72,
+         72
+        ],
+        "shown": [
+         72,
+         72
+        ],
+        "a": [
+         60,
+         120
+        ],
+        "p": [
+         55,
+         55
+        ]
+       }
+      },
+      {
+       "tap": {
+        "k": "aim",
+        "x": 33,
+        "y": 10
+       },
+       "by": 2
+      },
+      {
+       "tap": {
+        "k": "fire"
+       },
+       "by": 2
+      }
+     ],
+     "show": {
+      "sprite": "t2lock_rounded"
+     },
+     "do": [
+      {
+       "tick": 1
+      }
+     ]
+    },
+    {
+     "say": "Tap Grease. Max's barrel is green and slippery.",
+     "do": [
+      {
+       "cheat": "grease"
+      },
+      {
+       "tick": 2
+      },
+      {
+       "show": {
+        "sprite": "t2hull"
+       }
+      }
+     ]
+    },
+    {
+     "say": "You fire too. Max's shell goes wild!",
+     "do": [
+      {
+       "tap": {
+        "k": "aim",
+        "x": 32,
+        "y": 12
+       }
+      },
+      {
+       "tap": {
+        "k": "fire"
+       },
+       "luck": 3
+      },
+      {
+       "tick": 4
+      }
+     ]
+    },
+    {
+     "say": "Max misses, and you lose nothing.",
+     "do": [
+      {
+       "tick": 4
+      },
+      {
+       "show": "seat:1"
+      }
+     ]
+    }
+   ]
+  },
+  "airstrike": {
+   "how": "Tap it once while you both aim. A plane drops 5 bombs around their tank at once. You can still fire in this round. You both see it.",
+   "tip": "Use it when they have little health left. A shield stops the bombs.",
+   "scenes": [
+    {
+     "say": "Max has more health than you.",
+     "before": [
+      {
+       "set": {
+        "wind": 0,
+        "left": 28,
+        "round": 3,
+        "hp": [
+         48,
+         86
+        ],
+        "shown": [
+         48,
+         86
+        ],
+        "a": [
+         60,
+         120
+        ],
+        "p": [
+         55,
+         55
+        ]
+       }
+      }
+     ],
+     "show": [
+      "seat:1",
+      "seat:2"
+     ],
+     "do": [
+      {
+       "tick": 1
+      }
+     ]
+    },
+    {
+     "say": "Your super is full. Tap Airstrike!",
+     "do": [
+      {
+       "cheat": "airstrike"
+      },
+      {
+       "tick": 3
+      }
+     ]
+    },
+    {
+     "say": "5 bombs fall on Max's tank!",
+     "do": [
+      {
+       "tick": 6
+      },
+      {
+       "show": "seat:2"
+      }
+     ]
+    },
+    {
+     "say": "Max lost health, and you can still fire.",
+     "show": [
+      "seat:2"
+     ]
+    }
+   ]
+  }
+ }
+}

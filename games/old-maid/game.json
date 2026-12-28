@@ -1,0 +1,24 @@
+{
+  "name": "Old Maid",
+  "description": "Pick a card, drop your pairs, and do not get stuck with the grumpy cat",
+  "players": 6,
+  "min_players": 2,
+  "budget": 100,
+  "color": "#B388FF",
+  "icon": "cards",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Do not be the one who has the grumpy cat at the end.",
+    "steps": [
+      "On your turn, tap one of the hidden cards at the top. It is yours now.",
+      "Two cards with the same picture are a pair. Pairs go away by themselves.",
+      "No cards left? You are safe! The grumpy cat has no pair, so somebody gets stuck with it.",
+      "When somebody picks from you, tap one of your cards to push it up and tempt them."
+    ],
+    "win": "The first one safe wins, and whoever has the cat is last. With 2 players, getting stuck with the cat 2 times loses.",
+    "tips": [
+      "You have 12 seconds to pick. Then the game picks a card for you.",
+      "Do you have the cat? Push up another card. Or push up the cat, and look innocent."
+    ]
+  }
+}

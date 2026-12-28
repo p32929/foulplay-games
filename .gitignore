@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+# Pictures to look at, from `foulplay shots` and `foulplay thumb`
+/shots/
+/thumbs/*/*.jpg
+/thumbs/*/*.png

@@ -1,0 +1,24 @@
+{
+  "name": "Tank Duel",
+  "description": "LIVE: aim and fire together. Dodge the lava",
+  "players": 2,
+  "budget": 100,
+  "color": "#FFA07A",
+  "icon": "rocket",
+  "version": "1.0.0",
+  "how": {
+    "goal": "Hit the other tank until it has no health left.",
+    "steps": [
+      "Both aim at the same time. Tap the sky: your shell flies up to that height and place, then falls.",
+      "Change ANGLE and POWER with the small buttons. Then tap FIRE.",
+      "When both have fired, both shells fly together. When the time is up, they fire by themselves.",
+      "The wind pushes the shells. Every blast digs a hole.",
+      "From round 9 the lava rises every round."
+    ],
+    "win": "The last tank wins. A tank in the lava is out too. If both go down together, the one that had more health wins.",
+    "tips": [
+      "The white dots show where your last shell went. Aim a little different from there.",
+      "Do not fire too close to yourself. Your own blast can hurt you."
+    ]
+  }
+}

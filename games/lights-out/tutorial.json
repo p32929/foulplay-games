@@ -1,0 +1,13 @@
+{
+  "players": 1,
+  "scenes": [
+    {"say": "You play alone. Turn off all the lights.", "before": [{"set": {"lights": [1, 1, 1, 0, 1, 0, 0, 1, 0]}}], "show": "board"},
+    {"say": "Tap a window. It changes, and so do its neighbours.", "do": [{"tap": {"cell": 5}}, {"show": [{"x": 6.5, "y": 4.48, "w": 3.47, "h": 3.47}, {"x": 3.03, "y": 7.95, "w": 3.47, "h": 3.47}, {"x": 6.5, "y": 7.95, "w": 3.47, "h": 3.47}, {"x": 9.97, "y": 7.95, "w": 3.47, "h": 3.47}, {"x": 6.5, "y": 11.42, "w": 3.47, "h": 3.47}]}]},
+    {"say": "Lit ones go dark. Dark ones light up!", "do": [{"tap": {"cell": 1}}, {"show": {"x": 6.5, "y": 4.48, "w": 3.47, "h": 3.47}}]},
+    {"say": "Trick: a lit corner like this? Tap the corner.", "show": [{"x": 6.5, "y": 4.48, "w": 3.47, "h": 3.47}, {"x": 9.97, "y": 4.48, "w": 3.47, "h": 3.47}, {"x": 9.97, "y": 7.95, "w": 3.47, "h": 3.47}], "do": [{"tap": {"cell": 3}}, {"show": []}, {"wait": 1500}]},
+    {"say": "Next house! Make three dark before 60 taps are gone.", "show": "banner"},
+    {"say": "Later: five lights in a plus? Tap the middle.", "before": [{"set": {"house": 3, "size": 5, "lights": [0, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 0, 1, 0, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0], "used": 18, "log": []}}], "show": [{"x": 4.42, "y": 3.79, "w": 2.08, "h": 2.08}, {"x": 2.34, "y": 5.87, "w": 2.08, "h": 2.08}, {"x": 4.42, "y": 5.87, "w": 2.08, "h": 2.08}, {"x": 6.5, "y": 5.87, "w": 2.08, "h": 2.08}, {"x": 4.42, "y": 7.95, "w": 2.08, "h": 2.08}], "do": [{"tap": {"cell": 7}}]},
+    {"say": "Cheat: lightning breaks a whole row and column.", "do": [{"cheat": "bolt", "tap": {"cell": 19}}, {"wait": 900}]},
+    {"say": "The last two go off. All dark: you win!", "do": [{"tap": {"cell": 21}}, {"wait": 2200}]}
+  ]
+}

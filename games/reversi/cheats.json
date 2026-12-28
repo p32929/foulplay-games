@@ -1,0 +1,56 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "splat": {
+      "how": "Tap the cheat, then an empty cell. You both see the bomb count down 3 moves, yours and theirs. Then all discs around it are yours. A disc put on top of the bomb stops it.",
+      "tip": "Put it between many discs of the other player, where they cannot go next.",
+      "scenes": [
+        {"say": "Max has many discs around this empty cell.", "before": [{"set": {"board": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 2, 2, 2, 0, 0, 0, 2, 0, 2, 0, 0, 0, 2, 2, 0, 0, 0], "ids": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, "x14", "x15", "x16", 0, 0, 0, "x20", "x21", "x22", 0, 0, 0, "x26", 0, "x28", 0, 0, 0, "x32", "x33", 0, 0, 0], "turn": 1, "last": 0, "log": []}}], "show": {"x": 3, "y": 5}},
+        {"say": "Tap Splat, then that cell. The bomb counts 3 moves.", "do": [{"cheat": "splat", "tap": {"cell": 27}}, {"wait": 900}]},
+        {"say": "You move, Max moves. Now it says 1.", "show": {"x": 3, "y": 5}, "do": [{"tap": {"cell": 29}}, {"wait": 500}, {"tap": {"cell": 7}, "by": 2}, {"wait": 700}]},
+        {"say": "You move again. Boom! All discs around it are yours.", "do": [{"tap": {"cell": 25}}, {"wait": 2200}]}
+      ]
+    },
+    "stone": {
+      "how": "Tap the cheat, then a disc of the other player. It turns to stone for the rest of the match. Stone counts for nobody, never changes sides, and no line goes through it. It does not cost your turn. You both see it.",
+      "tip": "Best on a corner: nobody can win a corner disc back in the normal way.",
+      "scenes": [
+        {"say": "Max has the corner and wants to trap your three discs.", "before": [{"set": {"board": [2, 1, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 2, 1, 2, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0], "ids": ["x1", "x2", "x3", "x4", 0, 0, 0, 0, "x9", 0, 0, 0, 0, "x14", "x15", "x16", 0, 0, 0, 0, "x21", "x22", 0, 0, 0, 0, 0, "x28", 0, 0, 0, 0, 0, 0, 0, 0], "turn": 1, "last": 0, "log": []}}], "show": {"x": 1, "y": 1}},
+        {"say": "Tap Stone, then the corner.", "do": [{"cheat": "stone", "tap": {"cell": 1}}, {"wait": 1100}]},
+        {"say": "Now it is stone. It counts for nobody, for ever.", "show": [{"x": 1, "y": 1}, "seat:2"]},
+        {"say": "Max can't trap your three discs any more.", "show": {"x": 3, "y": 1, "w": 3, "h": 1}}
+      ]
+    },
+    "mutiny": {
+      "how": "Tap the cheat, then a row. Every disc in that row changes sides: theirs are yours, and yours are theirs. It does not cost your turn. You both see it.",
+      "tip": "Take a row with many of their discs and few or none of yours.",
+      "scenes": [
+        {"say": "Max has this whole row, and far more discs than you.", "before": [{"set": {"board": [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 0, 1, 2, 2, 0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 0, 0, 0, 0], "ids": [0, 0, 0, 0, 0, 0, 0, "x8", 0, 0, 0, 0, "x13", "x14", "x15", "x16", "x17", "x18", 0, "x20", "x21", "x22", 0, 0, 0, 0, "x27", 0, "x29", 0, 0, 0, 0, 0, 0, 0], "turn": 1, "last": 0, "log": []}}], "show": {"x": 3.5, "y": 3, "w": 6, "h": 1}},
+        {"say": "Tap Mutiny, then the row.", "do": [{"cheat": "mutiny", "tap": {"row": 3}}, {"wait": 1400}]},
+        {"say": "All six changed sides. They are yours now!", "show": {"x": 3.5, "y": 3, "w": 6, "h": 1}},
+        {"say": "Now you are ahead, and it is still your turn.", "show": ["seat:1", "seat:2"]}
+      ]
+    },
+    "sneak": {
+      "how": "Tap the cheat, then any empty cell, even one where you may not go. Your disc lands there. Does it trap discs? They change sides too. It does not cost your turn. You both see it.",
+      "tip": "Take a corner: nobody can trap a disc there.",
+      "scenes": [
+        {"say": "You want this corner, but a move there traps nothing.", "before": [{"set": {"board": [0, 2, 2, 2, 2, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "ids": [0, "x2", "x3", "x4", "x5", 0, 0, 0, "x9", "x10", 0, 0, 0, 0, "x15", "x16", 0, 0, 0, 0, "x21", "x22", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "turn": 1, "last": 0, "log": []}}], "show": {"x": 6, "y": 1}},
+        {"say": "Tap Sneak, then the corner.", "do": [{"cheat": "sneak", "tap": {"cell": 6}}, {"wait": 1200}]},
+        {"say": "The corner is yours, and it is still your turn.", "show": {"x": 6, "y": 1}},
+        {"say": "Now the other corner traps the whole row!", "do": [{"tap": {"cell": 1}}, {"wait": 1500}]}
+      ]
+    },
+    "blackhole": {
+      "how": "Tap the cheat, then a cell. A hole opens there and swallows every disc on it and around it, yours too. The hole stays for ever; the cells around it are free again. It does not cost your turn. You both see it.",
+      "tip": "Open it in the middle of their discs, far away from yours.",
+      "scenes": [
+        {"say": "Max has far more discs than you.", "before": [{"set": {"board": [0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 0, 0, 0, 2, 2, 2, 0, 0, 0, 2, 2, 2, 1, 1, 0, 0, 1, 1, 2, 0, 0, 0, 0, 0, 2, 2], "ids": [0, 0, 0, 0, 0, 0, "x7", "x8", "x9", "x10", 0, 0, 0, "x14", "x15", "x16", 0, 0, 0, "x20", "x21", "x22", "x23", "x24", 0, 0, "x27", "x28", "x29", 0, 0, 0, 0, 0, "x35", "x36"], "turn": 1, "last": 0, "log": []}}], "show": ["seat:1", "seat:2"]},
+        {"say": "Your super is full. Tap Blackhole, then this disc.", "show": {"x": 3, "y": 3}, "do": [{"cheat": "blackhole", "tap": {"cell": 15}}, {"wait": 2200}]},
+        {"say": "It swallowed 9 discs of Max. The hole stays.", "show": {"x": 3, "y": 3, "w": 3, "h": 3}},
+        {"say": "Now you are ahead, and it is still your turn.", "show": ["seat:1", "seat:2"]}
+      ]
+    }
+  }
+}

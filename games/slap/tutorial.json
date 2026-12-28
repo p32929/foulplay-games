@@ -1,0 +1,13 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "scenes": [
+    {"say": "No turns, cards just fall. Win the most cards!", "show": {"x": 6.5, "y": 7.7, "w": 7, "h": 6}, "before": [{"tick": 16}, {"set": {"pile": [{"id": 1, "kind": 4}], "made": 1, "bonus": 0, "open": false, "missed": false, "slaps": [], "p": 0, "taker": false, "next": 1, "since": 1, "wait": 8, "left": 87}}], "do": [{"tick": 9}]},
+    {"say": "The same picture twice: slap the pile first!", "before": [{"set": {"pile": [{"id": 1, "kind": 4}, {"id": 2, "kind": 1}, {"id": 3, "kind": 6}], "made": 3, "bonus": 0, "open": false, "missed": false, "slaps": [], "p": 0, "taker": false, "next": 6, "since": 1, "wait": 3, "left": 85}}], "do": [{"tick": 4}, {"tap": {"card": 4}}, {"tick": 9}]},
+    {"say": "One card in between counts too. Look two cards back!", "before": [{"set": {"pile": [{"id": 5, "kind": 3}, {"id": 6, "kind": 5}, {"id": 7, "kind": 7}], "made": 7, "bonus": 0, "open": false, "missed": false, "slaps": [], "p": 0, "taker": false, "next": 5, "since": 1, "wait": 3, "left": 81}}], "do": [{"tick": 4}, {"tap": {"card": 8}}, {"tick": 9}]},
+    {"say": "A star? Always slap! The second hand gets one card.", "before": [{"set": {"pile": [{"id": 9, "kind": 2}, {"id": 10, "kind": 1}], "made": 10, "bonus": 0, "open": false, "missed": false, "slaps": [], "p": 0, "taker": false, "next": 8, "since": 1, "wait": 3, "left": 77}}], "do": [{"tick": 4}, {"tap": {"card": 11}}, {"tick": 1}, {"tap": {"card": 11}, "by": 2}, {"tick": 9}]},
+    {"say": "No match! Max slaps wrong and pays three cards.", "before": [{"set": {"pile": [{"id": 12, "kind": 3}, {"id": 13, "kind": 6}], "made": 13, "bonus": 0, "open": false, "missed": false, "slaps": [], "p": 0, "taker": false, "next": 4, "since": 1, "wait": 3, "left": 74}}], "do": [{"tick": 4}, {"tap": {"card": 14}, "by": 2}, {"tick": 6}]},
+    {"say": "Cheat: PUPPET makes Max slap wrong again.", "before": [{"set": {"pile": [{"id": 20, "kind": 5}, {"id": 21, "kind": 2}], "made": 21, "bonus": 0, "open": false, "missed": false, "slaps": [], "p": 0, "taker": false, "next": 7, "since": 1, "wait": 3, "left": 68}}], "do": [{"cheat": "puppet", "tap": {"seat": 2}}, {"tick": 7}]},
+    {"say": "The last card, a star! Most cards win: you win!", "before": [{"set": {"pile": [{"id": 87, "kind": 6}, {"id": 88, "kind": 3}, {"id": 89, "kind": 1}], "made": 89, "bonus": 0, "open": false, "missed": false, "slaps": [], "p": 0, "taker": false, "next": 8, "since": 1, "wait": 3, "left": 1, "score": [52, 44]}}], "do": [{"tick": 4}, {"tap": {"card": 90}}, {"tick": 16}, {"wait": 1500}]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "players": 2, "names": ["Max"],
+  "scenes": [
+    {"say": "Be the first to reach the cup, cell 49.", "before": [{"set": {"ladders": [[3, 12], [9, 25], [21, 35], [26, 40], [32, 38]], "snakes": [[48, 34], [43, 29], [33, 20], [30, 14], [17, 5]], "gifts": [{"c": 15, "k": "apple", "id": 1}, {"c": 23, "k": "star", "id": 2}, {"c": 36, "k": "apple", "id": 3}], "turn": 1, "pos": [1, 13], "rolls": 1}}], "show": {"x": 6.89, "y": 1.1}},
+    {"say": "Tap to roll two dice.", "do": [{"tap": {"roll": true}, "luck": 17}, {"wait": 600}]},
+    {"say": "Pick one to walk. Two leads to a ladder: up!", "do": [{"tap": {"d": 2}}, {"wait": 1500}]},
+    {"say": "Later: both dice take Max to a snake. Down!", "before": [{"set": {"pos": [22, 28], "rolls": 9}}], "do": [{"tap": {"roll": true}, "by": 2, "luck": 35}, {"wait": 900}, {"tap": {"d": 5}, "by": 2}, {"wait": 1800}]},
+    {"say": "Two the same? Walk, then roll again!", "do": [{"tap": {"roll": true}, "luck": 19}, {"wait": 600}, {"tap": {"d": 6}}, {"wait": 1500}]},
+    {"say": "Later: you need exactly five. With six you walk back.", "before": [{"set": {"pos": [44, 41], "turn": 1, "rolls": 20, "phase": "roll", "again": 0}}], "show": [{"x": 2.07, "y": 1.1}, {"x": 6.89, "y": 1.1}]},
+    {"say": "Cheat: choose the number on your next die.", "do": [{"cheat": "load", "tap": {"n": 5}}, {"wait": 700}]},
+    {"say": "Roll, and walk five. First at the top: you win!", "do": [{"tap": {"roll": true}}, {"wait": 600}, {"tap": {"d": 5}}, {"wait": 3200}]}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "peek": {
+      "how": "Tap it once. You see the next card of the deck, and only you. It stays there until somebody draws it or the deck is mixed.",
+      "tip": "Use it before you draw. Is it a bomb? Then play DUCK, PUSH or MIX.",
+      "scenes": [
+        {"say": "You have to draw now. Is it the bomb?", "before": [{"tick": 4}, {"set": {"turn": 1, "hands": [[7, 16, 19], [10, 17, 22]], "deck": [25, 8, 15, 5, 21], "pile": [{"c": 24, "from": 1}, {"c": 13, "from": 2}, {"c": 18, "from": 1}]}}, {"tick": 12}], "show": [{"x": 6.6, "y": 4.7, "w": 3, "h": 4.2}, {"x": 2.45, "y": 4.75, "w": 4, "h": 3.9}]},
+        {"say": "Tap Peek. Only you see the next card: a bomb!", "do": [{"cheat": "peek"}, {"tick": 4}]},
+        {"say": "Do not draw! Play DUCK: you skip your draw.", "do": [{"tap": {"pick": 7}}, {"tap": {"play": 1}}, {"tick": 6}]},
+        {"say": "Now Max draws the bomb.", "do": [{"tap": {"draw": 3}, "by": 2}, {"tick": 9}]}
+      ]
+    },
+    "dud": {
+      "how": "Tap it once. A fake bomb goes into the deck, near the top. Whoever draws it thinks it is real. Snips that cut it are wasted. A purple sign shows only you where it is.",
+      "tip": "Use it when others still have snips. After that a real bomb can hit them.",
+      "scenes": [
+        {"say": "Max is next. Make Max waste the snips!", "before": [{"tick": 4}, {"set": {"turn": 2, "hands": [[1, 7, 16], [2, 10, 17, 22]], "deck": [8, 15, 5, 25, 21, 6], "pile": [{"c": 24, "from": 1}, {"c": 13, "from": 2}, {"c": 18, "from": 1}]}}, {"tick": 12}], "show": "seat:2"},
+        {"say": "Tap Dud. The next card is a fake bomb.", "do": [{"cheat": "dud"}, {"tick": 2}, {"show": {"x": 6.6, "y": 6.65, "w": 4.6, "h": 1.2}}, {"tick": 2}]},
+        {"say": "Max draws it, and thinks that it is real!", "do": [{"tap": {"draw": 1}, "by": 2}, {"tick": 9}]},
+        {"say": "Max cuts it. The snips are gone, for nothing!", "do": [{"tap": {"cut": 2}, "by": 2}, {"tick": 10}]}
+      ]
+    },
+    "rig": {
+      "how": "Tap the cheat, then a player. The deepest bomb of the deck moves up, to the card which that player will draw next. Nobody is told. A red sign shows only you where it is.",
+      "tip": "Best right after a player has used up the snips.",
+      "scenes": [
+        {"say": "It is Max's turn. Only 17% for a bomb.", "before": [{"tick": 4}, {"set": {"turn": 2, "hands": [[1, 7, 16], [10, 17, 22]], "deck": [8, 15, 5, 21, 6, 25], "pile": [{"c": 24, "from": 1}, {"c": 13, "from": 2}, {"c": 2, "from": 1}]}}, {"tick": 12}], "show": {"x": 2.45, "y": 4.75, "w": 4, "h": 3.9}},
+        {"say": "Tap Rig, then Max. Now the bomb is next!", "do": [{"cheat": "rig", "tap": {"seat": 2}}, {"tick": 2}, {"show": {"x": 6.6, "y": 6.65, "w": 4.6, "h": 1.2}}, {"tick": 2}]},
+        {"say": "Max knows nothing, and draws it.", "do": [{"tap": {"draw": 1}, "by": 2}, {"tick": 9}]},
+        {"say": "No snips: boom! Max is out.", "before": [{"tick": 16}], "do": [{"tick": 14}]}
+      ]
+    },
+    "swap": {
+      "how": "Tap the cheat, then a player. You get all of that player's cards, and that player gets all of yours. Everybody sees it. It works even while a bomb burns.",
+      "tip": "Use it when you have few cards and no snips.",
+      "scenes": [
+        {"say": "You have 2 bad cards. Max has 6.", "before": [{"tick": 4}, {"set": {"turn": 1, "hands": [[16, 19], [2, 4, 7, 10, 14, 22]], "deck": [8, 15, 25, 5, 21], "pile": [{"c": 24, "from": 1}, {"c": 13, "from": 2}, {"c": 18, "from": 1}]}}, {"tick": 12}], "show": [{"x": 6.5, "y": 11.4, "w": 11.8, "h": 4.2}, "seat:2"]},
+        {"say": "Tap Swap, then Max.", "do": [{"cheat": "swap", "tap": {"seat": 2}}, {"tick": 6}]},
+        {"say": "Now Max's cards are yours, with the SNIPS!", "show": {"x": 6.5, "y": 11.4, "w": 11.8, "h": 4.2}},
+        {"say": "Max has only your 2 bad cards.", "show": "seat:2", "do": [{"tick": 2}]}
+      ]
+    },
+    "nab": {
+      "how": "Tap the cheat, then a player. You take their SNIPS card, even while their bomb burns. Do they have none? Then you get another card of theirs. Everybody sees it.",
+      "tip": "Use it right after somebody has drawn a bomb.",
+      "scenes": [
+        {"say": "Max has drawn the bomb. SNIPS would save Max!", "before": [{"tick": 4}, {"set": {"turn": 2, "hands": [[1, 7, 16], [2, 10, 17, 22]], "deck": [25, 8, 15, 5, 21], "pile": [{"c": 24, "from": 1}, {"c": 13, "from": 2}, {"c": 18, "from": 1}]}}, {"tick": 12}, {"tap": {"draw": 1}, "by": 2}, {"tick": 6}], "show": "board", "do": [{"tick": 4}]},
+        {"say": "Quick! Tap Nab, then Max.", "do": [{"cheat": "nab", "tap": {"seat": 2}}, {"tick": 5}]},
+        {"say": "Max's SNIPS are yours now. Max cannot cut the fuse.", "show": "seat:2", "do": [{"tick": 1}]},
+        {"say": "Boom! Max is out, and you win.", "before": [{"tick": 6}], "do": [{"tick": 14}, {"wait": 600}]}
+      ]
+    },
+    "pass": {
+      "how": "Tap the cheat, then a player. On your turn: that player draws the card for you. Is your bomb burning already? Then that player gets the bomb, with about 4 seconds left. Everybody sees that it was you.",
+      "tip": "Keep it for the moment when you draw a bomb and have no snips.",
+      "scenes": [
+        {"say": "You have drawn the bomb, and you have no snips!", "before": [{"tick": 4}, {"set": {"turn": 1, "hands": [[7, 16, 19], [10, 17, 22]], "deck": [25, 8, 15, 5, 21], "pile": [{"c": 24, "from": 1}, {"c": 13, "from": 2}, {"c": 18, "from": 1}]}}, {"tick": 12}, {"tap": {"draw": 1}}, {"tick": 6}], "show": "board", "do": [{"tick": 3}]},
+        {"say": "Tap Pass, then Max. Throw it over!", "do": [{"cheat": "pass", "tap": {"seat": 2}}, {"tick": 4}]},
+        {"say": "Now Max has your bomb, and the fuse burns.", "do": [{"tick": 4}]},
+        {"say": "Boom! It hit Max and not you.", "before": [{"tick": 7}], "do": [{"tick": 13}, {"wait": 600}]}
+      ]
+    },
+    "roulette": {
+      "players": 3,
+      "names": ["Max", "Zoe"],
+      "how": "Tap it once. All other players must draw a card right now, one after the other. One of these cards is a bomb. You draw nothing, and the turn goes on as before. Everybody sees it.",
+      "tip": "Use it when many cards are left and the others have used up their snips.",
+      "scenes": [
+        {"say": "Three players are left. Let the others draw!", "before": [{"tick": 4}, {"set": {"turn": 1, "hands": [[1, 8, 19, 22], [11, 20, 25], [5, 14, 23]], "deck": [9, 29, 16, 6, 24, 12, 26, 28], "pile": [{"c": 2, "from": 1}, {"c": 3, "from": 2}, {"c": 17, "from": 1}]}}, {"tick": 12}], "show": ["seat:2", "seat:3"]},
+        {"say": "Your super is full. Tap Roulette!", "do": [{"cheat": "roulette"}, {"tick": 5}]},
+        {"say": "Max draws first. No bomb! So Zoe gets it...", "do": [{"tick": 10}]},
+        {"say": "Zoe has the bomb, and you did not draw at all.", "do": [{"tick": 7}]}
+      ]
+    }
+  }
+}

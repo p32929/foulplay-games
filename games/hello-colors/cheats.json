@@ -1,0 +1,66 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "virus": {
+      "how": "Tap the cheat, then a letter. It turns green and fits every colour, but only for you. After every 3 taps of the other player it spreads, to 3 letters at most. They heal a letter with a tap. You both see it.",
+      "tip": "Put it on a letter with the wrong colour. Green, but not by you? Tap it to heal it.",
+      "scenes": [
+        {"say": "Two letters are still red. The rest is yellow.", "before": [{"set": {"colors": [2, 2, 1, 2, 2, 2, 2, 1, 2, 2], "taps": 120, "n": 120, "jump_at": 124, "at": [2, 9]}}], "show": [{"x": 5.5, "y": 2.5, "w": 2, "h": 4}, {"x": 5.5, "y": 6.5, "w": 2, "h": 4}]},
+        {"say": "Tap Virus, then a red letter. Now it is sick.", "do": [{"cheat": "virus", "tap": {"cell": 8}}, {"wait": 900}]},
+        {"say": "For you it fits every colour. Not for Max!", "show": {"x": 5.5, "y": 6.5, "w": 2, "h": 4}},
+        {"say": "So only one red letter is left. Tap it: you win!", "do": [{"tap": {"cell": 3}}, {"wait": 2200}]}
+      ]
+    },
+    "backfire": {
+      "how": "Tap it once. The next 5 taps of the other player go wrong: the letter gets a colour nobody needs. Their word stands on its head. Near the end of a match it is only 2 taps. They see that it was you.",
+      "tip": "Use it when the other player needs only one or two more letters.",
+      "scenes": [
+        {"say": "Two letters to go, and Max is fast.", "before": [{"set": {"colors": [2, 2, 1, 2, 2, 2, 2, 1, 2, 2], "taps": 120, "n": 120, "jump_at": 124, "at": [2, 9]}}], "show": [{"x": 5.5, "y": 2.5, "w": 2, "h": 4}, {"x": 5.5, "y": 6.5, "w": 2, "h": 4}]},
+        {"say": "Tap Backfire. Max's next 5 taps go wrong.", "do": [{"cheat": "backfire"}, {"show": "seat:2"}, {"wait": 1200}]},
+        {"say": "Max taps the red L. It gets another wrong colour!", "do": [{"tap": {"cell": 3}, "by": 2}, {"show": {"x": 5.5, "y": 2.5, "w": 2, "h": 4}}, {"wait": 1100}]},
+        {"say": "Your taps still work. Now you win!", "do": [{"tap": {"cell": 3}, "luck": 1}, {"wait": 500}, {"tap": {"cell": 8}}, {"wait": 2200}]}
+      ]
+    },
+    "freeze": {
+      "how": "Tap it once. Up to 3 letters with a wrong colour freeze, but only for the other player: they need 3 taps to break the ice on each. You can tap them as always. Near the end it is only 1 letter. You both see it.",
+      "tip": "Use it when few letters are wrong. Then the other player has to break ice first.",
+      "scenes": [
+        {"say": "Three letters to go. Max is as fast as you.", "before": [{"set": {"colors": [2, 2, 1, 2, 2, 1, 2, 2, 1, 2], "taps": 120, "n": 120, "jump_at": 124, "at": [2, 10]}}], "show": [{"x": 5.5, "y": 2.5, "w": 2, "h": 4}, {"x": 1.5, "y": 6.5, "w": 2, "h": 4}, {"x": 7.5, "y": 6.5, "w": 2, "h": 4}]},
+        {"say": "Tap Freeze. For Max these letters are ice now.", "do": [{"cheat": "freeze"}, {"wait": 1100}]},
+        {"say": "Max needs 3 taps to break the ice on each one.", "show": [{"x": 5.5, "y": 2.5, "w": 2, "h": 4}, {"x": 1.5, "y": 6.5, "w": 2, "h": 4}, {"x": 7.5, "y": 6.5, "w": 2, "h": 4}]},
+        {"say": "There is no ice for you. Tap, tap, tap: you win!", "do": [{"tap": {"cell": 3}}, {"tap": {"cell": 6}}, {"tap": {"cell": 9}}, {"wait": 1400}]}
+      ]
+    },
+    "shake": {
+      "how": "Tap it once. Three letters, picked by chance, get a new colour, never the most common one. Near the end of a match it is only 1 letter. You both see it.",
+      "tip": "Keep it for the moment when the other player needs only one more letter.",
+      "scenes": [
+        {"say": "Only one letter is wrong, but it is ice for you!", "before": [{"set": {"colors": [2, 2, 2, 2, 2, 2, 1, 2, 2, 2], "taps": 120, "n": 121, "jump_at": 124, "at": [7, 2], "ice": [[0, 0, 0, 0, 0, 0, 3, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]}}], "show": {"x": 3.5, "y": 6.5, "w": 2, "h": 4}},
+        {"say": "Max wins with the next tap. Quick, tap Shake!", "do": [{"cheat": "shake", "luck": 9}, {"wait": 1500}]},
+        {"say": "Three more letters are wrong. Max cannot win yet.", "show": [{"x": 3.5, "y": 2.5, "w": 2, "h": 4}, {"x": 1.5, "y": 6.5, "w": 2, "h": 4}, {"x": 7.5, "y": 6.5, "w": 2, "h": 4}]},
+        {"say": "You have time again. Make them yellow!", "do": [{"tap": {"cell": 2}, "luck": 1}, {"wait": 900}]}
+      ]
+    },
+    "splat": {
+      "how": "Tap the cheat, then a letter. That letter and the ones beside it in the same word get the most common colour at once. It heals a virus of the other player too. You both see it.",
+      "tip": "Tap the middle one of three wrong letters: then you get all three.",
+      "scenes": [
+        {"say": "Four letters are wrong. Three stand side by side.", "before": [{"set": {"colors": [2, 2, 1, 2, 2, 2, 1, 4, 5, 2], "taps": 120, "n": 120, "jump_at": 124, "at": [2, 10]}}], "show": {"x": 5.5, "y": 6.5, "w": 6, "h": 4}},
+        {"say": "Tap Splat, then the one in the middle.", "do": [{"cheat": "splat", "tap": {"cell": 8}}, {"wait": 1500}]},
+        {"say": "All three are yellow now, with one cheat!", "show": {"x": 5.5, "y": 6.5, "w": 6, "h": 4}},
+        {"say": "One tap for the last letter, and you win!", "do": [{"tap": {"cell": 3}}, {"wait": 2200}]}
+      ]
+    },
+    "flood": {
+      "how": "Tap it once. All letters get the most common colour, but two. Those two are frozen for the other player: 3 taps each to break the ice. For you there is no ice. You both see it.",
+      "tip": "Tap the two letters as fast as you can, before the other player breaks the ice.",
+      "scenes": [
+        {"say": "The word is still full of colours. Nobody is close.", "before": [{"set": {"colors": [1, 2, 2, 3, 4, 1, 5, 6, 2, 3], "taps": 80, "n": 80, "jump_at": 83, "at": [2, 9]}}], "show": "board"},
+        {"say": "Your super is full. Tap Flood!", "do": [{"cheat": "flood", "luck": 8}, {"wait": 2000}]},
+        {"say": "Two letters are left. For Max they are ice.", "show": [{"x": 3.5, "y": 2.5, "w": 2, "h": 4}, {"x": 7.5, "y": 6.5, "w": 2, "h": 4}]},
+        {"say": "Not for you. Tap both, and you win!", "do": [{"tap": {"cell": 2}, "luck": 1}, {"wait": 500}, {"tap": {"cell": 9}}, {"wait": 2200}]}
+      ]
+    }
+  }
+}

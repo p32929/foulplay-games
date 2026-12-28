@@ -1,0 +1,22 @@
+{
+  "name": "Memory Match",
+  "description": "LIVE: grab the best pairs. Beware of the clown",
+  "players": 2,
+  "budget": 100,
+  "color": "#FF0099",
+  "icon": "cards",
+  "version": "3.0.0",
+  "how": {
+    "goal": "Get more points from pairs than the other player.",
+    "steps": [
+      "Both play at the same time on the same 16 cards. There are no turns.",
+      "Tap a card to turn it over. Then tap a second one.",
+      "The same picture twice: the pair is yours.",
+      "Two different pictures: they turn back. Remember where they are."
+    ],
+    "win": "When all pairs are found, the most points win. A pair gives 1 point and the pair with the gold star gives 2.",
+    "tips": [
+      "Watch the cards the other player turns over. You see them too."
+    ]
+  }
+}

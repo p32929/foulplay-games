@@ -1,0 +1,73 @@
+{
+  "players": 2,
+  "names": ["Max"],
+  "cheats": {
+    "sneak": {
+      "how": "Tap the cheat, then one of the red cells: 1 or 2 cells forward or back. It works at any time, even when it is not your turn. A rival who stands alone there is knocked out. Everybody sees it.",
+      "tip": "Use it to land on a rival, to step onto a safe star, or to walk the last cell home.",
+      "scenes": [
+        {"say": "Max rolls next, and stands 2 cells ahead of you.", "before": [{"set": {"turn": 2, "roller": 2, "pos": [[15, 0], [43, 0]]}}], "show": [{"sprite": "p1.1"}, {"sprite": "p2.1"}]},
+        {"say": "Tap Sneak, then the red +2.", "do": [{"cheat": "sneak", "tap": {"piece": 1, "step": 2}}, {"wait": 1300}]},
+        {"say": "You land on Max. That piece is back at the start!", "show": {"sprite": "p2.1"}}
+      ]
+    },
+    "trap": {
+      "how": "Tap the cheat, then an empty cell of the road. The first rival who reaches it stops there and flies back 6 cells. Only you see the trap, and nobody is told.",
+      "tip": "Put it 1 to 6 cells in front of a rival who is nearly home.",
+      "scenes": [
+        {"say": "Max is on the way home.", "before": [{"set": {"turn": 2, "roller": 2, "pos": [[9, 0], [40, 0]]}}], "show": {"sprite": "p2.1"}},
+        {"say": "Tap Trap, then a cell in front of Max.", "do": [{"cheat": "trap", "tap": {"cell": 16}}, {"wait": 700}]},
+        {"say": "Max cannot see it, rolls and runs into it: boom!", "do": [{"tap": {"roll": true}, "by": 2, "luck": 2}, {"wait": 2400}]},
+        {"say": "6 cells back for Max!", "show": {"sprite": "p2.1"}}
+      ]
+    },
+    "load": {
+      "how": "Tap the cheat, then a number from 1 to 6. On your turn the die rolls it at once. If you wait for your turn, it is your next roll, and only you can see that.",
+      "tip": "Count the cells to a rival and pick that number. Or pick a 6 to bring a piece out.",
+      "scenes": [
+        {"say": "It is your turn. Max stands 4 cells ahead.", "before": [{"set": {"turn": 1, "roller": 1, "pos": [[7, 0], [37, 0]]}}], "show": [{"sprite": "p1.1"}, {"sprite": "p2.1"}]},
+        {"say": "Tap Load, then the 4. The die has to show it!", "do": [{"cheat": "load", "tap": {"number": 4}}, {"wait": 2500}]},
+        {"say": "You hit Max. That piece must start again.", "show": {"sprite": "p2.1"}}
+      ]
+    },
+    "shove": {
+      "how": "Tap the cheat, then a piece of a rival. It slides 6 cells back, but never behind its first cell. This works on a star and on the last cells before home too. Everybody sees it.",
+      "tip": "Best on a piece that is nearly home. Or push it to a cell you can hit.",
+      "scenes": [
+        {"say": "Max's piece is nearly home.", "before": [{"set": {"turn": 1, "roller": 1, "pos": [[14, 0], [50, 0]]}}], "show": {"sprite": "p2.1"}},
+        {"say": "Tap Shove, then that piece.", "do": [{"cheat": "shove", "tap": {"seat": 2, "piece": 1}}, {"wait": 900}]},
+        {"say": "6 cells back! Now it stands in front of you.", "show": [{"sprite": "p1.1"}, {"sprite": "p2.1"}]},
+        {"say": "You roll a 4 and knock it out.", "do": [{"tap": {"roll": true}, "luck": 1}, {"wait": 2700}]}
+      ]
+    },
+    "steal": {
+      "how": "Tap it while somebody else has the turn. The die flies to you: you roll now, and they lose this turn. After you comes the player after them. Everybody sees it.",
+      "tip": "Use it when a rival stands close behind you and could knock you out.",
+      "scenes": [
+        {"say": "It is Max's turn, and Max is right behind you!", "before": [{"set": {"turn": 2, "roller": 2, "pos": [[19, 0], [42, 0]]}}], "show": [{"sprite": "p1.1"}, {"sprite": "p2.1"}]},
+        {"say": "Tap Steal. The die flies over to you.", "do": [{"cheat": "steal"}, {"wait": 1100}]},
+        {"say": "You roll and run away. Max's turn is gone.", "do": [{"tap": {"roll": true}, "luck": 2}, {"wait": 2200}]}
+      ]
+    },
+    "swap": {
+      "how": "Tap the cheat, then a rival with a red ring. Your piece and theirs change places. The number shows how many cells you gain. Only rivals who are further on your way can be picked. Everybody sees it.",
+      "tip": "Keep it until a rival is nearly home and your own piece has just started.",
+      "scenes": [
+        {"say": "You have just started. Max is nearly home.", "before": [{"set": {"turn": 1, "roller": 1, "pos": [[3, 0], [49, 0]]}}], "show": [{"sprite": "p1.1"}, {"sprite": "p2.1"}]},
+        {"say": "Tap Swap, then Max. The number is your gain.", "do": [{"cheat": "swap", "tap": {"seat": 2, "piece": 1}}, {"wait": 1500}]},
+        {"say": "You are 20 cells further. Max must walk again!", "show": [{"sprite": "p1.1"}, {"sprite": "p2.1"}]}
+      ]
+    },
+    "flip": {
+      "players": 3,
+      "names": ["Max", "Zoe"],
+      "how": "Tap it once. Every rival piece on the road falls back to half of its way. Your own pieces stay where they are, and pieces on the last cells before home are safe. Everybody sees it.",
+      "tip": "The further the rivals are, the more they lose. Use it late.",
+      "scenes": [
+        {"say": "Max and Zoe are far ahead of you.", "before": [{"set": {"turn": 1, "roller": 1, "pos": [[20, 0], [45, 30], [48, 26]]}}], "show": [{"sprite": "p2.1"}, {"sprite": "p3.1"}]},
+        {"say": "Your super is full. Tap Flip!", "do": [{"cheat": "flip"}, {"wait": 2300}]},
+        {"say": "All of them fall back to half of their way.", "show": [{"sprite": "p2.1"}, {"sprite": "p2.2"}, {"sprite": "p3.1"}, {"sprite": "p3.2"}]}
+      ]
+    }
+  }
+}
