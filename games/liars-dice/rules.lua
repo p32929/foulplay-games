@@ -129,6 +129,7 @@ end
 
 local function new_round(s, starter)
   s.phase, s.turn, s.bid, s.res, s.calm = "bid", starter, nil, nil, false
+  s.turns = s.turns + 1
   s.round = s.round + 1
   for i = 1, #s.players do
     s.said[i] = false
@@ -162,7 +163,7 @@ end
 
 function init(players)
   local s = { players = players, out = {}, quit = {}, dice = {}, said = {}, gag = {}, rattle = {}, fin = {},
-              idle = {}, turn = 1, round = 0, rolls = 0, since = 0, ready = 0, n = 0, log = {}, phase = "bid" }
+              idle = {}, turn = 1, turns = 0, round = 0, rolls = 0, since = 0, ready = 0, n = 0, log = {}, phase = "bid" }
   s.start = START[#players] or 3
   for i = 1, #players do
     s.idle[i] = 0
@@ -179,7 +180,7 @@ local function bid(s, seat, n, f, ts, hurried)
   s.bid = { seat = seat, n = n, f = f, id = s.n + 1 }
   s.said[seat] = { n = n, f = f }
   event(s, "bid", seat, { hurried = hurried })
-  s.turn, s.since, s.left = next_seat(s, seat), ts, nil
+  s.turn, s.since, s.left, s.turns = next_seat(s, seat), ts, nil, s.turns + 1
 end
 
 local function liar(s, seat, ts, hurried)
@@ -310,7 +311,7 @@ function leave(s, uid, ctx)
       event(s, "round", s.turn)
       s.since, s.ready = ctx.ts, ctx.ts + 900
     elseif s.turn == seat then
-      s.turn, s.since, s.left = next_seat(s, seat), ctx.ts, nil
+      s.turn, s.since, s.left, s.turns = next_seat(s, seat), ctx.ts, nil, s.turns + 1
     end
   end
   return s
@@ -318,6 +319,9 @@ end
 
 -- The last one in wins; then who went out last. Who left is not named and
 -- shares the last place.
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
+
 function outcome(s)
   if s.phase ~= "over" then return nil end
   local ranking = {}
@@ -329,7 +333,7 @@ function outcome(s)
   return { winner = ranking[1], ranking = ranking }
 end
 
--- ── cheats: any time while people bid, also when it is not your turn ──
+-- ── cheats: while people bid, also when it is not your turn, one a turn ──
 
 local WAIT = "Wait for the next roll"
 

@@ -528,6 +528,9 @@ function tick(s, ctx)
   return s
 end
 
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.round end
+
 function outcome(s) return s.result end
 
 -- ── moves ───────────────────────────────────────────────────────────────────

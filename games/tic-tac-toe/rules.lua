@@ -2,7 +2,7 @@
 --
 -- Seats are 1 and 2; board cells hold 0 (empty), 1 or 2. Three in a row wins.
 -- A move is { cell = 1..9 }. Cheats do not use up your turn, and you may cheat
--- at any time. When a cheat makes a line for both players, the cheater's counts.
+-- on any turn, also the other one's, once a turn. When a cheat makes a line for both players, the cheater's counts.
 
 manifest = {
   cheats = {
@@ -150,7 +150,7 @@ end
 -- sick: the seat that infected the mark; traps[seat]: 1 where that seat rigged a cell.
 function init(players)
   return { board = zeros(), ids = zeros(), sick = zeros(), traps = { zeros(), zeros() },
-           turn = 1, players = players, n = 0, by = 1, log = {} }
+           turn = 1, turns = 0, players = players, n = 0, by = 1, log = {} }
 end
 
 local function line_of(s, seat)
@@ -187,7 +187,7 @@ function move(s, a, ctx)
   if not whole(a.cell, 1, N * N) then return nil, "cell out of range" end
   if s.board[a.cell] ~= 0 then return nil, "cell taken" end
 
-  s.turn = 3 - seat
+  s.turn, s.turns = 3 - seat, s.turns + 1
   s.traps[seat][a.cell] = 0
   local f
   if s.traps[3 - seat][a.cell] == 1 then
@@ -208,6 +208,9 @@ function move(s, a, ctx)
   end
   return s
 end
+
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
 
 function outcome(s)
   local first = s.by
@@ -511,7 +514,7 @@ local function advice(s, me)
   for i = 1, N * N do
     if s.traps[3 - me][i] == 1 and s.board[i] == 0 then return "One empty cell is rigged. Guess which..." end
   end
-  return "Three in a row wins. Cheat whenever you like"
+  return "Three in a row wins. One cheat a turn"
 end
 
 function view(s, ctx)

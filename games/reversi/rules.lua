@@ -184,7 +184,7 @@ local function settle(s, f)
   while true do
     if can_move(s.board, s.turn) then return end
     if can_move(s.board, 3 - s.turn) then
-      s.turn = 3 - s.turn
+      s.turn, s.turns = 3 - s.turn, s.turns + 1
       return
     end
     local b = table.remove(s.bombs, 1)
@@ -211,7 +211,7 @@ function init(players)
   board[at(3, 3)], board[at(4, 4)] = 2, 2
   board[at(3, 4)], board[at(4, 3)] = 1, 1
   ids[at(3, 3)], ids[at(3, 4)], ids[at(4, 3)], ids[at(4, 4)] = "a", "b", "c", "d"
-  return { board = board, ids = ids, bombs = {}, turn = 1, players = players, over = false, last = 0, n = 0, by = 1, log = {} }
+  return { board = board, ids = ids, bombs = {}, turn = 1, turns = 0, players = players, over = false, last = 0, n = 0, by = 1, log = {} }
 end
 
 -- Puts a disc down and flips what it traps. A bomb under it is put out.
@@ -245,10 +245,13 @@ function move(s, a, ctx)
     if b.left > 0 then left[#left + 1] = b else go_off(s, b, f) end
   end
   s.bombs = left
-  s.turn = 3 - seat
+  s.turn, s.turns = 3 - seat, s.turns + 1
   settle(s, f)
   return s
 end
+
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
 
 function outcome(s)
   if not s.over then return nil end

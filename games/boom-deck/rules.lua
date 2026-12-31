@@ -278,7 +278,7 @@ local function go_on(s)
     end
   end
   if s.out[s.turn] or s.owe <= 0 then
-    s.turn = next_seat(s, s.turn)
+    s.turn, s.turns = next_seat(s, s.turn), s.turns + 1
     s.owe, s.push = math.max(1, s.push), 0
     event(s, "turn", s.turn)
   end
@@ -289,7 +289,10 @@ local function go_on(s)
 end
 
 local function finish_draw(s)
-  if s.d and s.d.counts then s.owe = s.owe - 1 end
+  if s.d and s.d.counts then
+    s.owe = s.owe - 1
+    if s.owe > 0 then s.turns = s.turns + 1 end        -- one more turn for the same player
+  end
   go_on(s)
 end
 
@@ -328,7 +331,7 @@ end
 function init(players)
   local n = #players
   local s = { players = players, n = 0, time = 0, t = 0, log = {}, phase = "deal", step = 0, busy = 0,
-              turn = math.random(n), owe = 1, push = 0, clock = THINK, full = THINK, wheel = 0, queue = {}, fakes = 0,
+              turn = math.random(n), turns = 0, owe = 1, push = 0, clock = THINK, full = THINK, wheel = 0, queue = {}, fakes = 0,
               deck = {}, pile = {}, fly = {}, ko = {}, kind = {}, tag = {},
               out = {}, hands = {}, pick = {}, idle = {}, know = {}, mine = {}, off = {}, boo = {} }
   local snips, rest = {}, {}
@@ -411,6 +414,7 @@ local function play_card(s, seat, a)
     event(s, "mix", seat)
   elseif k == "duck" then
     s.owe = s.owe - 1
+    if s.owe > 0 then s.turns = s.turns + 1 end
     event(s, "duck", seat)
   else
     s.push, s.owe = math.min(4, s.owe + 1), 0
@@ -565,6 +569,9 @@ function leave(s, uid, ctx)
   elseif s.phase == "play" and (s.turn == seat or count_in(s) < 2) then go_on(s) end
   return s
 end
+
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
 
 function outcome(s, ctx)
   if count_in(s) > 1 or (s.phase == "boom" and s.t < SHOWN) then return nil end

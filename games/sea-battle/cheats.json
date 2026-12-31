@@ -911,7 +911,7 @@
      }
     },
     {
-     "say": "Boom works any time. Tap it, then the square beside.",
+     "say": "Boom works on their turn too. Tap it, then the square beside.",
      "do": [
       {
        "cheat": "boom",

@@ -143,7 +143,7 @@ end
 -- fire    per pile: is it burning
 function init(players)
   local s = { piles = {}, heap = { {}, {} }, glue = { 0, 0, 0 }, fire = { false, false, false }, made = 0,
-              turn = 1, players = players, extra = 0, winner = 0, n = 0, log = {} }
+              turn = 1, turns = 0, players = players, extra = 0, winner = 0, n = 0, log = {} }
   for p = 1, PILES do
     s.piles[p] = {}
     for k = 1, START[p] do s.piles[p][k] = new_stick(s) end
@@ -187,7 +187,7 @@ function move(s, a, ctx)
   if bang then
     e = event(s, "bang", { seat = seat, pile = a.pile, at = bang, take = a.take })
     table.remove(pile, bang)
-    s.extra, s.turn = 0, 3 - seat
+    s.extra, s.turn, s.turns = 0, 3 - seat, s.turns + 1
   else
     local ids, heap = {}, s.heap[seat]
     for _ = 1, a.take do
@@ -203,11 +203,15 @@ function move(s, a, ctx)
       return s
     end
     if s.extra > 0 then s.extra = s.extra - 1 else s.turn = 3 - seat end
+    s.turns = s.turns + 1
   end
   if #pile == 0 then s.glue[a.pile] = 0 end
   e.burnt = burn(s)
   return s
 end
+
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
 
 function outcome(s)
   if s.winner ~= 0 then return { winner = s.players[s.winner], message = "The last stick decides" } end
@@ -311,6 +315,7 @@ function cheat_tornado(s, a, ctx)
     end
     table.insert(s.piles[p], k)
   end
+  if s.turn ~= seat then s.turns = s.turns + 1 end
   s.turn, s.extra = seat, 0
   event(s, "tornado", { seat = seat })
   return s

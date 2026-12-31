@@ -174,7 +174,7 @@ function init(players)
   local h, v, fh, fv, boxes, flags = {}, {}, {}, {}, {}, {}
   for i = 1, (N + 1) * N do h[i], v[i], fh[i], fv[i] = 0, 0, 0, 0 end
   for i = 1, N * N do boxes[i], flags[i] = 0, 0 end
-  return { h = h, v = v, fakes = { h = fh, v = fv }, boxes = boxes, flags = flags, turn = 1, players = players,
+  return { h = h, v = v, fakes = { h = fh, v = fv }, boxes = boxes, flags = flags, turn = 1, turns = 0, players = players,
            n = 0, by = 1, log = {} }
 end
 
@@ -228,8 +228,12 @@ function move(s, a, ctx)
     end
   end
   if not scored then s.turn = 3 - seat end
+  s.turns = s.turns + 1                                -- a closed box: one more turn
   return s
 end
+
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
 
 function outcome(s)
   for i = 1, N * N do

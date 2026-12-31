@@ -14,7 +14,7 @@
 --     until one is empty. Only +2, +4, a catch and cheats still hand out cards.
 --     Many cheats hand out cards faster than turns take them away, so the clock
 --     counts too: LAST CALL after LATE ms, and at END ms the fewest cards win.
---  7. Cheats work at any time, not only in your turn. The last card of a hand
+--  7. Cheats work in any turn, not only your own, one a turn. The last card of a hand
 --     cannot be slipped or sneaked away: it has to be played.
 --  8. A mirror sends the next bad thing back to who did it: a +2 or +4 card,
 --     a catch, a slip, a spy, the rain. Only the super goes through it.
@@ -23,7 +23,7 @@ manifest = {
   tick = 1000,
   cheats = {
     paint  = { cost = 15, cooldown = 8, target = "color",
-               icon = "format_paint_rounded", description = "Change the colour in play, at any time" },
+               icon = "format_paint_rounded", description = "Change the colour in play, even on their turn" },
     mirror = { secret = true, cost = 15, cooldown = 10, target = "none",
                icon = "shield_rounded", description = "The next bad thing done to you hits them instead" },
     slip   = { cost = 20, cooldown = 9, target = "player",
@@ -441,6 +441,9 @@ end
 -- Never needed so far: only so that no match can go on for ever.
 local function limit(s) return 200 end
 
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
+
 function outcome(s)
   if not s.dealt then return nil end
   local done = s.over or s.turns >= limit(s)
@@ -759,6 +762,14 @@ local function newest(s, me)
   return nil
 end
 
+-- The line under the banner while somebody else plays.
+local function cheat_line(ctx)
+  for _, c in pairs(ctx.cheats or {}) do
+    if c.used then return "You cheated this turn" end
+  end
+  return "Good time for a cheat"
+end
+
 function view(s, ctx)
   local result = ctx.outcome or outcome(s)
   local me = seat_of(s, ctx.me) or 1
@@ -877,7 +888,7 @@ function view(s, ctx)
       or s.call and "LAST CALL! Every card fits"
       or left <= math.max(4, #s.players) and "LAST CALL in " .. left .. (left == 1 and " turn" or " turns") .. ": then every card fits"
       or mine and (s.drawn and "Play the card you drew, or keep it" or "Same colour or same sign, or draw")
-      or "Good time for a cheat"
+      or cheat_line(ctx)
     banner = { type = "banner", text = title, hint = hint, mine = won == me or not result and (mine or arming or not s.dealt and playing) and true or false,
                icon = s.mirror[me] and "shield_rounded" or result and "flag_rounded" or (mine or arming or not s.dealt) and "touch_app_rounded" or "hourglass_top_rounded" }
   end

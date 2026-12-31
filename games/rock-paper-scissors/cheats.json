@@ -55,7 +55,7 @@
     "slap": {
       "players": 3,
       "names": ["Max", "Zoe"],
-      "how": "Tap it once, at any time. Everybody else loses a heart at once. It never takes the last heart. Everybody sees it.",
+      "how": "Tap it once. Everybody else loses a heart at once. It never takes the last heart. Everybody sees it.",
       "tip": "Use it while the others still have 2 hearts or more.",
       "scenes": [
         {"say": "You are behind. Max has 5 hearts and Zoe has 4.", "before": [{"set": {"round": 5, "left": 16, "lives": [3, 5, 4], "last": [2, 1, 3], "pick": [2, 1, 3], "duels": [{"a": 1, "b": 2, "robot": 1, "fun": false}, {"a": 3, "b": 0, "robot": 2, "fun": false}], "met": [2, 1, 0]}}], "show": ["seat:2", "seat:3"]},

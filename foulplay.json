@@ -32,7 +32,7 @@
       "files": {
         "cheats.json": { "sha256": "608e5bcaa2cf4d5e09d0d4c310c0d4b8bc33167c25e4ba04385d56d6d754fc3d", "size": 7157 },
         "game.json": { "sha256": "8112c7b7d5770582bf39cbaca02dad428180ad5f1e54a81cbc29e51d0546bebe", "size": 929 },
-        "rules.lua": { "sha256": "b03f8892fe6f9b9fcd521d4fe698da54f28f0931a433a0ca6faeb9a9e1e30c32", "size": 46296 },
+        "rules.lua": { "sha256": "2e64cddbca4ad5c57a9aee0001c92a8b6546ac658e2b870be90850238d5a63db", "size": 46394 },
         "tutorial.json": { "sha256": "95fb63e49e392ad8e63891d748a826fd4a766d13f5cdf95450bc56a124373835", "size": 1955 }
       }
     },
@@ -74,7 +74,7 @@
       "files": {
         "cheats.json": { "sha256": "a160a0cc3634f4d96dcada1769095339ec2665496b2169e6e3fb071a9c1ec8c2", "size": 6856 },
         "game.json": { "sha256": "0422b80e034c0a27b807e5b0dfc194290bcb0ea15aa861b86689ae3c9a16a4da", "size": 1024 },
-        "rules.lua": { "sha256": "fbef1869461b7889f490a6aeb56e4116897efd8cdcaab24277d7372a870d8177", "size": 71665 },
+        "rules.lua": { "sha256": "64dfd89812e998991a45463e79eaf09a8b9b4ea891d13a1126359f925cc451a5", "size": 71942 },
         "tutorial.json": { "sha256": "d1d57fca52b196be83826627f4a309bb6666616ce834988008a223e9c75fcec4", "size": 1745 }
       }
     },
@@ -88,7 +88,7 @@
       "files": {
         "cheats.json": { "sha256": "25caa4929efe9cfc573ebf3b510863c9bbcfaf9a15aff12406429ce58f20cfda", "size": 5710 },
         "game.json": { "sha256": "2ba5c43d6a5f051988c0d4b1ae94766825c8d0f89279b176150b547c795edf96", "size": 666 },
-        "rules.lua": { "sha256": "3a036c663cec3c5ab5680b4e07651009d7da03b94e94bf0a8866a168cfc65f99", "size": 22630 },
+        "rules.lua": { "sha256": "4abc0c02a222577e81de8a0b4192d60d7c6504d60385e33150db764266ae45ba", "size": 22761 },
         "tutorial.json": { "sha256": "3a926d005213ce6a792c4b799c59a7ff2e655e310024bc0c35b9d5f90cf27b09", "size": 1112 }
       }
     },
@@ -102,7 +102,7 @@
       "files": {
         "cheats.json": { "sha256": "d5ac1c9a8d01392f799a17a13c1b4d6c1d695aa8e0d4dca3630ffe0609392dad", "size": 5165 },
         "game.json": { "sha256": "99b2447acba2fa0eadaf69a09fdd925329bc3c4f77e53300dd98a8b9b2b4ace0", "size": 634 },
-        "rules.lua": { "sha256": "2c6fea8f15550a876bd8d26d6de98e8e51eaaaf940b7ec7ad98d5caea3ef41de", "size": 25511 },
+        "rules.lua": { "sha256": "168cf781fa852cc800e0e2491e6a67627a6b4b57d9047fbd6001e5b8b862c729", "size": 25706 },
         "tutorial.json": { "sha256": "ae8c74718b4a2df4d1067699f02d8db9ed10f1d4dc01a9fb335227de1ae986d6", "size": 1405 }
       }
     },
@@ -144,7 +144,7 @@
       "files": {
         "cheats.json": { "sha256": "cd46f51fb410bece956fa66030a1e9a58f03a9b7166c5d0502704ccd3f37fa0a", "size": 6314 },
         "game.json": { "sha256": "beba50f5d973e2cb87abf955e52ee86362b20263309e8e926da5a3bf4018a5c7", "size": 651 },
-        "rules.lua": { "sha256": "8caec2055d50497074097cfed4125e007e180b0682122d421ba1a499d818ecd1", "size": 21699 },
+        "rules.lua": { "sha256": "6c8bcd7e227f18ac5fda30292de9b7a85a3444ebe496b8d62fed3923098a60f6", "size": 21907 },
         "tutorial.json": { "sha256": "6eb70ddc764b61cb32fc9882ea32736fb422f9417b567fb61ae41a0b52f4fe78", "size": 1149 }
       }
     },
@@ -158,7 +158,7 @@
       "files": {
         "cheats.json": { "sha256": "6e61019cbee2eaa9e7c9c7b84d15706d861ce4a020b8ce868e603951734d7d75", "size": 8910 },
         "game.json": { "sha256": "a5464f834fbe5b370ca332c206b06de60eed2141de0f4f63d3a835a5227aea6f", "size": 989 },
-        "rules.lua": { "sha256": "f41de331e0aa72d7c1d3f34b8342d732aa80b73d7c5d3a3150f04302e1d44e95", "size": 42642 },
+        "rules.lua": { "sha256": "7c30b0ac6fd60718b094f2176c34a907b44d8cb914193e711a9015a2b2a3f155", "size": 42822 },
         "tutorial.json": { "sha256": "bdb1376f731bd301c5913f8647d96c9cd6f98f9f32eb4312ba9f6d2c302d7429", "size": 1917 }
       }
     },
@@ -172,7 +172,7 @@
       "files": {
         "cheats.json": { "sha256": "d17e7ebc243c2feda594af9c10a0c3b9cfaf97a7b134b2db587dce5cad532a4f", "size": 4426 },
         "game.json": { "sha256": "8c6aaffd5266e417e16c5c78e4912ca42a30158e4c5378236d55b1000a8cf4bb", "size": 831 },
-        "rules.lua": { "sha256": "205c9740f8cfd60231cf9550760329581f151722ffab66a06d424d8b0d615b8c", "size": 21071 },
+        "rules.lua": { "sha256": "9a7ccedc79d833f271e56008500075ab75a951fa6dd27dcb216ab98b82e2ac47", "size": 21168 },
         "tutorial.json": { "sha256": "2051e74fae3c5368392c49fe83d76eb9b7e1333547c3c3a75fd76ab5e85c97c8", "size": 1724 }
       }
     },
@@ -184,9 +184,9 @@
       "ok": true,
       "problems": [],
       "files": {
-        "cheats.json": { "sha256": "9ece2e58ac1287c9a3420fa6c056a80dcb900986897724ec9b721cb264fb59bb", "size": 5470 },
+        "cheats.json": { "sha256": "56680760b7bcbd27b33678cfa3fd357f04e41946ae858aeca5afd9b3f0b0f8cd", "size": 5457 },
         "game.json": { "sha256": "7dde531e66cb00d0c1a10b9dcbf7548c57f5e21e5b9ddb8f061457662bdc9627", "size": 1018 },
-        "rules.lua": { "sha256": "0d202b0e372dd603d2b074776964c07996be6948ab21bcddc6ecf30f3a06537f", "size": 47435 },
+        "rules.lua": { "sha256": "212ade678793bbd1360fc07acdfd12647aa367408f98c3031c122b58f73901fb", "size": 47761 },
         "tutorial.json": { "sha256": "670f454442e81e049143a3c0b0ccbb001684cb77a9947c98f7ba8cc0f1f97901", "size": 1510 }
       }
     },
@@ -228,7 +228,7 @@
       "files": {
         "cheats.json": { "sha256": "f6f349c17e715db22afb9696d92f0085f3ed2a056206287717647be0af194759", "size": 6422 },
         "game.json": { "sha256": "4d75fd42bcc9a31e726fbb0e69276781e2078bc01584c366a8edc915c6937338", "size": 1002 },
-        "rules.lua": { "sha256": "0f65545016182ca39badb848d9ad1cf24ee75c0e675edee9530b4420caf10a79", "size": 38792 },
+        "rules.lua": { "sha256": "44c7610c39fa6d3e59bc668826c0e6afa01a352afe10a2bbefb7de311203ffd7", "size": 38890 },
         "tutorial.json": { "sha256": "290256383e10982f84d54a62ff434c71ca0a547e5ed137729635d26fc1df843a", "size": 1270 }
       }
     },
@@ -240,9 +240,9 @@
       "ok": true,
       "problems": [],
       "files": {
-        "cheats.json": { "sha256": "77ed80b178ba8bf57fc7d4a15867b1d43de00310a412c8ceb5b67cc538154e3e", "size": 9952 },
+        "cheats.json": { "sha256": "023d418db87ce93bc5f873fd3f434c442000bb149ddd53bf529f84100c92f6a9", "size": 9944 },
         "game.json": { "sha256": "7c8fce4d255f212ada29f772a7f6d46858815f1253135247fb6caecbdea933b8", "size": 916 },
-        "rules.lua": { "sha256": "f303925a7ac322afafa071dbe3546935cce462e7e4386a7d25f029357633a74e", "size": 45864 },
+        "rules.lua": { "sha256": "c9399795cbbe564a45b2e58de0e57ec6ecb569d2e1870e16b9e34e61c9f18757", "size": 46195 },
         "tutorial.json": { "sha256": "229822a9170196983f6c79e162d8d23f2e566c5d979a418b80598c4ac798483c", "size": 1864 }
       }
     },
@@ -284,7 +284,7 @@
       "files": {
         "cheats.json": { "sha256": "cb773f52cc49d33f8176a07a3b6f9abf96c8d9f4185da179de1b94da2fcd118f", "size": 5614 },
         "game.json": { "sha256": "19e5eb5e0acf5ebd0b6ef965f5e81c81b020ffdb97f7532deb5c0cbaed9b2147", "size": 743 },
-        "rules.lua": { "sha256": "a98aa69d36c6f090aff346028617750f73093a5d80aa0bfb8d3b3e851a1297ce", "size": 28186 },
+        "rules.lua": { "sha256": "6b5287497bb5b0275a3b881de3476a4a6a1eabaf95eed6c2fa9dac3c244a3e21", "size": 28339 },
         "tutorial.json": { "sha256": "1d3918e961e7a78eddc1a27e65ebdd585222bf0da0c32f56574d3538e6f5516e", "size": 1439 }
       }
     },
@@ -296,9 +296,9 @@
       "ok": true,
       "problems": [],
       "files": {
-        "cheats.json": { "sha256": "ef8206e387575d02e00f7f92879741ade6787db982260bac1b342caacd78be7c", "size": 5249 },
+        "cheats.json": { "sha256": "0ff231e5470810ee6be194191eba1661c1d57d7a00780ec1df042c9dd8d53898", "size": 5236 },
         "game.json": { "sha256": "e044cd433c5afc5745fbd1d13ef00536e12c99bb1d5c637ca6eaf39642ea3690", "size": 899 },
-        "rules.lua": { "sha256": "b128bae5432ca7b7dc9a3799d51060dd645b75ac85cfbc614478fd9e9bb16f58", "size": 32676 },
+        "rules.lua": { "sha256": "bd1b0d594017530499e18997156b6819992f1b6a64790808ed9992730d6d5c4c", "size": 32774 },
         "tutorial.json": { "sha256": "b3bae3fd38a0800c3779acc1b30a6aacc21e0a4d534f598cd85b92993f8b5f6c", "size": 1746 }
       }
     },
@@ -310,9 +310,9 @@
       "ok": true,
       "problems": [],
       "files": {
-        "cheats.json": { "sha256": "ba508d1994aea28f9a10b341ad047ab54746cc7a9152a59d704e8190eaca5323", "size": 18233 },
+        "cheats.json": { "sha256": "d21f785918458819ceb304080de12377bdacec1c3764d03b3e47a0651982d530", "size": 18242 },
         "game.json": { "sha256": "36d2ed8f6084f6f38b49ac807a8cae376e70b3e57b90a5901912aee8a99ce456", "size": 832 },
-        "rules.lua": { "sha256": "1ff65bd8ccdc98f1e86ce1de19001bb8e7ca64a05ebb7ad4dd4fda90e802a671", "size": 41599 },
+        "rules.lua": { "sha256": "203e21952065f9976b644359d8b06b3cdc1d5bb31214d4bce248e4c44f47d39e", "size": 41836 },
         "tutorial.json": { "sha256": "62ef52651f39dd9583fb2db19a27aebf58efa18ab18e1403c315644b2c927205", "size": 1999 }
       }
     },
@@ -354,7 +354,7 @@
       "files": {
         "cheats.json": { "sha256": "390bb931c271ba0b7321bca8d0050f93b0c8e40952919f83e9384b246f3fbe33", "size": 14637 },
         "game.json": { "sha256": "4f79ccc48f6a5cf1787947f2c615fb72caf9b32a9061a549b7f1a2fb7dd33348", "size": 948 },
-        "rules.lua": { "sha256": "8fc9d4c4b8b4521616b6cf59735ed2d6eb1be03b8a6077a33e1094372ef40709", "size": 57545 },
+        "rules.lua": { "sha256": "8946a6e3310eb1f4acaff7c334aee9595ddce71811133004b0d541d57acf980a", "size": 57912 },
         "tutorial.json": { "sha256": "3a84b4a04643c93c7818ab9fd937af9b65b90aac37d296e3536e128b20ee9b07", "size": 1497 }
       }
     },
@@ -382,7 +382,7 @@
       "files": {
         "cheats.json": { "sha256": "825c17d6bbb867fd7d9cd3bc97e20005f339bfdca8299c5d32a52cd45add8bd6", "size": 9371 },
         "game.json": { "sha256": "8a630907adc2fe62992785175e4eddb8b0566c02d6dae1f36b1be384dfe7a9e2", "size": 990 },
-        "rules.lua": { "sha256": "f2834f66671ecbf9c3ed6fb37f8d7c27a03994698c21be97124ab1a495bb676d", "size": 46919 },
+        "rules.lua": { "sha256": "c8465399c56f97e29a8a778b27cb2c8dba663ad3e842d85188e2ee6694041845", "size": 47017 },
         "tutorial.json": { "sha256": "8d97425109f54448d286c32700f59093713d00206819afb08a34d787c3343f9c", "size": 1671 }
       }
     },
@@ -396,7 +396,7 @@
       "files": {
         "cheats.json": { "sha256": "060f216f2e5a0c9053ab4800219951ac94016e833464b8770cda58cffa271249", "size": 4323 },
         "game.json": { "sha256": "7cfb7eed76adc26fa9c8ca42bc7c42f798f1213a16f6f6f9bca8699d836454a8", "size": 702 },
-        "rules.lua": { "sha256": "c0b0a8d4476238a53bd09c587d927a01618ce2622c556c4d594f850d254ddffe", "size": 23010 },
+        "rules.lua": { "sha256": "d0655a3827456cae87837c6b3bd5005213a114f929f0f4d090641018ce86f7c8", "size": 23169 },
         "tutorial.json": { "sha256": "7c705b50f0b3200eaff3aa52e8ed7910d9e697bf05568a41086a1122e3795425", "size": 1023 }
       }
     }

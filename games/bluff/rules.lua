@@ -387,6 +387,9 @@ local function timed_out(s)
   return s.time >= LIMIT and s.phase == "play" and not (s.claim and #s.hands[s.claim.seat] == 0 and not s.out[s.claim.seat])
 end
 
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
+
 function outcome(s)
   if not s.won and not timed_out(s) then return nil end
   local ranking = {}

@@ -245,6 +245,9 @@ function leave(s, uid, ctx)
 end
 
 -- Places: the last one in, then who went out last. Who left is not named: last.
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.round end
+
 function outcome(s, ctx)
   if not s.over then return nil end
   local ranking = {}

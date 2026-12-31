@@ -240,6 +240,7 @@ end
 
 local function pass(s, ts)
   if s.rolls >= s.limit then s.phase = "over" return end
+  s.turns = s.turns + 1
   s.phase, s.turn, s.again, s.since = "roll", next_seat(s, s.turn), 0, ts
 end
 
@@ -247,7 +248,7 @@ function init(players)
   local b = BOARDS[math.random(#BOARDS)]
   local s = { players = players, out = {}, pos = {}, came = {}, apple = {}, load = {}, small = {}, nap = {}, trip = {},
               ladders = {}, snakes = {}, cut = {}, broke = {}, peels = {}, gifts = {},
-              turn = math.random(#players), phase = "roll", dice = { 6, 5 }, shown = { 6, 5 }, by = 0, start = 0, double = false, last = false, limit = LIMIT[#players], rolls = 0, again = 0, tiny = false, since = 0, n = 0, log = {} }
+              turn = math.random(#players), phase = "roll", turns = 0, dice = { 6, 5 }, shown = { 6, 5 }, by = 0, start = 0, double = false, last = false, limit = LIMIT[#players], rolls = 0, again = 0, tiny = false, since = 0, n = 0, log = {} }
   for i = 1, #players do
     s.out[i], s.pos[i], s.came[i], s.apple[i], s.load[i], s.small[i], s.nap[i] = false, 1, 0, false, 0, false, false
     s.trip[i] = { id = 0, legs = {} }
@@ -286,7 +287,7 @@ local function go(s, seat, d, ts)
   commit(s, seat, t, e.id)
   if t.p < TOP then hasten(s, ts) end
   if t.p == TOP then s.phase = "over"
-  elseif more then s.phase, s.again, s.since = "roll", s.again + 1, ts
+  elseif more then s.phase, s.again, s.since, s.turns = "roll", s.again + 1, ts, s.turns + 1
   else pass(s, ts) end
 end
 
@@ -340,6 +341,9 @@ end
 
 -- Furthest first; on the same cell, who got there first. Who left is not named
 -- and shares the last place.
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
+
 function outcome(s)
   if s.phase ~= "over" then return nil end
   local list = {}
@@ -356,7 +360,7 @@ function outcome(s)
   return { winner = list[1], ranking = list, message = not top and "Last roll played. The highest wins" or nil }
 end
 
--- ── cheats: any time, also when it is not your turn ──
+-- ── cheats: also when it is not your turn, one a turn ──
 
 local OVER = "the match is over"
 
@@ -768,6 +772,14 @@ end
 
 local PIECES = 15                       -- round parts of a snake's body, each with its dark edge below
 
+-- The line under the banner while somebody else plays.
+local function cheat_line(ctx)
+  for _, c in pairs(ctx.cheats or {}) do
+    if c.used then return "You cheated this turn" end
+  end
+  return "Good time for a cheat"
+end
+
 function view(s, ctx)
   seen = {}
   local result = ctx.outcome or outcome(s)
@@ -1104,7 +1116,7 @@ function view(s, ctx)
       say, mine, sign = "PICK A DIE", true, "touch_app_rounded"
       line = n == 3 and "Last place gets 3 dice" or s.double and "It counts double" or "Tap the one you want to walk"
     else
-      say, line = string.upper(who) .. " IS CHOOSING", "Good time for a cheat"
+      say, line = string.upper(who) .. " IS CHOOSING", cheat_line(ctx)
     end
   elseif on or busy > 0 then
     local id = s.turn .. "." .. s.rolls
@@ -1124,7 +1136,7 @@ function view(s, ctx)
       say, line, sign, mine = s.again > 0 and "ROLL AGAIN!" or "YOUR TURN", "Then pick the die you want to walk", "touch_app_rounded", true
       tap(4, mid, 7, 1.2, { roll = true })
     elseif on then
-      say, line = string.upper(who) .. "'S TURN", "Good time for a cheat"
+      say, line = string.upper(who) .. "'S TURN", cheat_line(ctx)
     end
   end
   if on and not arming and not my_turn and eyes and not s.out[me] then

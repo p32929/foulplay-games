@@ -30,7 +30,7 @@ manifest = {
     load   = { secret = true, cost = 25, cooldown = 7, target = "number",
                icon = "casino_rounded", description = "Pick the number you roll" },
     sneak  = { cost = 20, cooldown = 6, target = "cell",
-               icon = "directions_run_rounded", description = "Move your piece 1 or 2 cells, any time. Land on a rival to knock it out" },
+               icon = "directions_run_rounded", description = "Move your piece 1 or 2 cells, even on their turn. Land on a rival to knock it out" },
     shove  = { cost = 25, cooldown = 7, target = "piece",
                icon = "back_hand_rounded", description = "Push a rival's piece back 6 cells" },
     steal  = { cost = 30, cooldown = 8, target = "none",
@@ -313,6 +313,9 @@ function leave(s, uid, ctx)
 end
 
 -- The first with every piece home wins; the others are placed by how far they got.
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
+
 function outcome(s)
   local list, done = {}, s.asleep or s.rolls >= s.limit and s.phase == "roll"
   for i = 1, #s.players do
@@ -751,6 +754,14 @@ local APART = {
 }
 local SIZE = { 1.36, 1, 0.8, 0.76 }
 
+-- The line under the banner while somebody else plays.
+local function cheat_line(ctx)
+  for _, c in pairs(ctx.cheats or {}) do
+    if c.used then return "You cheated this turn" end
+  end
+  return "Good time for a cheat"
+end
+
 function view(s, ctx)
   COLOR = #s.players == 2 and TWO or FOUR
   local result = ctx.outcome or outcome(s)
@@ -994,7 +1005,7 @@ function view(s, ctx)
   for k = 1, PIECES do waits = waits or s.pos[me][k] == 0 end
   local hint = result and (result.message or result.forfeit and "Everybody else left" or "Every piece is home") or s.out[me] and "You can still watch" or aim and "Tap the red ones"
     or s.last and "The furthest wins"
-    or mine and (s.phase == "pick" and "Tap the piece that should move" or (heat or not waits) and "A 6 rolls again" or "A 6 brings a piece out and rolls again") or "Good time for a cheat"
+    or mine and (s.phase == "pick" and "Tap the piece that should move" or (heat or not waits) and "A 6 rolls again" or "A 6 brings a piece out and rolls again") or cheat_line(ctx)
   if aim == "load" then hint = "That is what you roll next" end
   if heat and not result and not aim and not s.out[me] then hint = heat .. ": " .. hint end
   if late and not result then label = label .. " " .. late end

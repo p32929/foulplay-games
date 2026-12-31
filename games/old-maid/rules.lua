@@ -382,6 +382,9 @@ function leave(s, uid, ctx)
 end
 
 -- Places: who got rid of their cards first, and the cat last. Who left is not named: last.
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
+
 function outcome(s, ctx)
   if not s.over then return nil end
   local ranking = {}

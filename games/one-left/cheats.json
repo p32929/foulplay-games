@@ -3,7 +3,7 @@
   "names": ["Max"],
   "cheats": {
     "paint": {
-      "how": "Tap the cheat, then a colour. That colour counts now, until somebody plays another one. You can do it at any time, even when it is not your turn. Everybody sees it.",
+      "how": "Tap the cheat, then a colour. That colour counts now, until somebody plays another one. You can do it even when it is not your turn. Everybody sees it.",
       "tip": "Use it when nothing in your hand fits. Take the colour you have most of.",
       "scenes": [
         {"say": "A red 5 is on top. None of your cards fits!", "before": [{"tap": {"deal": true}}, {"tick": 2}, {"set": {"turn": 1, "turns": 10, "color": 1, "kind": 5, "hands": [[29, 39, 83], [3, 61, 89]], "deck": [4, 103, 48, 18, 25, 96, 57, 102, 41, 19, 32, 14, 77, 45, 2, 16, 31, 104, 50, 100, 80, 72, 84, 55, 66, 30, 13, 101, 35, 17, 68, 76, 79, 94, 97, 85, 86, 11, 15, 52, 90, 46, 22, 64, 53, 23, 21, 44, 5, 67, 92, 81, 43, 99, 56, 73, 59, 37, 82, 26, 98, 70, 8, 58, 74, 33, 12, 47, 38, 60, 34, 91, 51, 88, 78, 75, 71, 40, 27, 24, 69, 36, 6, 10, 54, 28, 65, 1, 62], "pile": [63, 42, 87, 49, 93, 95, 7, 20, 9], "look": [3, 2, 4, 3, 4, 4, 1, 1, 1], "risk": [false, false], "log": [], "dir": 1}}, {"wait": 1200}], "show": {"x": 6.45, "y": 3.5, "w": 3.8, "h": 5.2}},
@@ -24,7 +24,7 @@
     },
     "slip": {
       "how": "Tap the cheat, then a player. The card you need least goes from your hand into theirs. The game picks it, mostly one that does not fit now. You can't give away your last card. Everybody sees that it was you.",
-      "tip": "Use it on the player with the fewest cards. You can do it at any time.",
+      "tip": "Use it on the player with the fewest cards. You can do it even when it is not your turn.",
       "scenes": [
         {"say": "Red counts. Your green 8 does not fit.", "before": [{"tap": {"deal": true}}, {"tick": 2}, {"set": {"turn": 1, "turns": 10, "color": 1, "kind": 5, "hands": [[3, 13, 17, 87], [61, 89]], "deck": [4, 103, 48, 20, 27, 96, 57, 102, 41, 21, 33, 15, 77, 45, 2, 18, 32, 104, 50, 100, 80, 72, 83, 55, 66, 31, 14, 101, 36, 19, 68, 76, 79, 94, 97, 84, 85, 11, 16, 52, 90, 46, 24, 64, 53, 25, 23, 44, 5, 67, 92, 81, 43, 99, 56, 73, 59, 38, 82, 28, 98, 70, 8, 58, 74, 34, 12, 47, 39, 60, 35, 91, 51, 88, 78, 75, 71, 40, 29, 26, 69, 37, 6, 10, 54, 30, 65, 1, 62], "pile": [63, 42, 86, 49, 93, 95, 7, 22, 9], "look": [3, 2, 4, 3, 4, 4, 1, 1, 1], "risk": [false, false], "log": [], "dir": 1}}, {"wait": 1200}], "show": {"sprite": "c87"}},
         {"say": "Tap Slip, then Max.", "do": [{"cheat": "slip", "tap": {"seat": 2}}, {"wait": 1400}]},
@@ -55,7 +55,7 @@
     "rain": {
       "players": 3,
       "names": ["Max", "Zoe"],
-      "how": "Tap it once. Every other player draws one card. You draw none. You can do it at any time, even when it is not your turn. Everybody sees it.",
+      "how": "Tap it once. Every other player draws one card. You draw none. You can do it even when it is not your turn. Everybody sees it.",
       "tip": "Best when somebody has only one card left. With many players it hits all of them.",
       "scenes": [
         {"say": "Max has only one card left and could win now!", "before": [{"tap": {"deal": true}}, {"tick": 2}, {"set": {"turn": 2, "turns": 10, "color": 1, "kind": 5, "hands": [[29, 39, 83], [3], [61, 89, 25]], "deck": [63, 36, 87, 43, 30, 55, 59, 13, 18, 53, 11, 46, 48, 15, 2, 72, 23, 67, 37, 27, 38, 22, 20, 71, 68, 77, 79, 101, 5, 16, 45, 28, 94, 60, 90, 86, 97, 81, 85, 104, 10, 93, 50, 103, 100, 57, 58, 78, 6, 95, 74, 80, 99, 40, 102, 42, 82, 64, 98, 70, 8, 4, 17, 34, 56, 26, 21, 33, 24, 52, 69, 54, 62, 96, 1, 32, 14, 84, 31, 12, 7, 41, 44, 76, 65, 66, 75, 49], "pile": [51, 73, 88, 92, 19, 47, 35, 91, 9], "look": [3, 4, 4, 4, 1, 2, 2, 4, 1], "risk": [false, false, false], "log": [], "dir": 1}}, {"wait": 1200}], "show": "seat:2"},

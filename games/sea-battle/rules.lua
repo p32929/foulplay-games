@@ -38,7 +38,7 @@ manifest = {
     wind   = { cost = 15, cooldown = 5, target = "none", icon = "air_rounded",
                description = "Blow their next bomb one square off" },
     boom   = { cost = 35, cooldown = 6, target = "cell", icon = "crisis_alert_rounded",
-               description = "Bomb 4 squares at once, any time" },
+               description = "Bomb 4 squares at once, even on their turn" },
     kraken = { super = true, target = "none", icon = "pest_control_rounded",
                description = "A sea monster drags one of their ships under" },
   },
@@ -167,7 +167,7 @@ end
 
 function init(players)
   local s = { players = players, phase = "place", time = 0, clock = PLACE, n = 0, q = 0, log = {}, quiet = { {}, {} },
-              first = math.random(2), ready = { false, false }, pick = { 0, 0 }, ships = { {}, {} }, sea = { {}, {} }, veil = { {}, {} },
+              first = math.random(2), turns = 0, ready = { false, false }, pick = { 0, 0 }, ships = { {}, {} }, sea = { {}, {} }, veil = { {}, {} },
               spy = { {}, {} }, splash = { false, false }, duck = { false, false }, wind = { false, false }, idle = { 0, 0 } }
   for seat = 1, 2 do
     for c = 1, CELLS do s.sea[seat][c], s.spy[seat][c] = OPEN, 0 end
@@ -187,7 +187,7 @@ local function new_clock(s) s.clock = s.idle[s.turn] >= 2 and ASLEEP or THINK en
 
 -- The other player's turn. Lies that were told to them come out in the end.
 local function pass(s)
-  s.turn = 3 - s.turn
+  s.turn, s.turns = 3 - s.turn, s.turns + 1
   new_clock(s)
   local owner, keep = 3 - s.turn, {}
   for _, v in ipairs(s.veil[owner]) do
@@ -244,7 +244,10 @@ local function throw(s, seat, cell)
   end
   local hit = strike(s, seat, cell)
   event(s, "shot", seat, { hits = { hit }, aim = aim })
-  if hit.shown == FIRE then new_clock(s) else pass(s) end
+  if hit.shown == FIRE then
+    s.turns = s.turns + 1                              -- a hit goes again: one more turn
+    new_clock(s)
+  else pass(s) end
 end
 
 -- Puts a ship on `cell`, with its middle there or as near as there is room.
@@ -312,6 +315,9 @@ local function hits(s, seat)
   end
   return n
 end
+
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
 
 function outcome(s)
   if s.phase ~= "war" then return nil end

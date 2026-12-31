@@ -174,7 +174,7 @@ end
 function init(players)
   local board, ids = {}, {}
   for i = 1, ROWS * COLS do board[i], ids[i] = 0, 0 end
-  return { board = board, ids = ids, turn = 1, players = players, up = false, ice = { 0, 0 }, melt = { 0, 0 },
+  return { board = board, ids = ids, turn = 1, turns = 0, players = players, up = false, ice = { 0, 0 }, melt = { 0, 0 },
            last = 0, n = 0, by = 1, log = {} }
 end
 
@@ -193,9 +193,12 @@ function move(s, a, ctx)
     s.melt[seat] = s.melt[seat] - 1
     if s.melt[seat] == 0 then f.thaw, s.ice[seat] = s.ice[seat], 0 end
   end
-  s.turn = 3 - seat
+  s.turn, s.turns = 3 - seat, s.turns + 1
   return s
 end
+
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.turns end
 
 function outcome(s)
   local dirs = { { 0, 1 }, { 1, 0 }, { 1, 1 }, { 1, -1 } }

@@ -124,6 +124,9 @@ local function rank(n)
   return n == 0 and "Good citizen" or n <= 2 and "Slippery fingers" or n <= 5 and "Wanted" or "Public enemy"
 end
 
+-- One cheat a turn: this changes when a new turn begins.
+function turn_id(s) return s.used end
+
 function outcome(s)
   local n = crime_count(s)
   if s.asleep then

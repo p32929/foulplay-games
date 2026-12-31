@@ -3,7 +3,7 @@
   "names": ["Max"],
   "cheats": {
     "sneak": {
-      "how": "Tap the cheat, then one of the red cells: 1 or 2 cells forward or back. It works at any time, even when it is not your turn. A rival who stands alone there is knocked out. Everybody sees it.",
+      "how": "Tap the cheat, then one of the red cells: 1 or 2 cells forward or back. It works even when it is not your turn. A rival who stands alone there is knocked out. Everybody sees it.",
       "tip": "Use it to land on a rival, to step onto a safe star, or to walk the last cell home.",
       "scenes": [
         {"say": "Max rolls next, and stands 2 cells ahead of you.", "before": [{"set": {"turn": 2, "roller": 2, "pos": [[15, 0], [43, 0]]}}], "show": [{"sprite": "p1.1"}, {"sprite": "p2.1"}]},
